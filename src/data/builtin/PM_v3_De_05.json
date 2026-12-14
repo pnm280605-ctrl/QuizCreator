@@ -1,0 +1,1021 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 05 v3 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, a strategy that adds new technology to broaden the line of products offered to present consumers is called:",
+   "options": [
+    "Reformulation",
+    "Market extension",
+    "Product line extension",
+    "Remerchandising"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Product line extension (strengthened market + new technology) broadens the line offered to present consumers through new technology.",
+    "vi": "Mở rộng dòng sản phẩm: dùng công nghệ mới để mở rộng dòng sản phẩm cho khách hàng hiện tại."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Product line extension To broaden the line of products offered to present consumers through new technology",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What does the chapter claim about the range of shapes 3D printing can make?",
+   "options": [
+    "Only shapes made by hand first",
+    "Only flat 2D shapes",
+    "Almost any 3D shape that can be put into a CAD program",
+    "Only metal cubes"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "If you can get it into CAD, you can probably create it.",
+    "vi": "Nếu đưa được vào CAD thì gần như có thể in ra."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "3D printing allows you to create almost any 3D shape you can imagine.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is one of the operational activities of R&D integration?",
+   "options": [
+    "Drive new businesses",
+    "Exit all markets",
+    "Reduce advertising",
+    "Register trademarks"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The others are defend/support/expand existing businesses and broaden/deepen technological capability.",
+    "vi": "Hai hoạt động còn lại là bảo vệ/mở rộng kinh doanh hiện có và mở rộng/đào sâu năng lực công nghệ."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 24
+   },
+   "sourceQuote": "2.Drive new businesses",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is a potential benefit of implementing ERP systems?",
+   "options": [
+    "Higher costs",
+    "Guaranteed patents",
+    "Eliminating all employees",
+    "Better coordination and cooperation between functions and departments"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "ERP benefits: efficient processes, lower costs, better coordination, better monitoring.",
+    "vi": "Lợi ích ERP: quy trình hiệu quả, giảm chi phí, phối hợp tốt, giám sát tốt."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 31
+   },
+   "sourceQuote": "Better coordination and cooperation between functions",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Adler et al. (1992), too many businesses fail to:",
+   "options": [
+    "Integrate the management of research and technology fully into the overall business strategy process",
+    "Register their trademarks",
+    "Spend enough on advertising",
+    "Form joint ventures"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "R&D should be integrated with business strategy.",
+    "vi": "R&D cần được tích hợp vào chiến lược kinh doanh."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 22
+   },
+   "sourceQuote": "Too many businesses fail to integrate the management of research and technology fully into the overall business strategy process",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the first step of the basic stereolithography process?",
+   "options": [
+    "The platform drops into the tank",
+    "The model is polished",
+    "The laser paints the first layer",
+    "Create a 3D model of the object in a CAD program"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "First create the CAD model, then slice it, then laser and platform repeat.",
+    "vi": "Đầu tiên tạo mô hình 3D trên CAD, sau đó cắt lớp, rồi laser và bệ lặp lại."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "create a 3D model of your object in a CAD program;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The UK Knowledge Transfer Partnership programme aims to transfer technology between:",
+   "options": [
+    "Banks and start-ups",
+    "Universities and small companies",
+    "Two competing multinationals",
+    "Large firms and governments"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "KTP, funded by a UK Research Council, links universities and small companies.",
+    "vi": "KTP do Hội đồng Nghiên cứu Anh tài trợ, kết nối đại học và doanh nghiệp nhỏ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "aims to transfer technology between universities and small companies",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm decides to earn money through leasing and support contracts rather than one-off sales. Which part of the business model is this?",
+   "options": [
+    "Market segment",
+    "Value proposition",
+    "Revenue generation and margins",
+    "Competitive strategy"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Revenue generation covers how revenue is generated (sales, leasing, subscription, support) and margins.",
+    "vi": "Tạo doanh thu và biên lợi nhuận: bán, cho thuê, thuê bao, hỗ trợ…"
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Revenue generation and margins How revenue is generated (sales, leasing, subscription, support, etc.)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Close working relations with suppliers can lead to:",
+   "options": [
+    "Lower production cost, improved material flow and reduced administration costs",
+    "Higher costs",
+    "Legal disputes",
+    "Loss of all suppliers"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Supplier relations can lower costs and improve flows.",
+    "vi": "Quan hệ nhà cung cấp giúp giảm chi phí và cải thiện dòng vật tư."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Lower Production cost – Improve Material Flow – Reduce administration costs",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the overview of intellectual property, patents offer:",
+   "options": [
+    "Lifetime protection",
+    "A 10-year renewable registration",
+    "Protection of outward appearance for up to 15 years",
+    "A 20-year monopoly"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Patents offer a 20-year monopoly.",
+    "vi": "Bằng sáng chế cho độc quyền 20 năm."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Patents Offers a 20-year monopoly",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What are the four parts of the business model (Osterwalder)?",
+   "options": [
+    "The offering, the customer side, the infrastructure and the finance",
+    "Strategy, structure, systems and staff",
+    "Product, price, place and promotion",
+    "Inputs, processes, outputs and feedback"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The parts of the business model are: the offering, the customer side, the infrastructure and the finance.",
+    "vi": "Bốn phần của mô hình kinh doanh: sản phẩm/giá trị cung cấp, phía khách hàng, cơ sở hạ tầng và tài chính."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 18
+   },
+   "sourceQuote": "1. The offering; 2. The customer side; 3. The infrastructure; 4. The finance",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Communicating business opportunities within the organisation and absorbing them is which capability?",
+   "options": [
+    "Association",
+    "Assimilation",
+    "Application",
+    "Awareness"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Assimilation = communicate opportunities to and assimilate them within the organisation.",
+    "vi": "Đồng hóa = truyền đạt và hấp thụ cơ hội trong tổ chức."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Communicate these business opportunities to and assimilate them within the organization;",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the framework of technology transfer, assimilation describes the processes by which the organisation:",
+   "options": [
+    "Communicates these ideas within the organisation and creates genuine business opportunities",
+    "Applies the technology for competitive advantage",
+    "Recognises the value of the technology",
+    "Scans for available information"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Assimilation = internal communication of ideas that creates genuine opportunities.",
+    "vi": "Đồng hóa = truyền đạt ý tưởng nội bộ và tạo cơ hội kinh doanh thực sự."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Describes the processes by which the organisation communicates these ideas within the organisation and creates genuine business opportunities",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What lesson does Illustration 4.1 on business pioneers in technology draw?",
+   "options": [
+    "Technology pioneers rarely return to their firms",
+    "Only founders under 20 succeed",
+    "Age is the main factor in success",
+    "Whether young or older, knowledge of the industry seems critical"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Zuckerberg and Gates started at 19, Huawei's founder at 43; industry knowledge matters.",
+    "vi": "Zuckerberg và Gates khởi nghiệp lúc 19 tuổi, người sáng lập Huawei lúc 43; hiểu biết ngành mới quan trọng."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 27
+   },
+   "sourceQuote": "Young or older knowledge of the industry in which you want to succeed seems critical.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which relationships may a firm's network cover?",
+   "options": [
+    "Only shareholders",
+    "Customers, suppliers, distributors and other firms in related activities",
+    "Only government agencies",
+    "Only employees"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The network covers customers, suppliers, distributors and other related firms.",
+    "vi": "Mạng lưới gồm khách hàng, nhà cung cấp, nhà phân phối và doanh nghiệp liên quan."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 3
+   },
+   "sourceQuote": "These relationships might cover customers, suppliers, distributors or other firms engaged in related activities.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the R&D continuum (Figure 8.1), which activity is closest to \"knowledge and concepts\" with the lowest product tangibility?",
+   "options": [
+    "Technical service",
+    "Applied research",
+    "Basic research",
+    "Development"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Continuum: basic research → applied research → development → technical service → physical products.",
+    "vi": "Chuỗi: nghiên cứu cơ bản → ứng dụng → phát triển → dịch vụ kỹ thuật → sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Basic research",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Illustration 4.1, Huawei was started by a founder aged:",
+   "options": [
+    "25",
+    "60",
+    "19",
+    "43"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Zuckerberg and Gates started at 19; Huawei's founder was 43.",
+    "vi": "Zuckerberg, Gates khởi nghiệp lúc 19 tuổi; nhà sáng lập Huawei 43 tuổi."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 27
+   },
+   "sourceQuote": "Huawei was started by a 43-year-old.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Figure 15.10, 3M's annual sales over 2015–2019 were roughly:",
+   "options": [
+    "$100 billion",
+    "$30–32 billion",
+    "$1–2 billion",
+    "$3–5 billion"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The sales line runs around 30–32 ($bn).",
+    "vi": "Doanh số khoảng 30–32 tỷ USD."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Sales ($) bn 31 30 30 31 32",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What does the oil services example show?",
+   "options": [
+    "Oil companies stopped outsourcing services",
+    "Oil services shrank as oil prices fell",
+    "Providing services to oil companies has been a better business than finding and producing oil",
+    "Oil majors' shares grew much faster than oil service firms'"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Halliburton and Schlumberger shares more than tripled while Exxon Mobil's roughly doubled.",
+    "vi": "Cổ phiếu Halliburton, Schlumberger tăng hơn gấp ba, trong khi Exxon Mobil chỉ khoảng gấp đôi."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Providing services to oil companies has been an even better business than finding and producing oil",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "From the economic perspective, what made technology transfer attractive to companies?",
+   "options": [
+    "It guaranteed them a monopoly in their market",
+    "They could benefit from technology that had already been paid for",
+    "It replaced the need for marketing",
+    "They could avoid paying any licence fees"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Existing R&D projects and developed technology, already paid for, can be transferred to industry and private enterprise.",
+    "vi": "Doanh nghiệp được hưởng lợi từ công nghệ đã được trả tiền phát triển (dự án R&D sẵn có)."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 5
+   },
+   "sourceQuote": "companies and industry in general could benefit from technology that had already been paid for",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which company is listed as an example of a growth-oriented innovative firm?",
+   "options": [
+    "Coca-Cola",
+    "Pixar",
+    "BMW",
+    "Airbus"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The slide lists Nokia, Siemens, BMW and Microsoft.",
+    "vi": "Slide liệt kê Nokia, Siemens, BMW và Microsoft."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 28
+   },
+   "sourceQuote": "Nokia, Siemens, BMW and Microsoft",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Franchising is a particular kind of:",
+   "options": [
+    "Joint venture",
+    "R&D consortium",
+    "Industry cluster",
+    "Licensing, in which a complete business plan is licensed"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Franchising licenses a complete business plan while keeping control over standards, quality, pricing, promotion, etc.",
+    "vi": "Nhượng quyền là một dạng cấp phép, cấp phép cả mô hình kinh doanh và giữ quyền kiểm soát tiêu chuẩn, chất lượng, giá…"
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Franchising is a particular kind of licensing, where basically you license a complete business plan",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of these is shown in Figure 15.3 as a source of business opportunity?",
+   "options": [
+    "Share buy-backs",
+    "Unexploited patents",
+    "Government tax audits",
+    "Employee holiday plans"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Sources: competitors' products and reverse engineering, technology, unexploited patents, customers and vendors, senior management, brainstorming and synectics, individuals, existing products.",
+    "vi": "Nguồn cơ hội: sản phẩm đối thủ/kỹ thuật đảo ngược, công nghệ, bằng sáng chế chưa khai thác, khách hàng và nhà cung cấp, lãnh đạo, động não, cá nhân, sản phẩm hiện có."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Unexploited patents",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the \"Valley of Death\" in new product development?",
+   "options": [
+    "The stage at which competitors copy a product after its patent expires",
+    "The gap between opportunity discovery and product development, where research resources decline before commercialisation resources arrive",
+    "The conflict between marketing and R&D during the launch",
+    "The period after launch when sales decline and the product is withdrawn"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The Valley of Death is the space between opportunity discovery and product development: research resources have fallen away and commercialisation resources are not yet there.",
+    "vi": "\"Thung lũng chết\" là khoảng giữa phát hiện cơ hội và phát triển sản phẩm: nguồn lực nghiên cứu đã giảm, nguồn lực thương mại hóa chưa tới."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Valley of Death Space between opportunity discovery and product development",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which assets may an IP broker deal with?",
+   "options": [
+    "Patents, trademarks or inventions (prototypes)",
+    "Only cash deposits",
+    "Only office buildings",
+    "Only employees"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "IP brokers manage deals on patents, trademarks or inventions.",
+    "vi": "Môi giới IP xử lý bằng sáng chế, nhãn hiệu, sáng chế (nguyên mẫu)."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 13
+   },
+   "sourceQuote": "This may include patents, trademarks or inventions (prototypes).",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Figure 13.5 shows a product as multi-dimensional. Which is NOT one of its dimensions?",
+   "options": [
+    "Level of service",
+    "Brand name",
+    "Number of employees",
+    "Packaging"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Dimensions: brand name, quality specifications, price, packaging, features, technology, level of service.",
+    "vi": "Các chiều: tên thương hiệu, thông số chất lượng, giá, bao bì, tính năng, công nghệ, mức dịch vụ."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Brand name Quality specifications Price Packaging Features Technology Level of service",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which factor is NOT listed as one that may change a product platform?",
+   "options": [
+    "Competitors' offers",
+    "Changes in manufacturing technology",
+    "Customer needs",
+    "A change in the company's logo"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Platforms change with manufacturing technology, customer needs and competitors' offers.",
+    "vi": "Nền tảng thay đổi theo công nghệ sản xuất, nhu cầu khách hàng và sản phẩm của đối thủ."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Changes in manufacturing technology, Customer need, and Competitors efforts offers",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the prisoner's dilemma described in Chapter 8, what happens if only one criminal confesses?",
+   "options": [
+    "The case is dropped",
+    "He receives a minimal sentence for becoming an informer",
+    "Both receive the heaviest sentence",
+    "Both go free"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The temptation to defect is what makes cooperation hard.",
+    "vi": "Cám dỗ phản bội khiến hợp tác khó khăn."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 36
+   },
+   "sourceQuote": "If either confesses, he will receive a minimal sentence for becoming an informer and helping the police.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the prisoner's dilemma (Figure 7.4), if both criminals confess, each receives:",
+   "options": [
+    "6 years",
+    "3 years",
+    "10 years",
+    "1 year"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Both confess: 6 years each; neither: 3 years each; one confesses: 1 vs 10 years.",
+    "vi": "Cả hai khai: 6 năm; không ai khai: 3 năm; một người khai: 1 và 10 năm."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 37
+   },
+   "sourceQuote": "6 years 6 years",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT a benefit of product platforms?",
+   "options": [
+    "Improved ability to update products",
+    "Better learning across projects",
+    "Shared components between models",
+    "Increased systemic complexity"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Platforms REDUCE systemic complexity.",
+    "vi": "Nền tảng sản phẩm GIẢM độ phức tạp hệ thống."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced systemic complexity;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A virtual company is one whose members:",
+   "options": [
+    "Are all robots",
+    "Work in one building only",
+    "Are geographically apart but appear to others as a single unified organisation",
+    "Have no customers"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Members work apart via e-mail and groupware.",
+    "vi": "Thành viên làm việc xa nhau qua email và phần mềm cộng tác."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 29
+   },
+   "sourceQuote": "whose members are geographically apart",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 15.2, which activity comes right before market introduction?",
+   "options": [
+    "Product concept generation",
+    "Development of product prototypes",
+    "Market and technical testing",
+    "Strategic planning"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Market and technical testing precedes market introduction.",
+    "vi": "Thử nghiệm thị trường và kỹ thuật đi trước ra mắt."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Market and technical testing Market introduction",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Chapter 4, Figure 4.9 presents:",
+   "options": [
+    "A linear model of innovation",
+    "A self-assessment tool to facilitate an innovation audit",
+    "Pavitt's classification of firms",
+    "The uncertainty map"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The innovation audit helps a firm assess its own innovation management.",
+    "vi": "Kiểm toán đổi mới giúp doanh nghiệp tự đánh giá cách quản lý đổi mới."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 33
+   },
+   "sourceQuote": "Self assessment tool of facilitate innovation audit (Fig 4.9)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to research, roughly what share of new products introduced are new to both the market and the company?",
+   "options": [
+    "About 30%",
+    "About 75%",
+    "About 50%",
+    "About 10%"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Research suggests only 10% of new products are new to both the market and the company.",
+    "vi": "Nghiên cứu cho thấy chỉ khoảng 10% sản phẩm mới là mới với cả thị trường và công ty."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 3
+   },
+   "sourceQuote": "only 10 % of new products introduced are new to both the market and the company.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is something successful alliance managers will do?",
+   "options": [
+    "Adopt appropriate governance responses to challenges to value creation and allocation",
+    "Keep all value for their own firm",
+    "Avoid partners with complementary resources",
+    "Ignore the risk of cheating"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "They also create gains from trade and identify sources of value.",
+    "vi": "Họ cũng tạo lợi ích từ trao đổi và xác định nguồn tạo giá trị."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 40
+   },
+   "sourceQuote": "adopt appropriate governance responses to the challenges to value creation and allocation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "Using an established brand name on a new product in the same or a related field is called a brand ____.",
+   "acceptedAnswers": [
+    "extension"
+   ],
+   "explanation": {
+    "en": "Brand extension.",
+    "vi": "Mở rộng thương hiệu."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 27
+   },
+   "sourceQuote": "A brand extension is the use of an established brand name",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "IKEA illustrates the business model consideration of getting ____ to do the work.",
+   "acceptedAnswers": [
+    "others",
+    "other people",
+    "customers"
+   ],
+   "explanation": {
+    "en": "Getting others (customers) to do the work.",
+    "vi": "Để người khác (khách hàng) làm thay."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Getting others to do the work such as IKEA",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "The ____ product offers features, services or benefits that go beyond normal expectations.",
+   "acceptedAnswers": [
+    "augmented"
+   ],
+   "explanation": {
+    "en": "Augmented product.",
+    "vi": "Sản phẩm gia tăng."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 16
+   },
+   "sourceQuote": "The augmented product offers features",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The 16 business models combine four archetypes – creator, distributor, landlord and ____ – with four types of asset.",
+   "acceptedAnswers": [
+    "broker"
+   ],
+   "explanation": {
+    "en": "The fourth archetype is broker.",
+    "vi": "Kiểu thứ tư là môi giới."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Creator Distributor Landlord Broker",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In the business model framework adapted from Osterwalder, the finance block shows that success depends on revenue streams and the ____ structure.",
+   "acceptedAnswers": [
+    "cost"
+   ],
+   "explanation": {
+    "en": "In the framework, the finance block links revenue streams and cost structure to success.",
+    "vi": "Trong khung Osterwalder, khối tài chính gồm dòng doanh thu và cấu trúc chi phí, cùng quyết định thành công."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Cost structure Success Revenue streams",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "In the Ansoff matrix, selling current products to current markets is market ____.",
+   "acceptedAnswers": [
+    "penetration"
+   ],
+   "explanation": {
+    "en": "Market penetration.",
+    "vi": "Thâm nhập thị trường."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Market penetration strategy",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "Chesbrough (2006) argued that innovation has shifted from closed systems to a new mode of ____ systems.",
+   "acceptedAnswers": [
+    "open"
+   ],
+   "explanation": {
+    "en": "From closed to open systems.",
+    "vi": "Từ hệ thống đóng sang hệ thống mở."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 6
+   },
+   "sourceQuote": "to a new mode of open systems",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The messy \"getting started\" period of new product development is called the fuzzy ____ end.",
+   "acceptedAnswers": [
+    "front"
+   ],
+   "explanation": {
+    "en": "Fuzzy front end.",
+    "vi": "Fuzzy front end."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "The fuzzy front end",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "What is a brand extension, and how far can a brand be stretched?",
+   "modelAnswer": "A brand extension uses an established brand name on a new product in the same product field or a related field. The brand name might also be stretched to an unrelated product field.",
+   "keyPoints": [
+    "Established brand used on a new product",
+    "Same or related product field",
+    "Can be stretched to unrelated fields"
+   ],
+   "explanation": {
+    "en": "See \"Brand extensions\".",
+    "vi": "Xem slide mở rộng thương hiệu."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 27
+   },
+   "sourceQuote": "A brand extension is the use of an established brand name on a new product",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What should a business model contain?",
+   "modelAnswer": "A graphical representation; a list of activities by both the business owner and potential customers; a likely sequence for those activities; and a set of indicators or metrics for measuring the linkage between the activities.",
+   "keyPoints": [
+    "Graphical representation",
+    "List of activities of owner and customers",
+    "Likely sequence of activities",
+    "Indicators or metrics"
+   ],
+   "explanation": {
+    "en": "See \"The business model and the business plan\".",
+    "vi": "Xem slide mô hình kinh doanh và kế hoạch kinh doanh."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 8
+   },
+   "sourceQuote": "The business model should contain",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Using the MP3-phone example, explain what a new product concept consists of.",
+   "modelAnswer": "A concept is the overlap of need, form and technology. Need: music via a mobile phone handset. Form: existing handset with earphones and keypad. Technology: digital MP3 file player with additional memory.",
+   "keyPoints": [
+    "Concept = need + form + technology",
+    "Need and form in the example",
+    "Technology in the example"
+   ],
+   "explanation": {
+    "en": "Figure 15.4.",
+    "vi": "Hình 15.4."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Figure 15.4: A new product concept",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "Name five models of technology transfer.",
+   "modelAnswer": "Models include licensing, the science park model, the intermediary agency model, the directory model, the Knowledge Transfer Partnership model, the ferret model, hiring skilled employees, technology transfer units, research clubs, the European Space Agency and consultancy.",
+   "keyPoints": [
+    "Names at least two correct models",
+    "Names at least four correct models",
+    "Names five correct models"
+   ],
+   "explanation": {
+    "en": "See \"Models of technology transfer\".",
+    "vi": "Xem slide các mô hình chuyển giao công nghệ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Models of technology transfer",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "How does the development of new services differ from that of products, according to Chapter 15 (6th)?",
+   "modelAnswer": "In services, offer development, process development and market development increasingly occur simultaneously, rather than one after another as in traditional product development.",
+   "keyPoints": [
+    "Offer, process and market development",
+    "Occur simultaneously"
+   ],
+   "explanation": {
+    "en": "See \"Characteristics of services and how they differ from products\".",
+    "vi": "Xem slide đặc điểm dịch vụ."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 13
+   },
+   "sourceQuote": "offer development, process development and market development occur simultaneously",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Compare a functional organisation with the matrix structure at Siemens.",
+   "modelAnswer": "In a functional organisation, senior management sits over functions, which then handle products or areas. In the Siemens matrix, business teams draw full-time and part-time staff from several functions (marketing, R&D, sales, production, finance), combining functions and projects.",
+   "keyPoints": [
+    "Functional: hierarchy of functions under senior management",
+    "Matrix: business teams draw staff from several functions",
+    "Full-time and part-time membership"
+   ],
+   "explanation": {
+    "en": "Figures 15.6 and 15.8.",
+    "vi": "Hình 15.6 và 15.8."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Figure 15.8: Matrix structure at Siemens",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Using Table 15.2, describe how marketing and R&D perceive each other (two views each way).",
+   "modelAnswer": "Marketing about technical people: narrow view, never finish developing, no sense of time, only interested in technology, do not care about costs. Technical about marketing people: want everything now, focus on customers who do not know what they want, make promises they cannot keep, cannot make up their minds, cannot understand technology.",
+   "keyPoints": [
+    "Two marketing views of technical people",
+    "Two technical views of marketing people"
+   ],
+   "explanation": {
+    "en": "Table 15.2.",
+    "vi": "Bảng 15.2."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Table 15.2: How marketing and R&D perceive each other",
+   "cognitive": "hiểu"
+  }
+ ]
+}

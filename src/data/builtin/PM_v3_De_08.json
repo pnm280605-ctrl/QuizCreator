@@ -1,0 +1,1022 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 08 v3 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "In the four main types of service processes, fast-food restaurants (high volume per unit, low process variety) are an example of:",
+   "options": [
+    "Commodity",
+    "Capability",
+    "Simplicity",
+    "Complexity"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Fast-food restaurants sit in the high-volume, low-variety \"commodity\" corner. KIBS lie near the \"capability\" corner (high variety, low volume).",
+    "vi": "Nhà hàng thức ăn nhanh nằm ở góc \"commodity\" (khối lượng lớn, ít biến thể). KIBS nằm gần góc \"capability\" (nhiều biến thể, khối lượng nhỏ)."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Fast-food restaurants ... commodity",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "The GEC and Siemens 60/40 joint venture GPT illustrates which reason for an alliance?",
+   "options": [
+    "Use of distribution skills",
+    "Reduce R&D costs",
+    "Standardisation",
+    "Management skills"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "GPT = reduce R&D costs.",
+    "vi": "GPT = giảm chi phí R&D."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Reduce R&D costs GEC and Siemens",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "How many steps does Scheuing and Johnson's sequential service development model have?",
+   "options": [
+    "15",
+    "20",
+    "8",
+    "5"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The model has 15 steps grouped into three phases.",
+    "vi": "Mô hình có 15 bước trong ba giai đoạn."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "15 Post-launch review",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The classical or scientific management perspective views the organisation as:",
+   "options": [
+    "A structure that must adapt to the activities performed",
+    "A political system in which change causes conflict",
+    "An open system interacting with the external world",
+    "An instrument for achieving established goals, with members motivated by rewards"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Classical theory sees people and machines combined to produce orderly output.",
+    "vi": "Quan điểm cổ điển coi con người và máy móc kết hợp để tạo đầu ra có trật tự."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 12
+   },
+   "sourceQuote": "This school of thought tends to view the organization as an instrument for achieving established goals",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Tasks that are certain, stable and repetitive with few exceptions fit best with:",
+   "options": [
+    "Matrix teams",
+    "Organic flexible forms",
+    "Bureaucratic organisational forms that stress formality",
+    "Virtual companies"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Contingency theory: certain tasks suit bureaucratic forms.",
+    "vi": "Thuyết ngẫu nhiên: nhiệm vụ ổn định hợp với cơ cấu quan liêu."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 16
+   },
+   "sourceQuote": "are compatible with bureaucratic organizational forms, which stress formality.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Figure 15.4 describes a new product concept as the overlap of which three elements?",
+   "options": [
+    "Need, form and technology",
+    "Idea, screen and launch",
+    "Price, place and promotion",
+    "Cost, quality and speed"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "A concept combines need (music via a mobile handset), form (existing handset, earphones, keypad) and technology (MP3 player, extra memory).",
+    "vi": "Khái niệm sản phẩm là giao của nhu cầu, hình thức và công nghệ."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Need Form Technology",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT listed as a risk or limitation of strategic alliances?",
+   "options": [
+    "Unrealistic expectations",
+    "Shared strategic goals",
+    "Lack of commitment",
+    "Insufficient trust"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Risks include strategic goal DIVERGENCE, insufficient trust, unrealistic expectations, lack of commitment, cultural misunderstanding.",
+    "vi": "Rủi ro gồm mục tiêu chiến lược khác nhau, thiếu tin tưởng, kỳ vọng phi thực tế, thiếu cam kết…"
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 34
+   },
+   "sourceQuote": "Strategic goal divergence",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In NPD terminology, \"specifications\" are:",
+   "options": [
+    "Utility values of attributes",
+    "A possible commercial idea",
+    "The product actually marketed",
+    "Precise details about the product, including features, characteristics and standards"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Specifications = precise details including features, characteristics and standards.",
+    "vi": "Thông số = chi tiết chính xác gồm tính năng, đặc điểm, tiêu chuẩn."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Precise details about the product, including features, characteristics and standards.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which list correctly gives the operations that make up R&D?",
+   "options": [
+    "Survival, competitive, mastery and break the mould",
+    "Core, complementary, peripheral and emerging",
+    "Licensing, franchising, joint ventures and consortia",
+    "Basic research, applied research, development and technical service"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "R&D operations: basic research, applied research, development, technical service.",
+    "vi": "Các hoạt động R&D: nghiên cứu cơ bản, nghiên cứu ứng dụng, phát triển, dịch vụ kỹ thuật."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Basic research 2.Applied research 3.Development 4.Technical service",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which two types of uncertainty does Chapter 4 distinguish?",
+   "options": [
+    "Uncertainty about patents and about brands",
+    "Uncertainty about staff and about machines",
+    "Uncertainty about ends and uncertainty about means",
+    "Uncertainty about price and about cost"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Ends = the eventual target; means = how to achieve it.",
+    "vi": "Bất định về mục tiêu (ends) và về cách thức (means)."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Uncertainty about ends ... Uncertainty about means",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Why do resources and distinctive capabilities create sustainable competitive advantage?",
+   "options": [
+    "Other firms cannot easily buy them in the market or replicate them",
+    "They are cheap to obtain",
+    "They are protected by government subsidies",
+    "They are available to all firms"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "They give unique products, cannot easily be bought or copied, and buyers pay a premium.",
+    "vi": "Chúng tạo sản phẩm độc đáo, khó mua hay sao chép, và khách sẵn sàng trả giá cao."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Other firms cannot easily buy them in the market",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Chesbrough's open innovation figure, which is NOT shown as a route bringing outside technology in?",
+   "options": [
+    "Brand stretching",
+    "Venture investing",
+    "External research projects",
+    "Technology acquisition"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Routes shown: external research projects, venture investing, technology in-licensing, technology acquisition.",
+    "vi": "Các đường vào: dự án nghiên cứu bên ngoài, đầu tư mạo hiểm, nhận cấp phép công nghệ, mua công nghệ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Venture investing Technology acquisition",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is one reason resources and distinctive capabilities give sustainable competitive advantage?",
+   "options": [
+    "They are easy for others to buy in the market",
+    "Buyers are willing to pay a premium price for the exclusive price-value proposition",
+    "They can be copied cheaply",
+    "They reduce the need for strategy"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Uniqueness and inimitability support premium pricing.",
+    "vi": "Tính độc đáo và khó bắt chước giúp định giá cao."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Buyers are willing to pay a premium price for the exclusive price-value proposition",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What is a potential problem of licensing technology in?",
+   "options": [
+    "Slower entry to technologies",
+    "Loss of all customers",
+    "Higher cost of technology development",
+    "Neglect of internal technology development"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Licensing speeds entry and cuts cost but risks neglecting internal development.",
+    "vi": "Cấp phép giúp nhanh và rẻ nhưng dễ bỏ bê phát triển nội bộ."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 20
+   },
+   "sourceQuote": "particularly the neglect of internal technology development.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the NIH (not-invented-here) syndrome?",
+   "options": [
+    "A legal barrier that stops universities from transferring technology to firms",
+    "A project group's belief that it has a monopoly of knowledge in its field, leading it to reject ideas from outsiders",
+    "A firm's preference for licensing technology instead of doing internal R&D",
+    "The tendency of a firm to copy competitors' products instead of inventing its own"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "NIH syndrome is the tendency of a project group to believe it possesses the monopoly of knowledge in its field, so it rejects new ideas from outsiders.",
+    "vi": "Hội chứng NIH là xu hướng một nhóm dự án tin rằng mình độc quyền hiểu biết trong lĩnh vực, nên bác bỏ ý tưởng mới từ bên ngoài."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "the tendency of a project group to believe that it possesses the monopoly of knowledge in its field",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Why do sequential models increase communication problems?",
+   "options": [
+    "Each stage must be completed before the next, across different departments",
+    "There are no departments",
+    "Customers lead every stage",
+    "All departments work as one team"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Hand-offs between departments in sequence create communication problems.",
+    "vi": "Chuyển giao tuần tự giữa phòng ban gây khó khăn giao tiếp."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Increase the communication problems across different departments",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "A new law limits the materials a firm may use in its products. Which change in the competitive environment is this?",
+   "options": [
+    "Industry competitive structure may change",
+    "Customer needs may change",
+    "Technology may change",
+    "New regulations may appear"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "New laws are new regulations.",
+    "vi": "Luật mới thuộc nhóm quy định mới."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 14
+   },
+   "sourceQuote": "New regulations may appear",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "The 16 business models combine four archetypes (creator, distributor, landlord, broker) with which four types of asset?",
+   "options": [
+    "Financial, physical, intangible and human",
+    "Product, price, place and promotion",
+    "Core, complementary, peripheral and emerging",
+    "Land, labour, capital and enterprise"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The asset types are financial, physical, intangible and human, giving 4 × 4 = 16 models.",
+    "vi": "Bốn loại tài sản: tài chính, vật chất, vô hình và con người; 4 × 4 = 16 mô hình."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Financial Physical Intangible Human",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Incremental improvements to existing products are:",
+   "options": [
+    "A level in Levitt's model",
+    "One of the four types of product development opportunities",
+    "A type of trademark",
+    "A form of brand withdrawal"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "They are one of the four opportunity types.",
+    "vi": "Đây là một trong bốn loại cơ hội phát triển sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Incremental improvements to existing products.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "How is risk usually handled in R&D planning?",
+   "options": [
+    "It is spread over a portfolio of high-risk and low-risk projects",
+    "Risk is ignored in R&D decisions",
+    "Only low-risk projects are funded",
+    "All funds go to one high-risk project"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "A balanced portfolio spreads risk.",
+    "vi": "Danh mục cân bằng giúp phân tán rủi ro."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Usually risk is spread over a portfolio of projects and will include some high-risk projects and some developmental low-risk ones.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT listed as a source of product development opportunities?",
+   "options": [
+    "R&D",
+    "Marketing",
+    "Customers",
+    "Tax authorities"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Sources: marketing, R&D, customers, competitor analysis.",
+    "vi": "Nguồn: marketing, R&D, khách hàng, phân tích đối thủ."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Marketing, R&D, Customers, and Competitor analysis.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Osterwalder's framework, which elements belong to the \"eco system\" (infrastructure) block?",
+   "options": [
+    "Value proposition and success",
+    "Customer relationship and channels",
+    "Partner network, core capabilities and value configuration",
+    "Revenue streams and cost structure"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Eco system: partner network, core capabilities, value configuration.",
+    "vi": "Hệ sinh thái: mạng đối tác, năng lực cốt lõi, cấu hình giá trị."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Partner network Core capabilities Value configuration",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the first step in forming a strategic alliance?",
+   "options": [
+    "Negotiations of each other's needs",
+    "Dissolving the alliance",
+    "Management towards collaboration",
+    "Selection of a suitable partner"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Partner selection → negotiations (technical and commercial knowledge) → management towards collaboration.",
+    "vi": "Chọn đối tác → đàm phán nhu cầu → quản lý hướng tới hợp tác."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 33
+   },
+   "sourceQuote": "Selection of suitable partner",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A new law on handgun control suddenly hurts a handgun maker's new product. Which reason for failure in Table 15.3 is this?",
+   "options": [
+    "Lack of top management support",
+    "Exceptional factors such as a government decision",
+    "Market too small",
+    "Poor market research"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Table 15.3 gives a new handgun law as an exceptional factor.",
+    "vi": "Bảng 15.3 lấy luật súng mới làm ví dụ yếu tố ngoại lệ."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Exceptional factors such as government decision (e.g. new law on handgun control",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which company is matched with \"a monthly subscription service providing members with fast and easy access to movies and TV\"?",
+   "options": [
+    "YouTube",
+    "Netflix",
+    "Napster",
+    "Ryanair"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Netflix's subscription model in online movie and TV rental.",
+    "vi": "Mô hình thuê bao của Netflix."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 6
+   },
+   "sourceQuote": "A monthly subscription service providing members with fast and easy access to movies and television programmes",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT one of the four groups of factors contributing to innovation success or failure?",
+   "options": [
+    "Product-related factors",
+    "Market-related factors",
+    "Weather-related factors",
+    "Firm-related factors"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The four groups: firm-, project-, product- and market-related factors.",
+    "vi": "Bốn nhóm: doanh nghiệp, dự án, sản phẩm, thị trường."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 25
+   },
+   "sourceQuote": "Firm-related factors 2. Project-related factors 3. Product related factors 4. Market related factors",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Where do core competencies typically reside?",
+   "options": [
+    "In its patents alone",
+    "In its financial reserves",
+    "In a company's people rather than its physical assets",
+    "In its buildings and machinery"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "A competence becomes core when it is central to strategy; core competencies typically reside in people, not physical assets.",
+    "vi": "Năng lực cốt lõi thường nằm ở con người của công ty, không phải ở tài sản vật chất."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Typically, core competencies reside in a company's people, not in its physical assets.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "How should a company evaluate its core capabilities, according to Chapter 13 (6th)?",
+   "options": [
+    "By counting its patents only",
+    "By evaluating the network of relationships within, or around, the firm",
+    "By comparing office sizes",
+    "By looking only at its share price"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Capabilities are evaluated through relationships with customers, suppliers, distributors and related firms.",
+    "vi": "Năng lực được đánh giá qua mạng quan hệ với khách hàng, nhà cung cấp, nhà phân phối và doanh nghiệp liên quan."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 3
+   },
+   "sourceQuote": "evaluating the network of relationships within, or around, the firm.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which factor is listed as one that could force a company to withdraw a product?",
+   "options": [
+    "Poor sales performance",
+    "Strong customer loyalty",
+    "A successful brand extension",
+    "The launch of a new product platform"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Factors are: poor sales performance, possible future trends, and the costs and benefits of continuing or withdrawing.",
+    "vi": "Các yếu tố buộc rút sản phẩm: doanh số kém, xu hướng tương lai, và chi phí – lợi ích khi tiếp tục hay rút."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 28
+   },
+   "sourceQuote": "Poor sales performance",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A new product fails because forecasts were wrong and demand turned out insufficient. Which reason is this?",
+   "options": [
+    "Competitive response was strong",
+    "Product offers nothing new",
+    "Market too small, either forecasting error or insufficient demand",
+    "Poor return on investment"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Table 15.3 reason 7.",
+    "vi": "Lý do số 7 trong Bảng 15.3."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Market too small, either forecasting error with sales or insufficient demand",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "An alliance partner that brings technology or market knowledge creates value through:",
+   "options": [
+    "Utilising economies of scale",
+    "Learning from partners",
+    "Facilitating technology standards",
+    "Managing uncertainty as real options"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "This is one way alliances improve current operations.",
+    "vi": "Đây là một cách liên minh cải thiện hoạt động hiện tại."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Learning from partners • a partner brings technology and/or market knowledge",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "According to \"Motivation for alliances\", which partners should a firm choose?",
+   "options": [
+    "Partners with exactly the same resources",
+    "Partners in unrelated countries only",
+    "The smallest available partners",
+    "Partners that are better at something than you are (complementary resources)"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Alliances create value by accessing complementary resources and capabilities.",
+    "vi": "Liên minh tạo giá trị bằng cách tiếp cận nguồn lực và năng lực bổ sung."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 32
+   },
+   "sourceQuote": "Choose partners that are better at something than you are (complementary resources)",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "When challenging conventional business models, which question helps identify a real source of advantage?",
+   "options": [
+    "How many products do we sell?",
+    "What is our corporate mission?",
+    "Which of your assets are truly unique and cannot be imitated or substituted easily by others?",
+    "Which supplier is the cheapest?"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The slide asks which assets are truly unique and hard to imitate or substitute, and whether firms without them face a cost disadvantage.",
+    "vi": "Slide đặt câu hỏi: tài sản nào thực sự độc nhất, khó bắt chước hay thay thế."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Which of your assets are truly unique and cannot be imitated or substituted easily by others?",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "eBay and lastminute.com charge customers a commission for using their services. Which online revenue model is this?",
+   "options": [
+    "Affiliate",
+    "Advertising",
+    "Transaction fee",
+    "Subscription"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "In the transaction-fee model customers pay a commission for using the service (e.g. eBay, lastminute.com).",
+    "vi": "Mô hình phí giao dịch: khách hàng trả hoa hồng khi dùng dịch vụ (ví dụ eBay, lastminute.com)."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Transaction fee Customers pay a commission for using your services eBay, lastminute.com",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What does \"managing innovation\" concern, according to the chapter?",
+   "options": [
+    "Only advertising a product after launch",
+    "Only the legal protection of patents",
+    "Only the technical design of a single product",
+    "The conditions that must be in place so the organisation as a whole has the opportunity to develop new products"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Managing innovation concerns the conditions that ensure the organisation as a whole can develop new products.",
+    "vi": "Quản trị đổi mới là tạo các điều kiện để cả tổ chức có cơ hội phát triển sản phẩm mới."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Managing innovation concerns the conditions that have to be in place",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "An IP ____ mediates between the buyer and seller of intellectual property.",
+   "acceptedAnswers": [
+    "broker"
+   ],
+   "explanation": {
+    "en": "IP broker.",
+    "vi": "Môi giới sở hữu trí tuệ."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 13
+   },
+   "sourceQuote": "An intellectual property broker mediates",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The ____ park model develops an industrial area around an established centre of excellence, often a university.",
+   "acceptedAnswers": [
+    "science"
+   ],
+   "explanation": {
+    "en": "Science park model.",
+    "vi": "Mô hình khu khoa học."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Science park model",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Because services cannot be stored for later sale, they are described as ____.",
+   "acceptedAnswers": [
+    "perishable"
+   ],
+   "explanation": {
+    "en": "Perishable.",
+    "vi": "Dễ mất đi (không lưu kho)."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services are perishable",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Technology transfer is the application of technology to a new use or a new ____.",
+   "acceptedAnswers": [
+    "user"
+   ],
+   "explanation": {
+    "en": "Technology transfer = application of technology to a new use or user.",
+    "vi": "Chuyển giao công nghệ = đưa công nghệ vào ứng dụng mới hoặc người dùng mới."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "the application of technology to a new use or user.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In Johnson and Jones's matrix, a new market combined with new technology is called ____.",
+   "acceptedAnswers": [
+    "diversification"
+   ],
+   "explanation": {
+    "en": "Diversification.",
+    "vi": "Đa dạng hóa."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Diversification",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "In the interlinking systems of knowledge transfer, learning at group level is represented by ____.",
+   "acceptedAnswers": [
+    "routines",
+    "routine"
+   ],
+   "explanation": {
+    "en": "Individual level → skills; group level → routines; organisation → capabilities.",
+    "vi": "Cá nhân → kỹ năng; nhóm → thói quen (routines); tổ chức → năng lực."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 24
+   },
+   "sourceQuote": "Routines",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "Because services cannot be touched or seen like goods, they are described as ____.",
+   "acceptedAnswers": [
+    "intangible"
+   ],
+   "explanation": {
+    "en": "Intangible.",
+    "vi": "Vô hình."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services are intangible",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In eBay's four dimensions of service innovation, PayPal is an example of a new client ____.",
+   "acceptedAnswers": [
+    "interface"
+   ],
+   "explanation": {
+    "en": "New client interface.",
+    "vi": "Giao diện khách hàng mới."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "New client interface",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "Describe three of the business models in the \"16 business models\", such as inventor, IP trader, intellectual landlord or IP broker.",
+   "modelAnswer": "An inventor/creator creates or designs products that can be sold. An IP trader buys and sells intellectual property like other goods. An intellectual landlord, such as a publisher, earns from the use of IP it owns. An IP broker mediates between buyers and sellers of IP and manages the steps of a deal on patents, trademarks or inventions.",
+   "keyPoints": [
+    "Correctly describes one model",
+    "Correctly describes a second model",
+    "Correctly describes a third model"
+   ],
+   "explanation": {
+    "en": "See the 16 business models slides.",
+    "vi": "Xem các slide 16 mô hình kinh doanh."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Intellectual landlord: a good example of an intellectual landlord is a publisher.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Explain the network model of NPD.",
+   "modelAnswer": "Network models see NPD as the accumulation of knowledge from many inputs (marketing and sales, R&D, engineering and manufacturing, finance, plus external inputs like suppliers, customers, competitors, universities). Knowledge builds up gradually as the project moves from idea through development.",
+   "keyPoints": [
+    "Accumulation of knowledge from many inputs",
+    "Inputs internal and external",
+    "Knowledge builds gradually over the project"
+   ],
+   "explanation": {
+    "en": "Slides 25–26.",
+    "vi": "Slide 25–26."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 25
+   },
+   "sourceQuote": "Network models highlight the process of accumulation of knowledge",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe Den Hertog's four dimensions of service innovation using the eBay example.",
+   "modelAnswer": "New service concept: online auction community of traders. New client interface: PayPal payment system. New service delivery system: huge investment in technology infrastructure. Technological options: Skype voice-over-IP.",
+   "keyPoints": [
+    "Service concept – auction community",
+    "Client interface – PayPal",
+    "Delivery system – infrastructure",
+    "Technological options – Skype"
+   ],
+   "explanation": {
+    "en": "Slide 16.",
+    "vi": "Slide 16."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Four dimensions of service innovation by eBay",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "Define product positioning and explain what it considers.",
+   "modelAnswer": "Product positioning refers to customers' perceptions of the product's position in the market relative to competitor products. It considers how customers discriminate between alternative products and the factors they use when judging or choosing between products in the market.",
+   "keyPoints": [
+    "Customers' perceptions relative to competitors",
+    "How customers discriminate between products",
+    "Factors used in judging/choosing"
+   ],
+   "explanation": {
+    "en": "See \"Product positioning\".",
+    "vi": "Xem slide định vị sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Product positioning refers to the perceptions customers have about the product’s position",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What is a knowledge services cluster (KSC)? Give an example.",
+   "modelAnswer": "KSCs are geographic concentrations of lower-cost skills serving global demand for increasingly commoditised knowledge services. India is now viewed as a KSC, with firms such as Yahoo and Cisco outsourcing activities there.",
+   "keyPoints": [
+    "Geographic concentration of lower-cost skills",
+    "Serving global demand for commoditised knowledge services",
+    "Example: India"
+   ],
+   "explanation": {
+    "en": "See \"Outsourcing and service growth\".",
+    "vi": "Xem slide thuê ngoài và tăng trưởng dịch vụ."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 8
+   },
+   "sourceQuote": "KSCs are defined as geographic concentrations of lower-cost skills",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe the phases of the concurrent service development model.",
+   "modelAnswer": "Design (objectives/strategy, idea generation and screening, concept development and testing); analysis (business analysis, project authorisation); development (service and process design, marketing programme, personnel training, pilot run, test marketing); full launch (full-scale launch, post-launch review). Enablers – people, teams, systems, technology, tools – support the product in its organisational context.",
+   "keyPoints": [
+    "Design and analysis phases",
+    "Development and full launch phases",
+    "Enablers around the product"
+   ],
+   "explanation": {
+    "en": "Slide 20.",
+    "vi": "Slide 20."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Concurrent service development models",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Define technology transfer and explain how it differs from expanding the technology base through R&D.",
+   "modelAnswer": "Technology transfer is the application of technology to a new use or user: technology developed for one purpose is used in a different application or by a new user. It increases the use of the existing science/technology base in new areas, rather than expanding that base through further research and development.",
+   "keyPoints": [
+    "Application of technology to a new use or a new user",
+    "Uses the existing science/technology base in new areas",
+    "Not expansion of the base through further R&D"
+   ],
+   "explanation": {
+    "en": "See the definition on slide 9.",
+    "vi": "Xem định nghĩa ở slide 9."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Technology Transfer is the application of technology to a new use or user.",
+   "cognitive": "hiểu"
+  }
+ ]
+}

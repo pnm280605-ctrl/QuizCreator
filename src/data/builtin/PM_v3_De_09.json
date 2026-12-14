@@ -1,0 +1,1020 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 09 v3 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "In the concurrent model, which are the \"enablers\" around the product?",
+   "options": [
+    "Price and promotion",
+    "People, teams, systems, technology and tools",
+    "Patents and trademarks",
+    "Banks and insurers"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Enablers: people, teams, systems, technology, tools within the organisational context.",
+    "vi": "Yếu tố thúc đẩy: con người, nhóm, hệ thống, công nghệ, công cụ."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Enablers People Teams Product Technology Systems Tools",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Chapter 4, innovation is increasingly viewed as:",
+   "options": [
+    "An organisational activity",
+    "A purely technical activity of R&D laboratories",
+    "A random event outside management control",
+    "The work of lone inventors"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The chapter stresses innovation as a management process within the organisation.",
+    "vi": "Chương này nhấn mạnh đổi mới là một quá trình quản lý trong tổ chức."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Innovation is increasingly viewed as an organizational activity.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Thompson supplied radio cassette players to Citroën and later helped develop steering-wheel radio controls. This shows:",
+   "options": [
+    "A joint venture",
+    "A franchise",
+    "An industry cluster",
+    "Supplier relations developing into an alliance for new products"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The supplier relationship developed into an NPD alliance.",
+    "vi": "Quan hệ nhà cung cấp phát triển thành liên minh phát triển sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 22
+   },
+   "sourceQuote": "This led to an alliance in the development of new products.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which R&D strategy fits incremental growth of a business already in a strong position?",
+   "options": [
+    "Break the mould",
+    "Technology mastery",
+    "Competitive",
+    "Survival"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Technology mastery improves product and process relative to competition.",
+    "vi": "Làm chủ công nghệ: cải tiến sản phẩm và quy trình so với đối thủ."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 34
+   },
+   "sourceQuote": "Incremental growth of a business in a strong position",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Adding a colour ink-jet printer to an established line of ink-jet printers is an example of:",
+   "options": [
+    "Repositioning",
+    "Additions to existing lines",
+    "New-to-the-world products",
+    "Cost reductions"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "This is given as an addition to an existing line.",
+    "vi": "Đây là ví dụ bổ sung vào dòng sản phẩm hiện có."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 7
+   },
+   "sourceQuote": "adding color ink-jet printer was an addition to its established line of ink-jet printers",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm redesigns its product to make it cheaper to produce without changing what it does. This is classified as:",
+   "options": [
+    "New product lines",
+    "Cost reductions",
+    "Repositioning",
+    "New-to-the-world products"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Cost reductions are a listed class of new products.",
+    "vi": "Giảm chi phí là một loại sản phẩm mới."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Cost reductions",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "How does the chapter define technology transfer?",
+   "options": [
+    "The expansion of the science base through further basic research",
+    "The sale of a firm's patents exclusively to its competitors",
+    "The relocation of manufacturing to lower-cost countries",
+    "The application of technology to a new use or user"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Technology transfer is the process by which technology developed for one purpose is employed in a different application or by a new user. It increases use of the existing science/technology base rather than expanding it through more R&D.",
+    "vi": "Chuyển giao công nghệ là đưa công nghệ vào một ứng dụng mới hoặc cho một người dùng mới. Nó tận dụng nền tảng khoa học/công nghệ sẵn có ở lĩnh vực mới, chứ không mở rộng nền tảng đó bằng nghiên cứu thêm."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Technology Transfer is the application of technology to a new use or user.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, maintaining an optimum balance of cost, quality and availability in the formulae of present products is:",
+   "options": [
+    "Improved product",
+    "Replacement",
+    "Remerchandising",
+    "Reformulation"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Reformulation: no market change, improved technology.",
+    "vi": "Reformulation: thị trường không đổi, cải tiến công thức."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Reformulation To maintain an optimum balance of cost, quality and availability in the formulae of present products",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A haircut is produced at the same moment the customer receives it. Which characteristic is this?",
+   "options": [
+    "Services are heterogeneous",
+    "Services are perishable",
+    "Services are produced and consumed simultaneously",
+    "Services are intangible"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Production and consumption happen at once.",
+    "vi": "Sản xuất và tiêu dùng diễn ra đồng thời."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services are produced and consumed simultaneously",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, trying to increase sales to the types of consumers already served, with no technological change, is called:",
+   "options": [
+    "Diversification",
+    "Reformulation",
+    "Replacement",
+    "Remerchandising"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Remerchandising: strengthened market, no technological change.",
+    "vi": "Remerchandising: củng cố thị trường, không thay đổi công nghệ."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Remerchandising To increase sales to consumers of types now served by the company",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Airbus was formed in 1969 as a joint venture between:",
+   "options": [
+    "MBB (Germany) and Aerospatiale (France)",
+    "CASA and Siemens",
+    "Boeing and British Aerospace",
+    "Sony and Ericsson"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Airbus began with MBB and Aerospatiale; CASA and British Aerospace joined later.",
+    "vi": "Airbus khởi đầu từ MBB và Aerospatiale; CASA và British Aerospace tham gia sau."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 6
+   },
+   "sourceQuote": "a joint venture between the German firm MBB and the French firm Aerospatiale",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Launching new products into new markets is which Ansoff strategy?",
+   "options": [
+    "Market development strategy",
+    "Diversification strategy",
+    "Product development strategy",
+    "Market penetration strategy"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "New products + new markets = diversification (cell 4).",
+    "vi": "Sản phẩm mới + thị trường mới = đa dạng hóa."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 15
+   },
+   "sourceQuote": "4 Diversification strategy",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Technology transfer principally involves:",
+   "options": [
+    "Registering new trademarks",
+    "Cutting the firm's R&D budget",
+    "Increased utilisation of the existing science/technology base in new areas of application",
+    "Expanding the science base through further R&D"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "It uses the existing base in new areas rather than expanding it through more R&D.",
+    "vi": "Chuyển giao công nghệ tận dụng nền tảng sẵn có ở lĩnh vực mới, không mở rộng bằng R&D mới."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "the increased utilization of the existing science/technology base in new areas of application",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which topic is listed in the overview of Chapter 15 (7th)?",
+   "options": [
+    "Supplementary protection certificates",
+    "High attrition rates of new products",
+    "The prisoner's dilemma",
+    "The Boston box"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Overview includes valley of death, key activities, cross-functional teams, marketing/R&D interface, high attrition rates, 3M case.",
+    "vi": "Tổng quan gồm thung lũng chết, hoạt động chính, nhóm đa chức năng, giao diện marketing/R&D, tỷ lệ thất bại cao, ca 3M."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 3
+   },
+   "sourceQuote": "High attrition rates of new products",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In van der Panne's critical factors, which is a market-related factor?",
+   "options": [
+    "R&D intensity",
+    "Uniqueness",
+    "Timing of market entry",
+    "Management style"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Market-related: concentration, timing, competitive pressure, marketing.",
+    "vi": "Yếu tố thị trường: mức tập trung, thời điểm gia nhập, áp lực cạnh tranh, marketing."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 26
+   },
+   "sourceQuote": "Timing of market entry",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which question is part of product planning?",
+   "options": [
+    "How should the factory be financed?",
+    "What is the timing and sequence of the projects?",
+    "Which brand should be withdrawn first?",
+    "Who should be on the board of directors?"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Product planning asks which projects, the mix of the portfolio, and the timing and sequence of projects.",
+    "vi": "Lập kế hoạch sản phẩm hỏi: làm dự án nào, cơ cấu danh mục ra sao, thời điểm và trình tự dự án."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 9
+   },
+   "sourceQuote": "What is the timing and sequence of the projects?",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is one of the six approaches for allocating funds to R&D?",
+   "options": [
+    "A fixed relationship to turnover",
+    "Copying the competitor's share price",
+    "Random allocation each year",
+    "Spending whatever is left after dividends"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Approaches: inter-firm comparisons, fixed relation to turnover, fixed relation to profits, previous levels, costing an agreed programme, internal customer–contractor.",
+    "vi": "Sáu cách: so sánh liên doanh nghiệp, tỷ lệ cố định theo doanh thu, theo lợi nhuận, theo mức chi trước, tính chi phí chương trình, quan hệ khách hàng–nhà thầu nội bộ."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 36
+   },
+   "sourceQuote": "A fixed relationship to turnover",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Figure 7.1, IBM joined forces with Cisco in which sector?",
+   "options": [
+    "Cell phones",
+    "Oil services",
+    "Global security",
+    "Aircraft manufacturing"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "IBM formed many alliances to strengthen its business strategy.",
+    "vi": "IBM lập nhiều liên minh để củng cố chiến lược kinh doanh."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Cisco and IBM join forces in global security sector",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Illustration 6.2 is about which case?",
+   "options": [
+    "Apple suing Samsung for ripping off designs and features",
+    "Sony licensing Blu-ray",
+    "Coca-Cola keeping its recipe secret",
+    "Edison and Swan forming Ediswan"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The case shows how firms enforce design and feature rights.",
+    "vi": "Vụ việc cho thấy cách doanh nghiệp bảo vệ quyền về thiết kế và tính năng."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Read the case of “Apple sues Samsung for ripping off designs and features” Illustration 6.2.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Recognising the potential benefit of new information by linking it to internal needs and capabilities is which capability?",
+   "options": [
+    "Association",
+    "Assimilation",
+    "Application",
+    "Awareness"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Association = recognising potential benefit by associating information with internal needs and capabilities.",
+    "vi": "Liên kết (association) = nhận ra lợi ích tiềm năng bằng cách gắn thông tin với nhu cầu và năng lực nội bộ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Recognize the potential benefit of this information by associating it with internal organizational needs and capabilities;",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Chesbrough (2006), how has the process of innovation shifted?",
+   "options": [
+    "From open networks of partners to closed, internally controlled R&D laboratories",
+    "From product innovation to process innovation only",
+    "From closed systems internal to the firm to open systems involving players up and down the supply chain",
+    "From market-pull models to technology-push models"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Chesbrough argued innovation moved from closed, internal systems to open systems with many players across the supply chain, supported by the growing use of network theory.",
+    "vi": "Chesbrough cho rằng đổi mới đã chuyển từ hệ thống đóng trong nội bộ doanh nghiệp sang hệ thống mở với nhiều bên dọc chuỗi cung ứng."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 6
+   },
+   "sourceQuote": "the process of innovation has shifted even further from one of closed systems, internal to the firm, to a new mode of open systems",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "The resource-based perspective shifts strategic questions towards:",
+   "options": [
+    "\"What business are we in?\"",
+    "\"What is our corporate mission?\"",
+    "\"Who are our shareholders?\"",
+    "\"What are our key resources?\" and \"How can we use our core competencies?\""
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "RBP shifts away from mission/business-definition questions to key resources and core competencies.",
+    "vi": "Quan điểm nguồn lực chuyển trọng tâm sang nguồn lực chủ chốt và năng lực cốt lõi."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 5
+   },
+   "sourceQuote": "'What are our key resources?'",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "A UK firm wants a UK patent. According to the slides, what should it realistically budget?",
+   "options": [
+    "£50,000",
+    "£225",
+    "£1,000–£1,500",
+    "£10,000"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "£225 is only the application fee; protection in several countries costs about £10,000.",
+    "vi": "£225 chỉ là phí nộp đơn; bảo hộ ở nhiều nước tốn khoảng £10.000."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 11
+   },
+   "sourceQuote": "companies should be considering £1,000–£1,500 to obtain a UK patent.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the branding system, brand strategy leads first to:",
+   "options": [
+    "Product withdrawal",
+    "Buyer behaviour",
+    "Brand performance",
+    "Degree of branding"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Brand strategy → degree of branding → buyer perception and attitude…",
+    "vi": "Chiến lược thương hiệu → mức độ gắn thương hiệu → nhận thức người mua…"
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 23
+   },
+   "sourceQuote": "Brand strategy Degree of branding",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Sony licensing its Blu-ray technology to other manufacturers illustrates which reason for an alliance?",
+   "options": [
+    "Better relationships with strategic partners",
+    "Shared risk",
+    "Access to technology",
+    "Standardisation"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Licensing Blu-ray helped secure the industry standard.",
+    "vi": "Cấp phép Blu-ray giúp giành chuẩn ngành."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Standardisation Sony licensed their Blu-ray technology",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of these is NOT among the product performance criteria?",
+   "options": [
+    "Environmental impact",
+    "Safety in use",
+    "Number of shareholders",
+    "Durability"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Criteria include durability, safety in use, environmental impact, etc.",
+    "vi": "Tiêu chí gồm độ bền, an toàn khi dùng, tác động môi trường…"
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Durability",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What is typical of a joint venture?",
+   "options": [
+    "It is an informal relationship with suppliers",
+    "It is a licence to use another firm's trademark",
+    "It is a permanent merger of two firms into one",
+    "It is usually established for a specific project and ceases on its completion"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Joint ventures are usually set up for a specific project and end when it is complete (e.g. Sony-Ericsson).",
+    "vi": "Liên doanh thường lập cho một dự án cụ thể và kết thúc khi dự án xong (ví dụ Sony-Ericsson)."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 23
+   },
+   "sourceQuote": "They are usually established for a specific project and will cease on its completion.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following is NOT listed as an example of knowledge-intensive business services?",
+   "options": [
+    "Coal mining",
+    "Online retailers",
+    "ERP",
+    "Social networks such as LinkedIn"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Examples: ICT, internet, ERP, entertainment/gaming, social networks, online retailers.",
+    "vi": "Ví dụ KIBS: CNTT-TT, internet, ERP, giải trí/game, mạng xã hội, bán lẻ trực tuyến."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 6
+   },
+   "sourceQuote": "knowledge-intensive business services Information Communication technology Internet ERP",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which product performance criterion relates to how quickly and reliably goods reach customers?",
+   "options": [
+    "Attractive appearance",
+    "Technical sophistication",
+    "Efficient delivery",
+    "Operator comfort"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Efficient delivery is criterion 4.",
+    "vi": "\"Efficient delivery\" (giao hàng hiệu quả) là tiêu chí số 4."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Efficient delivery",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Europe, patent applications are published while pending. What does this allow?",
+   "options": [
+    "Applications stay secret until granted",
+    "Others can see the monopoly claimed and object to the Patent Office if there are grounds",
+    "The patent lasts longer than 20 years",
+    "Inventors can talk first and file later"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Publication lets others contest the validity of the claim.",
+    "vi": "Việc công bố cho phép người khác phản đối hiệu lực của yêu cầu bảo hộ."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 12
+   },
+   "sourceQuote": "This allows the chance to see what monopoly an inventor is claiming and object to the Patent Office",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the R&D plan, capability analysis means:",
+   "options": [
+    "Comparing R&D with sales",
+    "Forecasting competitors in ten years",
+    "Spreading risk across projects",
+    "Considering the company's own strengths and weaknesses to ensure it has the capabilities needed for the future"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "It is one of the four elements of the R&D plan.",
+    "vi": "Đây là một trong bốn yếu tố của kế hoạch R&D."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Companies have to consider their own strengths and weaknesses.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In \"interlinking systems of knowledge-transfer relationships\", what are the three levels of learning?",
+   "options": [
+    "Data, information and knowledge",
+    "Research, development and launch",
+    "Individual, group and organisation",
+    "Local, national and global"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Knowledge flows at individual, group and organisation levels, building skills, routines and finally capabilities embedded in the organisation.",
+    "vi": "Học tập diễn ra ở cấp cá nhân, nhóm và tổ chức; hình thành kỹ năng, thói quen và năng lực gắn vào tổ chức."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 24
+   },
+   "sourceQuote": "Individual Group Organisation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "eBay's huge investment in technology infrastructure to improve reliability and performance illustrates:",
+   "options": [
+    "New client interface",
+    "New service delivery system",
+    "Technological options",
+    "New service concept"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Infrastructure investment = new service delivery system.",
+    "vi": "Đầu tư hạ tầng = hệ thống cung cấp dịch vụ mới."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "New service delivery system Huge investment in technology infrastructure",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In network models, how is knowledge built up?",
+   "options": [
+    "Gradually over time as the project progresses from initial idea through development",
+    "All at once at launch",
+    "Only during idea screening",
+    "Only by the R&D department"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Knowledge accumulates gradually through the project.",
+    "vi": "Tri thức tích lũy dần theo tiến trình dự án."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 25
+   },
+   "sourceQuote": "This knowledge is built up gradually over time as the project progresses",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 4.1, what do efficient day-to-day operations require?",
+   "options": [
+    "Stable routines in stable and controlled environments",
+    "A loose and flexible environment",
+    "Room to try out new ideas",
+    "No routines at all"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Efficiency needs stable routines; creativity needs a loose, flexible environment.",
+    "vi": "Hiệu quả cần quy trình ổn định; sáng tạo cần môi trường linh hoạt."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 19
+   },
+   "sourceQuote": "require stable routines. This is usually achieved in stable and controlled environments.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "Stereolithography builds parts layer by layer by tracing a laser beam on a vat of liquid ____.",
+   "acceptedAnswers": [
+    "photopolymer"
+   ],
+   "explanation": {
+    "en": "The laser hardens each layer.",
+    "vi": "Tia laser làm cứng từng lớp."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "by tracing a laser beam on the surface of a vat of liquid photopolymer.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "A publisher is a good example of an intellectual ____.",
+   "acceptedAnswers": [
+    "landlord"
+   ],
+   "explanation": {
+    "en": "Intellectual landlord.",
+    "vi": "Intellectual landlord."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 12
+   },
+   "sourceQuote": "a good example of an intellectual landlord is a publisher.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "In the overview of NPD stages, the stage between idea screening and business analysis is concept ____.",
+   "acceptedAnswers": [
+    "testing"
+   ],
+   "explanation": {
+    "en": "Concept testing.",
+    "vi": "Thử nghiệm khái niệm."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Concept testing",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "A business model answers the question: how will a business make ____ from its technology?",
+   "acceptedAnswers": [
+    "money"
+   ],
+   "explanation": {
+    "en": "This leads to questions about customers, value, revenue and costs.",
+    "vi": "Câu hỏi này dẫn đến các câu hỏi về khách hàng, giá trị, doanh thu và chi phí."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 3
+   },
+   "sourceQuote": "How will business make money from their technology?",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "A new product concept is the overlap of need, form and ____.",
+   "acceptedAnswers": [
+    "technology"
+   ],
+   "explanation": {
+    "en": "Need, form, technology.",
+    "vi": "Nhu cầu, hình thức, công nghệ."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Need Form Technology",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Sequential service development models are also called Stage-____ models.",
+   "acceptedAnswers": [
+    "Gate"
+   ],
+   "explanation": {
+    "en": "Stage-Gate models.",
+    "vi": "Mô hình Stage-Gate."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Stage-Gate® models",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "A reactive strategy may involve filling out product ____ with different sizes or added features.",
+   "acceptedAnswers": [
+    "lines",
+    "line"
+   ],
+   "explanation": {
+    "en": "This avoids leaving small segments as entry points for competitors.",
+    "vi": "Tránh để lại phân khúc nhỏ cho đối thủ thâm nhập."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 12
+   },
+   "sourceQuote": "A reactive strategy could involve filling out product lines with different product sizes or added features",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "Besides dependence on a supplier, a risk of outsourcing is knowledge ____.",
+   "acceptedAnswers": [
+    "leakage"
+   ],
+   "explanation": {
+    "en": "Know-how may leak to suppliers.",
+    "vi": "Bí quyết có thể rò rỉ sang nhà cung cấp."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Knowledge leakage",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Name the seven models of new product development.",
+   "modelAnswer": "Departmental-stage models; activity-stage models and concurrent engineering; cross-functional models (teams); decision-stage models; conversion-process models; response models; network models.",
+   "keyPoints": [
+    "Departmental-stage and activity-stage",
+    "Cross-functional and decision-stage",
+    "Conversion-process, response and network"
+   ],
+   "explanation": {
+    "en": "Slide 20.",
+    "vi": "Slide 20."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Models of new product development",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "List the six parts of the business model (Chesbrough and Rosenbloom).",
+   "modelAnswer": "Value proposition, market segment, value chain structure, revenue generation and margins, position in the value network, and competitive strategy.",
+   "keyPoints": [
+    "Value proposition and market segment",
+    "Value chain structure and revenue generation/margins",
+    "Position in value network and competitive strategy"
+   ],
+   "explanation": {
+    "en": "Slide 7 table.",
+    "vi": "Bảng slide 7."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Parts of the business model",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Give three examples of how customers can provide input into the new service development process.",
+   "modelAnswer": "Idea generation: state needs and problems, identify gaps. Idea screening: suggest features, react to concepts. Service design: jointly develop blueprints. Personnel training: participate in simulated delivery. Test marketing: comment on the marketing plan. Commercialisation: adopt as a trial and spread word of mouth.",
+   "keyPoints": [
+    "First stage with customer activity",
+    "Second stage with customer activity",
+    "Third stage with customer activity"
+   ],
+   "explanation": {
+    "en": "Slide 21.",
+    "vi": "Slide 21."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Customers’ input into the new service development process",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Why has innovation in services been hard to understand from the traditional view, and what has driven new services?",
+   "modelAnswer": "The intangibility of services makes it difficult for the traditional (manufacturing) view to understand innovation in services. The development of internet-based firms such as eBay has driven the development of new services.",
+   "keyPoints": [
+    "Intangibility makes service innovation hard to understand",
+    "Internet-based firms (e.g. eBay) drive new services"
+   ],
+   "explanation": {
+    "en": "See the introduction slides.",
+    "vi": "Xem các slide giới thiệu."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "The intangibility of services clearly makes it difficult for the traditional view to understand innovation within services.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Where do new service development models come from, and what are the two main types?",
+   "modelAnswer": "They are derived from process models originally created for developing manufactured products. The two main types are sequential service development models (Stage-Gate) and concurrent service development models.",
+   "keyPoints": [
+    "Derived from manufacturing product development models",
+    "Sequential (Stage-Gate) models",
+    "Concurrent models"
+   ],
+   "explanation": {
+    "en": "See \"New service development models\".",
+    "vi": "Xem slide mô hình phát triển dịch vụ mới."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "New service development models are derived from the process models",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What is a reactive competitive strategy in product planning? Give an example.",
+   "modelAnswer": "Competitive strategy can drive new product planning in the short or long term. A reactive strategy responds to competitors, for example by filling out product lines with different sizes or added features so that small market segments are not left unattended as entry points for a new competitor.",
+   "keyPoints": [
+    "Responds to competitors",
+    "Example: filling out product lines with sizes/features",
+    "Avoids leaving segments as entry points"
+   ],
+   "explanation": {
+    "en": "See \"Product strategy (Competitive strategy)\".",
+    "vi": "Xem slide chiến lược sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 12
+   },
+   "sourceQuote": "A reactive strategy could involve filling out product lines",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "List the stages of the NPD process in order.",
+   "modelAnswer": "Idea generation, idea screening, concept testing, business analysis, product development, test marketing, commercialisation, monitoring and evaluation.",
+   "keyPoints": [
+    "Idea generation → screening → concept testing",
+    "Business analysis → product development",
+    "Test marketing → commercialisation → monitoring"
+   ],
+   "explanation": {
+    "en": "Overview of NPD theories (slide 19).",
+    "vi": "Slide 19."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Idea generation Idea screening Concept testing",
+   "cognitive": "nhớ"
+  }
+ ]
+}

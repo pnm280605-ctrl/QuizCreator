@@ -71,9 +71,12 @@ describe('file đề có sẵn trong src/data/builtin', async () => {
   const dir = new URL('../src/data/builtin/', import.meta.url);
   const names = readdirSync(dir).filter((f) => f.endsWith('.json'));
   it('có đề', () => expect(names.length).toBeGreaterThan(0));
-  it.each(names)('%s hợp lệ, không có chương bị loại', (n) => {
+  it.each(names)('%s hợp lệ, không có chương bị loại, chương trước giữa kỳ chỉ trắc nghiệm', (n) => {
     const quiz = parseQuizFile(readFileSync(new URL(n, dir), 'utf8'));
     const files = quiz.questions.map((q) => q.source.fileName);
     expect(files.some((f) => /^(Ch01|Ch05|Ch12|Ch10_6th)/.test(f))).toBe(false);
+    // Chương trước giữa kỳ (Ch4, 6, 7, 8, 9) chỉ có trắc nghiệm.
+    const before = quiz.questions.filter((q) => /^Ch0[46789]/.test(q.source.fileName));
+    expect(before.every((q) => q.type === 'mcq')).toBe(true);
   });
 });

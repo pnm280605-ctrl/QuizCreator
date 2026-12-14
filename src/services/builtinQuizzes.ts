@@ -54,12 +54,12 @@ function readSeen(store: SeenStore): string[] {
 }
 
 /**
- * Tên các đề có sẵn của phiên bản cũ (có các chương không thi: Ch1, Ch5, Ch10 6th, Ch12).
- * Xóa khỏi trình duyệt nếu chưa có bài làm; đề đã có bài làm được giữ để không mất lịch sử.
+ * Tên các đề có sẵn của các phiên bản cũ: bản đầu (có Ch1, Ch5, Ch10 6th, Ch12) và bản v2
+ * (chương trước giữa kỳ còn tự luận). Xóa khỏi trình duyệt nếu chưa có bài làm;
+ * đề đã có bài làm được giữ để không mất lịch sử.
  */
-export const RETIRED_TITLES: readonly string[] = Array.from(
-  { length: 10 },
-  (_, i) => `Product Management – Đề ${String(i + 1).padStart(2, '0')} (35 TN + 15 TL)`,
+export const RETIRED_TITLES: readonly string[] = ['', ' v2'].flatMap((v) =>
+  Array.from({ length: 10 }, (_, i) => `Product Management – Đề ${String(i + 1).padStart(2, '0')}${v} (35 TN + 15 TL)`),
 );
 
 /** Xóa các đề cũ chưa có bài làm. Trả về số đề đã xóa. */

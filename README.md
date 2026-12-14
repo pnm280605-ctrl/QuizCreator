@@ -30,7 +30,7 @@ npm run build      # build ra thư mục dist/
 
 ## Cách dùng
 
-1. Mở app là có sẵn **10 đề Product Management** (50 câu mỗi đề: 35 trắc nghiệm, 8 điền khuyết, 7 trả lời ngắn; không gồm Ch1, Ch5, Ch10 6th và Ch12). Muốn thêm đề khác: trang **Đề thi** → **Chọn file đề…** → chọn một hay nhiều file `.json` (định dạng ở dưới).
+1. Mở app là có sẵn **10 đề Product Management** (50 câu mỗi đề: 35 trắc nghiệm, 8 điền khuyết, 7 trả lời ngắn; không gồm Ch1, Ch5, Ch10 6th và Ch12; các chương trước giữa kỳ Ch4, 6, 7, 8, 9 chỉ có trắc nghiệm). Muốn thêm đề khác: trang **Đề thi** → **Chọn file đề…** → chọn một hay nhiều file `.json` (định dạng ở dưới).
 2. Bấm **Làm bài**. Mặc định hiện **từng câu** (chuyển sang **Cả đề** nếu muốn xem tất cả).
 3. Trả lời rồi bấm **Kiểm tra** (bỏ trống thì nút là **Xem đáp án**). Câu được khóa lại và hiện ngay:
    - Trắc nghiệm: phương án đúng tô xanh, phương án bạn chọn sai tô đỏ.

@@ -1,0 +1,1027 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 02 v3 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "In NPD terminology, \"production\" is:",
+   "options": [
+    "The product produced by the scale-up manufacturing process",
+    "The fuzzy front end",
+    "Precise product details",
+    "A method for utility values"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Production = product from scale-up manufacturing.",
+    "vi": "Sản xuất = sản phẩm từ quá trình mở rộng sản xuất."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "The product produced by the scale-up manufacturing process.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "For a car, wheels, transmission, an engine and a rudimentary chassis make up Levitt's:",
+   "options": [
+    "Core product",
+    "Potential product",
+    "Augmented product",
+    "Expected product"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The core product comprises the essential basics needed to compete in a product market.",
+    "vi": "Sản phẩm cốt lõi gồm những thứ cơ bản nhất để cạnh tranh trên thị trường."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 15
+   },
+   "sourceQuote": "a car needs wheels, transmission, engine and a rudimentary chassis.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the underlying rationale of the science park model?",
+   "options": [
+    "Academic scientists get the opportunity to take laboratory ideas and develop them into real products",
+    "Firms can avoid working with universities",
+    "Universities can sell trademarks",
+    "Governments can own all patents"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Science parks link industry with a centre of excellence so lab ideas become products.",
+    "vi": "Khu khoa học giúp nhà khoa học biến ý tưởng phòng thí nghiệm thành sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "academic scientists will have the opportunity to take laboratory ideas and develop them into real products.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Intellectual property legal rights over the past few years have fundamentally affected the activities of:",
+   "options": [
+    "Stock markets",
+    "Labour markets",
+    "Industry clusters",
+    "Grey markets"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Grey markets sell branded goods outside the owner's authorised channels.",
+    "vi": "Thị trường xám bán hàng có thương hiệu ngoài kênh được chủ sở hữu cho phép."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 4
+   },
+   "sourceQuote": "fundamentally affected the activities of so-called grey markets",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Registered designs protect:",
+   "options": [
+    "A company's name forever",
+    "The outward appearance of an article, for up to 15 years",
+    "The function of an invention for 20 years",
+    "Literary works for life"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Registered designs protect outward appearance, up to 15 years.",
+    "vi": "Kiểu dáng đăng ký bảo hộ hình dáng bên ngoài tới 15 năm."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 7
+   },
+   "sourceQuote": "As protected by registration, is for the outward appearance of an article and provides exclusive rights for up to 15 years",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In \"linking external technology to internal capabilities\", which activity sits at the centre, joining the commercial and technological knowledge bases?",
+   "options": [
+    "Licensing",
+    "Application",
+    "Association",
+    "Awareness"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Internal scanning on both sides feeds into association, which links commercial and technological knowledge.",
+    "vi": "Hoạt động quét nội bộ hai phía hội tụ vào \"association\", nối kho tri thức thương mại và công nghệ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 22
+   },
+   "sourceQuote": "Association",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the photocopying industry, microprocessor and paper-handling technologies are examples of:",
+   "options": [
+    "Core technologies",
+    "Emerging technologies",
+    "Complementary technologies",
+    "Peripheral technologies"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Complementary technologies are additional technologies essential in product development; photographic technology is core, software is peripheral, telecoms is emerging.",
+    "vi": "Công nghệ bổ trợ là công nghệ thêm vào nhưng thiết yếu; công nghệ chụp ảnh là cốt lõi, phần mềm là ngoại vi, viễn thông là mới nổi."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 28
+   },
+   "sourceQuote": "including microprocessor technology and paper-handling technology",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the chapter, why have firms developed linkages with firms all over the world?",
+   "options": [
+    "Expertise is spread globally, e.g. US strength in market innovation and Asian strength in quality and efficiency",
+    "To avoid all competition",
+    "To reduce the number of products",
+    "Because laws require it"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Complementary global expertise drives alliances.",
+    "vi": "Chuyên môn bổ trợ trên toàn cầu thúc đẩy liên minh."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Japanese and Asian firms have extensive skills in the areas of quality and production efficiencies.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Why can \"beef\" be registered as a trademark for clothing but not for a range of foods?",
+   "options": [
+    "Food trademarks are not allowed",
+    "A trademark must be distinctive and must not describe the product it relates to",
+    "Clothing has no trademark rules",
+    "Only one-syllable words can be trademarks"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Other food traders would reasonably need the word \"beef\"; for clothing it is distinctive.",
+    "vi": "Các nhà kinh doanh thực phẩm khác cần dùng từ \"beef\"; với quần áo thì từ này có tính phân biệt."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 19
+   },
+   "sourceQuote": "It should not describe in any way the product or service to which it relates",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Pharmaceutical companies with a patented product usually have how long to develop brand loyalty?",
+   "options": [
+    "1–2 years",
+    "Between 10 and 20 years",
+    "About 50 years",
+    "Unlimited time"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "They have 10–20 years before generics arrive.",
+    "vi": "Họ có 10–20 năm trước khi thuốc generic xuất hiện."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 15
+   },
+   "sourceQuote": "will usually have between 10 and 20 years to develop a brand and brand loyalty.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which statement is a CLOSED innovation principle?",
+   "options": [
+    "To profit from R&D, we must discover, develop, produce and ship it ourselves",
+    "If we make the best use of internal and external ideas, we will win",
+    "External R&D can create significant value",
+    "We don't have to originate the research in order to profit from it"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Doing everything internally is the closed principle; the others are open principles.",
+    "vi": "Tự làm mọi thứ trong nội bộ là nguyên tắc đóng; các phương án khác là nguyên tắc mở."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "To profit from R&D, we must discover, develop, produce and ship it ourselves.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Among the 16 business models, what does an IP broker do?",
+   "options": [
+    "Creates or designs products that can then be sold",
+    "Buys and sells intellectual property on its own account",
+    "Mediates between the buyer and seller of intellectual property",
+    "Owns intellectual property and earns from it, as a publisher does"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "An IP broker mediates between buyer and seller and manages the steps of a deal (purchase, sale, licence or marketing of IP). Buying and selling on its own account is the IP trader; a publisher is an intellectual landlord.",
+    "vi": "Môi giới sở hữu trí tuệ đứng giữa bên mua và bên bán, quản lý các bước tạo giao dịch. Tự mua bán là \"IP trader\"; nhà xuất bản là \"intellectual landlord\"."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 13
+   },
+   "sourceQuote": "An intellectual property broker mediates between the buyer and seller of intellectual property (IP)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Afuah's matrix, a core competence with LOW imitability leads to:",
+   "options": [
+    "Negligible profits",
+    "Short-term profits",
+    "Long-term profits",
+    "No profits"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Core + low imitability = long-term profits.",
+    "vi": "Cốt lõi + khó bắt chước = lợi nhuận dài hạn."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Long-term profits",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which business model question concerns the customer side?",
+   "options": [
+    "What is the cost structure?",
+    "How does it reach, acquire and keep customers?",
+    "What is the profit margin?",
+    "How does it generate revenue?"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Reaching, acquiring and keeping customers is a customer question.",
+    "vi": "Tiếp cận, thu hút và giữ khách là câu hỏi về khách hàng."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 4
+   },
+   "sourceQuote": "How does it reach, acquire, and keep customers?",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which view about marketing people is held by technical people in Table 15.2?",
+   "options": [
+    "They are interested only in technology",
+    "They cannot make up their minds",
+    "They have no idea of the real world",
+    "They have a very narrow view of the world"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Technical people think marketing cannot make up their minds.",
+    "vi": "Kỹ thuật cho rằng marketing không quyết đoán."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Cannot make up their minds",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the 16 business models, an inventor/creator is:",
+   "options": [
+    "A firm that rents out physical assets",
+    "A firm that only distributes others' goods",
+    "A firm that mediates between buyers and sellers of IP",
+    "An individual who creates or designs products that can then be sold to generate money"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Inventors/creators create or design products that can then be sold.",
+    "vi": "Nhà phát minh/sáng tạo là cá nhân tạo ra hoặc thiết kế sản phẩm để bán."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 11
+   },
+   "sourceQuote": "individuals create or design products that can then be sold to generate money.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT one of the criteria a patent must meet to benefit from legal protection?",
+   "options": [
+    "Industrial application",
+    "Novelty",
+    "Commercial success",
+    "Inventive step"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The three criteria are novelty, inventive step and industrial application.",
+    "vi": "Ba tiêu chí là: tính mới, trình độ sáng tạo và khả năng áp dụng công nghiệp."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 9
+   },
+   "sourceQuote": "1. novelty; 2. inventive step; 3. industrial application.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the slides, protecting an invention in a reasonable number of countries is likely to cost about:",
+   "options": [
+    "£225",
+    "£1,000",
+    "£10,000",
+    "£100"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "A UK patent alone costs about £1,000–£1,500 in practice.",
+    "vi": "Riêng bằng sáng chế ở Anh thực tế tốn khoảng £1.000–£1.500."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 11
+   },
+   "sourceQuote": "protection in a reasonable number of countries is likely to cost more like £10,000.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A supplier suggests a new material that could improve a firm's product. Which source of business opportunity is this?",
+   "options": [
+    "Existing products",
+    "Customers and vendors",
+    "Brainstorming",
+    "Unexploited patents"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Customers and vendors are a listed source.",
+    "vi": "Khách hàng và nhà cung cấp là một nguồn."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Customers and vendors",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm's ability to generate profits from its technology assets depends on:",
+   "options": [
+    "The level of protection over these assets and how easily others can imitate the competencies",
+    "The number of products it sells",
+    "The size of its marketing budget only",
+    "The age of its technology"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Protection and low imitability let firms capture profits.",
+    "vi": "Mức bảo hộ và khó bắt chước giúp doanh nghiệp giữ được lợi nhuận."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Firm's ability to generate profits from its technology assets depends on the level of protection it has over these assets",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Napster and iTunes created a new business model described as:",
+   "options": [
+    "A fast way to search the internet",
+    "Gambling from home",
+    "No-frills air travel",
+    "A new way to buy and download music"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Music retailers offering downloads.",
+    "vi": "Bán lẻ âm nhạc qua tải về."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 6
+   },
+   "sourceQuote": "A new way to buy and download music",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which carmaker is shown using metal 3D printing to drive the factory of the future?",
+   "options": [
+    "BMW",
+    "Volkswagen",
+    "Toyota",
+    "Ford"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The video: Ford uses metal 3D printing.",
+    "vi": "Video: Ford dùng in 3D kim loại."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Ford uses Metal 3D Printing",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which model of NPD is listed alongside departmental-stage and activity-stage models?",
+   "options": [
+    "Diffusion models",
+    "Prisoner's dilemma models",
+    "Ferret models",
+    "Decision-stage models"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Decision-stage models are in the list.",
+    "vi": "Mô hình theo quyết định có trong danh sách."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Decision-stage models;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, seeking new and better ingredients or formulation based on technology not yet employed is:",
+   "options": [
+    "New use",
+    "Reformulation",
+    "Product line extension",
+    "Replacement"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Replacement: no market change, new technology.",
+    "vi": "Replacement: thị trường không đổi, công nghệ mới."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Replacement To seek new and better ingredients or formulation",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "From what are new service development models derived?",
+   "options": [
+    "Models of technology diffusion",
+    "Financial accounting models",
+    "Process models originally created for developing manufactured products",
+    "Legal models of intellectual property"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "They derive from manufacturing NPD process models: sequential (Stage-Gate) and concurrent.",
+    "vi": "Chúng bắt nguồn từ mô hình quy trình phát triển sản phẩm hữu hình: tuần tự (Stage-Gate) và đồng thời."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "New service development models are derived from the process models that initially were created for the development of manufactured products.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is an advantage of licensing?",
+   "options": [
+    "Full control of the licensee's pricing",
+    "Guaranteed market leadership",
+    "Stronger internal technology development",
+    "Speed of entry to different technologies and reduced cost of technology development"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The risk is neglecting internal technology development.",
+    "vi": "Rủi ro là lơ là phát triển công nghệ nội bộ."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 20
+   },
+   "sourceQuote": "speed of entry to different technologies and reduced cost of technology development",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The classical (scientific management) perspective contributed to the dominance of which model of innovation?",
+   "options": [
+    "The technology-push model",
+    "The market-pull model",
+    "The network model",
+    "The open innovation model"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "This school contributed to the dominance of the technology-push model.",
+    "vi": "Trường phái này góp phần làm mô hình \"đẩy công nghệ\" chiếm ưu thế."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 13
+   },
+   "sourceQuote": "This school of thought contributed to the dominance of the 'technology-push' model of innovation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Why do pharmaceutical drugs face heavy competition once their patents expire?",
+   "options": [
+    "They cannot be branded",
+    "They are relatively easy to copy",
+    "Generic drugs are illegal",
+    "They are always unprofitable"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Generics can enter quickly, cutting market share by up to 85%.",
+    "vi": "Thuốc generic vào thị trường nhanh, làm thị phần giảm tới 85%."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Pharmaceutical drugs are relatively easy to copy.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In \"linking external technology to internal capabilities\", what feeds each knowledge base from outside the firm?",
+   "options": [
+    "External scanning and networking",
+    "Price competition",
+    "Brand advertising",
+    "Patent expiry"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Both the commercial and technological knowledge bases are fed by external scanning and networking.",
+    "vi": "Cả kho tri thức thương mại và công nghệ được nuôi bằng quét thông tin bên ngoài và kết nối mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 22
+   },
+   "sourceQuote": "External scanning and networking",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What does the Edison and Swan light-bulb story illustrate?",
+   "options": [
+    "Others may independently develop the same idea at the same time",
+    "Secrets are never discovered",
+    "Trademarks protect inventions",
+    "Patents always prevent competition"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "This is why keeping an idea secret is risky.",
+    "vi": "Đây là lý do giữ bí mật ý tưởng có rủi ro."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Thomas Edison and Joseph Swan, who independently invented the light bulb simultaneously either side of the Atlantic.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which example is given for the science park model?",
+   "options": [
+    "IBM and Cisco",
+    "eBay and PayPal",
+    "Stanford University and Silicon Valley",
+    "Sony and Ericsson"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Stanford and Silicon Valley illustrate the science park model.",
+    "vi": "Stanford và Thung lũng Silicon là ví dụ của mô hình khu khoa học."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Examples are Stanford University and Silicon Valley",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The \"market segment\" part of a business model refers to:",
+   "options": [
+    "The firm's position in the value chain",
+    "The group of customers to target",
+    "The firm's suppliers",
+    "The firm's pricing method"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Market segment = the group of customers to target.",
+    "vi": "Phân khúc thị trường = nhóm khách hàng mục tiêu."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Market segment The group of customers to target",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which view about technical people is held by marketing people in Table 15.2?",
+   "options": [
+    "They are not interested in the scientist's problems",
+    "They are too quick in introducing new products",
+    "They cannot make up their minds",
+    "They should be kept away from customers"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Marketing thinks technical people should be kept away from customers.",
+    "vi": "Marketing cho rằng nên để kỹ thuật tránh xa khách hàng."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Should be kept away from customers",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Scheuing and Johnson's sequential service development model, what are the three main phases?",
+   "options": [
+    "Planning, outsourcing and launch",
+    "Discovery, pre-NPD and commercialisation",
+    "Awareness, association and application",
+    "Idea generation, evaluation and realisation"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The 15 steps are grouped into idea generation, evaluation and realisation.",
+    "vi": "15 bước được nhóm thành ba giai đoạn: tạo ý tưởng, đánh giá và hiện thực hóa."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Idea generation ... Evaluation ... Realisation",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In van der Panne's critical factors, which is a project-related factor?",
+   "options": [
+    "Organisational heritage",
+    "Relative price",
+    "Top management support",
+    "Timing of market entry"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Project-related: complementarity, management style, top management support.",
+    "vi": "Yếu tố dự án: tính bổ trợ, phong cách quản lý, hỗ trợ lãnh đạo."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 26
+   },
+   "sourceQuote": "Project-related factors: Complementarity Management style Top management support",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The share-growth matrix is also known as the Boston ____.",
+   "acceptedAnswers": [
+    "box",
+    "matrix"
+   ],
+   "explanation": {
+    "en": "The Boston box plots market share against market growth.",
+    "vi": "Boston box (ma trận BCG) dùng thị phần và tăng trưởng thị trường."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 13
+   },
+   "sourceQuote": "share-growth matrix, or Boston box",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "____'s directional policy matrix is one of the clearest ways of identifying the growth options of a business.",
+   "acceptedAnswers": [
+    "Ansoff",
+    "Ansoffs"
+   ],
+   "explanation": {
+    "en": "Ansoff's matrix.",
+    "vi": "Ma trận Ansoff."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Ansoff's directional policy matrix",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Specialised business services that provide critical inputs to firms in all sectors are called knowledge-intensive business services, abbreviated ____.",
+   "acceptedAnswers": [
+    "KIBS"
+   ],
+   "explanation": {
+    "en": "KIBS = knowledge-intensive business services.",
+    "vi": "KIBS là viết tắt của dịch vụ kinh doanh thâm dụng tri thức."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 4
+   },
+   "sourceQuote": "knowledge-intensive business services (KIBS)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Nowadays, ____ are competing rather than individual firms.",
+   "acceptedAnswers": [
+    "networks"
+   ],
+   "explanation": {
+    "en": "Activities across the network must be coordinated.",
+    "vi": "Các hoạt động trong mạng lưới phải được phối hợp."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Nowadays, networks are competing, rather than individual firms",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In \"the tangibility of knowledge\", the element with the highest intangibility and lowest relevance to the firm is ____.",
+   "acceptedAnswers": [
+    "data"
+   ],
+   "explanation": {
+    "en": "Data is the most intangible, least relevant.",
+    "vi": "Dữ liệu vô hình nhất, ít liên quan nhất."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Data",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Research suggests that only ____ per cent of new products are new to both the market and the company.",
+   "acceptedAnswers": [
+    "10",
+    "ten"
+   ],
+   "explanation": {
+    "en": "Most new products are new to the company only or are improvements.",
+    "vi": "Phần lớn sản phẩm mới chỉ mới với công ty hoặc là cải tiến."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 3
+   },
+   "sourceQuote": "only 10 % of new products introduced are new to both the market and the company.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "India is now viewed as a knowledge services ____ (KSC).",
+   "acceptedAnswers": [
+    "cluster"
+   ],
+   "explanation": {
+    "en": "KSC = knowledge services cluster.",
+    "vi": "KSC = cụm dịch vụ tri thức."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 8
+   },
+   "sourceQuote": "India is now viewed as a knowledge services cluster (KSC).",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Johnson and Jones's matrix is a development of ____'s directional policy matrix.",
+   "acceptedAnswers": [
+    "Ansoff",
+    "Ansoffs"
+   ],
+   "explanation": {
+    "en": "It develops Ansoff's matrix by replacing product with technology.",
+    "vi": "Nó phát triển từ ma trận của Ansoff."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 16
+   },
+   "sourceQuote": "A development of Ansoff's directional policy matrix",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Name and briefly explain the four capabilities an organisation needs to benefit from technology transfer.",
+   "modelAnswer": "Awareness: searching and scanning for information new to the organisation. Association: recognising its potential benefit by linking it to internal needs and capabilities. Assimilation: communicating these opportunities within the organisation. Application: applying them for competitive advantage.",
+   "keyPoints": [
+    "Awareness – search and scan for new information",
+    "Association – recognise benefit by linking to internal needs",
+    "Assimilation – communicate opportunities within the organisation",
+    "Application – apply for competitive advantage"
+   ],
+   "explanation": {
+    "en": "Slides 19–20.",
+    "vi": "Slide 19–20."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Search and scan for information that is new to the organization (awareness);",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "List four characteristics of services shown in \"services as a process\".",
+   "modelAnswer": "Services are intangible; heterogeneous; perishable; produced and consumed simultaneously; co-produced by the consumer.",
+   "keyPoints": [
+    "First characteristic",
+    "Second characteristic",
+    "Third characteristic",
+    "Fourth characteristic"
+   ],
+   "explanation": {
+    "en": "Any four of the five.",
+    "vi": "Bốn trong năm đặc điểm."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services as a process",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "List the six classes of new products and give one example.",
+   "modelAnswer": "New-to-the-world products (Sony Walkman); new product lines (Samsung phones); additions to existing lines (colour ink-jet printer); improvements and revisions; cost reductions; repositionings (new applications for existing products).",
+   "keyPoints": [
+    "At least three classes named correctly",
+    "Remaining classes named correctly",
+    "A correct example"
+   ],
+   "explanation": {
+    "en": "Slides 7–8.",
+    "vi": "Slide 7–8."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Classification of new products",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What is a business model? List four questions it must address.",
+   "modelAnswer": "A business model explains how a business will make money from its technology. It addresses questions such as: who is the target customer, what customer problem it solves, what value it delivers, how it reaches/acquires/keeps customers, how it differentiates its offering, how it generates revenue, what the cost structure is and what the profit margin is.",
+   "keyPoints": [
+    "How the business makes money from its technology",
+    "Customer questions (target customer, problem, value, reach/keep)",
+    "Finance questions (revenue, cost structure, profit margin)"
+   ],
+   "explanation": {
+    "en": "Slides 3–4.",
+    "vi": "Slide 3–4."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 3
+   },
+   "sourceQuote": "How will business make money from their technology?",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Explain the four main types of service processes and the two parameters behind them.",
+   "modelAnswer": "Services are classified by volume per unit and process variety. Capability: high variety, low volume (e.g. KIBS). Complexity: high variety, high volume. Simplicity: low variety, low volume. Commodity: low variety, high volume (e.g. fast-food restaurants).",
+   "keyPoints": [
+    "Parameters: volume and variety",
+    "Capability and complexity explained",
+    "Simplicity and commodity explained"
+   ],
+   "explanation": {
+    "en": "Slides 10–11.",
+    "vi": "Slide 10–11."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Four main types of service processes",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What did Chesbrough (2006) argue about how the innovation process has changed, and what supports this view?",
+   "modelAnswer": "He argued that innovation has shifted from closed systems internal to the firm to open systems involving many players up and down the supply chain. This is supported by the increasing application of network theory in business management.",
+   "keyPoints": [
+    "Shift from closed internal systems",
+    "To open systems with players along the supply chain",
+    "Supported by growing use of network theory"
+   ],
+   "explanation": {
+    "en": "See the open innovation slide.",
+    "vi": "Xem slide đổi mới mở."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Chesbrough (2006) argued that the process of innovation has shifted even further from one of closed systems",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "List four benefits of using product platforms.",
+   "modelAnswer": "Reduced cost of production; shared components between models; reduced R&D lead times; reduced systemic complexity; better learning across projects; improved ability to update products.",
+   "keyPoints": [
+    "First benefit",
+    "Second benefit",
+    "Third benefit",
+    "Fourth benefit"
+   ],
+   "explanation": {
+    "en": "Any four of the six benefits on slide 8.",
+    "vi": "Bốn trong sáu lợi ích ở slide 8."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "The benefits gained through using product platforms are",
+   "cognitive": "nhớ"
+  }
+ ]
+}

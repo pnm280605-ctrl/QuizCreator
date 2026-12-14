@@ -1,0 +1,1025 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 04 v3 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "Which is one of the three strategic roles of R&D as viewed by the business?",
+   "options": [
+    "Advertising",
+    "Recruiting staff",
+    "Selling patents only",
+    "Exploratory research to develop understanding of technology"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Roles: R&D for existing businesses, drive new businesses, exploratory research.",
+    "vi": "Vai trò: R&D cho kinh doanh hiện có, thúc đẩy kinh doanh mới, nghiên cứu khám phá."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 23
+   },
+   "sourceQuote": "3 Exploratory research",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which statement about Nike as a network firm is correct?",
+   "options": [
+    "It only sells in the United States",
+    "It owns all its factories and shops",
+    "It outsources its brand management",
+    "It undertakes research, design and development but uses networks of manufacturers and distributors"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Nike owns and manages the brand.",
+    "vi": "Nike sở hữu và quản lý thương hiệu."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 27
+   },
+   "sourceQuote": "It undertakes research, design and development, but has a network of manufacturers in Asia, India and South America.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "A strategic alliance is:",
+   "options": [
+    "A firm's internal R&D department",
+    "Any cooperative effort between two or more independent organisations to develop, manufacture or sell products or services",
+    "The full merger of two firms",
+    "A government regulation on competition"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Strategic alliance = cooperation between independent organisations.",
+    "vi": "Liên minh chiến lược = hợp tác giữa các tổ chức độc lập để phát triển, sản xuất hoặc bán."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 4
+   },
+   "sourceQuote": "any cooperative effort between two or more independent organizations",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Launching a new, improved washing detergent is which example of \"newness\" in Table 13.1?",
+   "options": [
+    "Changing the application advice",
+    "Changing the performance capabilities of the product",
+    "Changing the availability",
+    "Changing the price"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "A new improved detergent changes performance capabilities.",
+    "vi": "Bột giặt cải tiến thay đổi khả năng vận hành của sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Changing the performance capabilities of the product (for example, a new, improved washing detergent)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 13.4 (internal and external brand contacts), which is an INTERNAL brand contact?",
+   "options": [
+    "The R&D function / NPD",
+    "Dealers and retailers",
+    "After-sales repairs",
+    "Sponsorship and advertising"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Internal brand flow includes raw materials, R&D/NPD, production, warehousing, distribution. Customer-facing activities, communications and sales force are external.",
+    "vi": "Luồng thương hiệu nội bộ gồm nguyên liệu, R&D/NPD, sản xuất, kho, phân phối. Hoạt động với khách hàng, truyền thông, lực lượng bán là bên ngoài."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 26
+   },
+   "sourceQuote": "R&D function NPD",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Under the UK Trade Marks Act (1994), how long does a trademark registration last?",
+   "options": [
+    "10 years, renewable indefinitely for further 10-year periods",
+    "For the life of the owner plus 70 years",
+    "5 years, renewable once",
+    "20 years, with no renewal"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Registration is for 10 years and may be renewed indefinitely for further 10-year periods.",
+    "vi": "Đăng ký có hiệu lực 10 năm và được gia hạn không giới hạn, mỗi lần 10 năm."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 24
+   },
+   "sourceQuote": "a period of 10 years from the date of registration which may be renewed indefinitely for further 10-year periods.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of Levitt's levels includes all the features and services that could be predicted as beneficial to customers?",
+   "options": [
+    "The potential product",
+    "The core product",
+    "The expected product",
+    "The augmented product"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The potential product includes all features and services that could be predicted as beneficial. The augmented product only goes beyond normal expectations.",
+    "vi": "Sản phẩm tiềm năng gồm mọi tính năng, dịch vụ có thể dự đoán là có lợi cho khách hàng. Sản phẩm gia tăng chỉ vượt mức kỳ vọng thông thường."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 16
+   },
+   "sourceQuote": "The potential product would include all the features and services that could be predicted as beneficial to customers.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "An R&D team dismisses a supplier's idea, convinced that no outsider could understand their field better than they do. This illustrates:",
+   "options": [
+    "Absorptive association",
+    "Open innovation",
+    "The science park model",
+    "NIH syndrome"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Believing in a monopoly of knowledge and rejecting outside ideas is NIH syndrome.",
+    "vi": "Tin rằng mình độc quyền hiểu biết và bác ý tưởng bên ngoài là hội chứng NIH."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "No one else can know or understand the area in which they are working better than they do",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the business process figure, who are the stakeholders?",
+   "options": [
+    "Only suppliers",
+    "Owners, employees and community",
+    "Only customers",
+    "Only competitors"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Stakeholders: owners, employees, community.",
+    "vi": "Bên liên quan: chủ sở hữu, nhân viên, cộng đồng."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Stakeholders Owners, employees community",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to contingency theory, tasks that are uncertain, unstable and non-uniform with many exceptions fit best with:",
+   "options": [
+    "Bureaucratic forms that stress formality",
+    "Classical scientific management",
+    "A single best structure for all firms",
+    "Organic, flexible organisational forms"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Contingency theory: certain, stable tasks suit bureaucratic forms; uncertain, unstable tasks suit organic flexible forms.",
+    "vi": "Thuyết ngẫu nhiên: nhiệm vụ ổn định hợp với cơ cấu quan liêu; nhiệm vụ bất định hợp với cơ cấu linh hoạt hữu cơ."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 16
+   },
+   "sourceQuote": "compatible with organic flexible organizational forms.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In service innovation, process technology innovation increases efficiency, which means:",
+   "options": [
+    "Increasing flexibility only",
+    "Reducing operational costs",
+    "Improving quality only",
+    "Increasing prices"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Efficiency = reducing operational costs.",
+    "vi": "Hiệu suất = giảm chi phí vận hành."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 15
+   },
+   "sourceQuote": "efficiency (reducing operational costs)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which two key parameters are used to distinguish different types of services?",
+   "options": [
+    "Number of employees and number of branches",
+    "Tangibility and perishability",
+    "Volume of transactions in a given time and variety of tasks carried out",
+    "Price level and brand strength"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Services are classified by volume of transactions within a time and the variety of tasks performed by a given set of people and processes.",
+    "vi": "Dịch vụ được phân loại theo khối lượng giao dịch trong một khoảng thời gian và mức đa dạng nhiệm vụ."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "volume of transactions within a certain amount of time and the variety of tasks",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Why were Supplementary Protection Certificates (SPCs) introduced in Europe?",
+   "options": [
+    "To compensate patent owners for regulatory delays in approving their product",
+    "To replace trademarks for drugs",
+    "To register brand names",
+    "To let competitors copy drugs earlier"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "SPCs are patent extensions compensating for long regulatory approval times.",
+    "vi": "SPC là gia hạn bằng sáng chế để bù cho thời gian phê duyệt kéo dài."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 17
+   },
+   "sourceQuote": "They were introduced to compensate patent owners for regulatory delays",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the customer-oriented new service development process, what do customers do at the idea generation stage?",
+   "options": [
+    "Adopt the service as a trial",
+    "Participate in simulated service delivery",
+    "State needs and problems, criticise existing services and identify gaps in the market",
+    "Give feedback on the marketing plan"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "At idea generation, customers state needs, problems, criticise existing services, identify gaps and state service requirements.",
+    "vi": "Ở bước tạo ý tưởng, khách hàng nêu nhu cầu, vấn đề, phê bình dịch vụ hiện có, chỉ ra khoảng trống thị trường."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "State needs, problems, criticise existing services; identify gaps in the market",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Copyright provides:",
+   "options": [
+    "Protection of a brand symbol",
+    "Exclusive rights to creative individuals for their literary or artistic productions",
+    "A 20-year monopoly on inventions",
+    "Protection of a product's shape"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Copyright protects literary or artistic productions.",
+    "vi": "Bản quyền bảo hộ tác phẩm văn học, nghệ thuật."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Provides exclusive rights to creative individuals for the protection of their literary or artistic productions",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the big challenge of strategic alliances?",
+   "options": [
+    "Minimising trade with partners",
+    "Maximising the number of partners",
+    "Avoiding any shared resources",
+    "Maximising gains from trade while minimising the threat of cheating"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The summary: maximise gains from trade while minimising the threat of cheating.",
+    "vi": "Thách thức: tối đa lợi ích trao đổi, giảm thiểu nguy cơ gian lận."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 41
+   },
+   "sourceQuote": "Maximizing gains from trade while minimizing the threat of cheating",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A bank outsources its IT so its managers can concentrate on what they do best. Which outsourcing benefit is this?",
+   "options": [
+    "Transforming variable costs into fixed costs",
+    "Avoiding knowledge leakage",
+    "The ability to focus on core competencies",
+    "Becoming dependent on a supplier"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Focusing on core competencies is a listed benefit.",
+    "vi": "Tập trung vào năng lực cốt lõi là lợi ích được liệt kê."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 7
+   },
+   "sourceQuote": "The ability to focus on core competencies;",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "The Pixar and Disney alliance illustrates which reason for entering an alliance?",
+   "options": [
+    "Improved access to capital",
+    "Reduce R&D costs",
+    "Use of distribution skills",
+    "Management skills"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Pixar and Disney = use of distribution skills.",
+    "vi": "Pixar và Disney = tận dụng kỹ năng phân phối."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Use of distribution skills Pixar and Disney",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A company invents a type of product that no firm has ever sold before. This is a:",
+   "options": [
+    "Addition to an existing line",
+    "New product line",
+    "Repositioning",
+    "New-to-the-world product"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "New-to-the-world products are new to market and firm.",
+    "vi": "Sản phẩm mới với thế giới là mới với cả thị trường và công ty."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 7
+   },
+   "sourceQuote": "New-to-the-world products",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the sequential service development model, what is the first step?",
+   "options": [
+    "Idea screening",
+    "Business analysis",
+    "Full-scale launch",
+    "Formulation of new service objective/strategy"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Step 1: formulation of new service objective/strategy; step 2: idea generation.",
+    "vi": "Bước 1: xây dựng mục tiêu/chiến lược dịch vụ mới; bước 2: tạo ý tưởng."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "1 Formulation of new service objective/strategy",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "IKEA has customers transport and assemble the furniture themselves. Which consideration in designing a business model does this illustrate?",
+   "options": [
+    "Switching costs",
+    "Changing the cost structure",
+    "Getting others to do the work",
+    "Protecting the business from competitors"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The slide lists \"getting others to do the work such as IKEA\". Apple's App Store illustrates protection from competitors, Dell illustrates cash flow.",
+    "vi": "Slide ghi \"để người khác làm thay, ví dụ IKEA\". App Store của Apple minh họa việc bảo vệ khỏi đối thủ, Dell minh họa dòng tiền."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Getting others to do the work such as IKEA",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "On-going technology management is concerned with:",
+   "options": [
+    "Defining competitor position",
+    "Setting the future direction",
+    "Technical opportunities",
+    "Brand extensions"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Technology management looks at technical opportunities.",
+    "vi": "Quản trị công nghệ xem xét cơ hội kỹ thuật."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 13
+   },
+   "sourceQuote": "On-going technology management: technical opportunities",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which tool initiated the product portfolio approach?",
+   "options": [
+    "The share-growth matrix (Boston box)",
+    "The House of Quality",
+    "The Ansoff matrix",
+    "The Valley of Death"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The portfolio approach was initiated by the Boston box.",
+    "vi": "Cách tiếp cận danh mục bắt đầu từ ma trận Boston."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 13
+   },
+   "sourceQuote": "This approach was initiated by the share-growth matrix, or Boston box",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the human relations approach, when will innovative solutions be imposed?",
+   "options": [
+    "When the organisation is stable and profitable",
+    "Whenever a routine solution is available",
+    "Only when top management has spare budget",
+    "When the organisation is in a higher-stress threat situation"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "High stress and threat demand innovative behaviour for the organisation to adapt.",
+    "vi": "Áp lực và đe dọa cao đòi hỏi hành vi đổi mới để tổ chức thích nghi."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Innovative solutions will only be imposed when the organization is in a higher stress threat situation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "When does a competence become a core competence?",
+   "options": [
+    "When it is protected by a patent",
+    "When the well-performed activity is central to the company's strategy, competitiveness and profitability",
+    "When it is performed by one department alone",
+    "When it resides in physical assets"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Core competences are central to strategy and usually come from collaboration across the organisation.",
+    "vi": "Năng lực cốt lõi gắn với chiến lược và thường đến từ sự phối hợp trong tổ chức."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 13
+   },
+   "sourceQuote": "A competence becomes a core competence when the wellperformed activity is central to the company’s strategy, competitiveness and profitability.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which perspective is shown in Figure 13.1 for analysing the development of new products?",
+   "options": [
+    "Production management",
+    "Astrology",
+    "Public relations law",
+    "Tax accounting"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Perspectives: marketing, economics, production management, design and engineering.",
+    "vi": "Các góc nhìn: marketing, kinh tế, quản trị sản xuất, thiết kế và kỹ thuật."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Marketing Economics Production management Design and engineering",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Why can hiring skilled employees work as a form of technology transfer?",
+   "options": [
+    "New staff bring their own knowledge and the methods used by their previous organisation",
+    "It allows the firm to avoid NIH syndrome by excluding outsiders",
+    "It removes the need for any internal R&D capability",
+    "Employment contracts automatically transfer the previous employer's patents"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Hired people bring their own knowledge, ways of working and methods from their previous organisation into the firm.",
+    "vi": "Người mới tuyển mang theo kiến thức, cách làm việc và phương pháp của tổ chức cũ vào doanh nghiệp."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "the people will bring to the organization their own knowledge and the ways of working and methods used by their previous organization",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the branding system (Figure 13.3), buyer perception and attitude lead directly to:",
+   "options": [
+    "Buyer behaviour",
+    "Brand strategy",
+    "Degree of branding",
+    "Withdrawal of the product"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The cycle: brand strategy → degree of branding → buyer perception and attitude → buyer behaviour → brand performance → brand strategy.",
+    "vi": "Chu trình: chiến lược thương hiệu → mức độ gắn thương hiệu → nhận thức và thái độ người mua → hành vi người mua → kết quả thương hiệu."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 23
+   },
+   "sourceQuote": "Buyer perception and attitude Buyer behaviour",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the open counterpart of \"If we create the most and best ideas in the industry, we will win\"?",
+   "options": [
+    "If we discover it ourselves, we will win",
+    "If we patent every idea, we will win",
+    "If we make the best use of internal and external ideas, we will win",
+    "If we keep all ideas secret, we will win"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Open innovation values using both internal and external ideas well.",
+    "vi": "Đổi mới mở coi trọng việc dùng tốt cả ý tưởng trong và ngoài."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "If we make the best use of internal and external ideas, we will win.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is part of the R&D plan for the future?",
+   "options": [
+    "Office design",
+    "Dividend policy",
+    "Capability analysis",
+    "Brand withdrawal"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "R&D plan: environmental forecasts, technological cost-effectiveness, risk, capability analysis.",
+    "vi": "Kế hoạch R&D: dự báo môi trường, hiệu quả chi phí công nghệ, rủi ro, phân tích năng lực."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Capability analysis.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the 16 business models, Federal Express and management consultancy are examples of a:",
+   "options": [
+    "Manufacturer",
+    "HR broker",
+    "Physical broker",
+    "Contractor"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Landlords of human assets are contractors.",
+    "vi": "Cho thuê nguồn lực con người là \"contractor\"."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Contractor (Federal Express, management consultancy)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following is a benefit of using product platforms?",
+   "options": [
+    "Slower updating of products",
+    "Reduced R&D lead times",
+    "More unique components in each model",
+    "Higher systemic complexity"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Benefits of product platforms: reduced production cost, shared components, reduced R&D lead times, reduced systemic complexity, better learning across projects, improved ability to update products.",
+    "vi": "Lợi ích của nền tảng sản phẩm: giảm chi phí sản xuất, dùng chung linh kiện, rút ngắn thời gian R&D, giảm độ phức tạp hệ thống, học hỏi tốt hơn giữa các dự án, dễ cập nhật sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced R&D lead times;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is listed as a form of strategic alliance?",
+   "options": [
+    "Price war",
+    "Patent expiry",
+    "R&D consortia",
+    "Hostile takeover"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Forms include licensing, supplier relations, joint ventures, collaboration, R&D consortia, clusters and networks.",
+    "vi": "Các hình thức gồm cấp phép, quan hệ nhà cung cấp, liên doanh, hợp tác, liên hiệp R&D, cụm ngành và mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 17
+   },
+   "sourceQuote": "• R&D consortia;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which partners later joined the Airbus alliance?",
+   "options": [
+    "Siemens and GEC",
+    "CASA of Spain and British Aerospace",
+    "Sony and Ericsson",
+    "Boeing and Lockheed"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Airbus began with MBB and Aerospatiale and was later joined by CASA and British Aerospace.",
+    "vi": "Airbus bắt đầu với MBB và Aerospatiale, sau đó có thêm CASA và British Aerospace."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 6
+   },
+   "sourceQuote": "it was later joined by CASA of Spain and British Aerospace of the United Kingdom.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What characterises innovative firms with a growth orientation?",
+   "options": [
+    "Their objective is to grow the business and they actively plan for the long term",
+    "They avoid all risk",
+    "They maximise profit each year",
+    "They never invest in R&D"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Growth-oriented firms (Nokia, Siemens, BMW, Microsoft) plan long-term.",
+    "vi": "Doanh nghiệp hướng tăng trưởng lập kế hoạch dài hạn."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 28
+   },
+   "sourceQuote": "they actively plan for the long-term.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "Discovering new applications for existing products is called ____.",
+   "acceptedAnswers": [
+    "repositioning",
+    "repositionings"
+   ],
+   "explanation": {
+    "en": "Repositioning.",
+    "vi": "Định vị lại."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Repositioning",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Figure 15.8 shows a ____ structure at Siemens, where business teams draw staff from several functions.",
+   "acceptedAnswers": [
+    "matrix"
+   ],
+   "explanation": {
+    "en": "Matrix structure.",
+    "vi": "Cơ cấu ma trận."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Matrix structure at Siemens",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The four parts of the business model are the offering, the customer side, the infrastructure and the ____.",
+   "acceptedAnswers": [
+    "finance",
+    "finances"
+   ],
+   "explanation": {
+    "en": "The fourth part is the finance.",
+    "vi": "Phần thứ tư là tài chính."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 18
+   },
+   "sourceQuote": "4. The finance",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The first capability an organisation needs for technology transfer is to search and scan for information that is new to the organisation; this stage is called ____.",
+   "acceptedAnswers": [
+    "awareness"
+   ],
+   "explanation": {
+    "en": "The four capabilities are awareness (search and scan), association (recognise potential benefit), assimilation (communicate within the organisation) and application (use for competitive advantage).",
+    "vi": "Bốn năng lực là: nhận biết (awareness – tìm kiếm, quét thông tin), liên kết (association), đồng hóa (assimilation) và ứng dụng (application)."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Search and scan for information that is new to the organization (awareness);",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Studying competitors' products by taking them apart is called reverse ____.",
+   "acceptedAnswers": [
+    "engineering"
+   ],
+   "explanation": {
+    "en": "Reverse engineering.",
+    "vi": "Kỹ thuật đảo ngược."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Competitors' products and reverse engineering",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The Knowledge Transfer Partnership model was previously called \"the ____ company scheme\".",
+   "acceptedAnswers": [
+    "teaching"
+   ],
+   "explanation": {
+    "en": "KTP, previously the teaching company scheme, is a UK programme transferring technology between universities and small companies.",
+    "vi": "KTP trước đây gọi là \"teaching company scheme\", chương trình của Anh chuyển giao công nghệ giữa đại học và doanh nghiệp nhỏ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Previously called 'the teaching company scheme'",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In the framework of technology transfer, ____ describes the processes by which the organisation recognises the value of the technology (ideas) for the organisation.",
+   "acceptedAnswers": [
+    "association"
+   ],
+   "explanation": {
+    "en": "Association = recognising the value of the technology.",
+    "vi": "Liên kết = nhận ra giá trị của công nghệ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Association Describes the processes by which an organisation recognises the value of this technology",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Product platforms may change because of changes in manufacturing technology, customer needs and ____ offers.",
+   "acceptedAnswers": [
+    "competitors'",
+    "competitors",
+    "competitor",
+    "competition"
+   ],
+   "explanation": {
+    "en": "Competitors' offers.",
+    "vi": "Sản phẩm của đối thủ."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Competitors efforts offers",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Describe the basic stereolithography process.",
+   "modelAnswer": "Create a 3D CAD model; software slices it into thin layers (5–10 per mm); the laser paints one layer, hardening the liquid photopolymer; the platform drops a fraction of a millimetre and the next layer is painted; this repeats until the model is complete.",
+   "keyPoints": [
+    "Create CAD model and slice into layers",
+    "Laser hardens a layer of liquid photopolymer",
+    "Platform drops, repeat layer by layer"
+   ],
+   "explanation": {
+    "en": "Slide 9.",
+    "vi": "Slide 9."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "The basic stereolithography process goes like this",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Name four sources of business opportunity shown in Figure 15.3.",
+   "modelAnswer": "Competitors' products and reverse engineering; technology; unexploited patents; customers and vendors; senior and top management; brainstorming and synectics; individuals; existing products.",
+   "keyPoints": [
+    "First source",
+    "Second source",
+    "Third source",
+    "Fourth source"
+   ],
+   "explanation": {
+    "en": "Any four.",
+    "vi": "Bốn nguồn bất kỳ."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Figure 15.3: Sources of business opportunity",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "How do companies use the product platform concept in designing product models?",
+   "modelAnswer": "They differentiate the components that are visible to the customer while sharing components and production processes across product models, which gives variety for customers and efficiency for the firm.",
+   "keyPoints": [
+    "Differentiate components visible to customers",
+    "Share components and production processes across models"
+   ],
+   "explanation": {
+    "en": "See \"Product platforms\".",
+    "vi": "Xem slide nền tảng sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 7
+   },
+   "sourceQuote": "companies try to differentiate all the components visible to the customer",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe the four blocks of Osterwalder's business model framework and their elements.",
+   "modelAnswer": "Eco system/infrastructure: partner network, core capabilities, value configuration. Offer: value proposition. Customer: customer relationship, distribution channel, customer segment. Finance: cost structure and revenue streams, which together determine success.",
+   "keyPoints": [
+    "Infrastructure: partners, core capabilities, value configuration",
+    "Offer: value proposition",
+    "Customer: relationship, channel, segment",
+    "Finance: cost structure and revenue streams"
+   ],
+   "explanation": {
+    "en": "Slide 19.",
+    "vi": "Slide 19."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Business model framework",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Explain the Valley of Death in NPD.",
+   "modelAnswer": "The Valley of Death is the gap between opportunity discovery and product development. Existing research resources (technical and market) decline after discovery, while commercialisation resources only arrive later, so projects struggle to get started.",
+   "keyPoints": [
+    "Gap between discovery and development",
+    "Research resources decline",
+    "Commercialisation resources arrive later"
+   ],
+   "explanation": {
+    "en": "Figure 15.1.",
+    "vi": "Hình 15.1."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Space between opportunity discovery and product development",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Explain the Knowledge Transfer Partnership model and the directory model of technology transfer.",
+   "modelAnswer": "The Knowledge Transfer Partnership model, previously called the teaching company scheme, is a UK Research Council-funded programme that transfers technology between universities and small companies. The directory model uses databases such as the Derwent World Patents Index, which holds patent applications and grants from many patent-issuing authorities, to find technology.",
+   "keyPoints": [
+    "KTP: funded programme linking universities and small firms",
+    "KTP previously the teaching company scheme",
+    "Directory model: patent databases such as Derwent World Patents Index"
+   ],
+   "explanation": {
+    "en": "See the KTP and directory model slides.",
+    "vi": "Xem các slide KTP và mô hình danh mục."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Previously called 'the teaching company scheme'",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What does \"new to the company\" mean, and what share of new products are new to both market and company?",
+   "modelAnswer": "New to the company means the firm has not sold this type of product before, although other firms may have. Only about 10% of new products are new to both the market and the company.",
+   "keyPoints": [
+    "Firm has not sold this type before; others may have",
+    "Only about 10% are new to both"
+   ],
+   "explanation": {
+    "en": "Slide 3.",
+    "vi": "Slide 3."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 3
+   },
+   "sourceQuote": "only 10 % of new products introduced are new to both the market and the company.",
+   "cognitive": "hiểu"
+  }
+ ]
+}

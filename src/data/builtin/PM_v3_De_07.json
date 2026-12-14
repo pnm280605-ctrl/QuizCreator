@@ -1,0 +1,1029 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 07 v3 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "Which is one of the six approaches to setting the R&D budget?",
+   "options": [
+    "Matching advertising spend",
+    "Random allocation",
+    "Equal share for every department",
+    "Internal customer–contractor relationship"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Others include inter-firm comparisons and a fixed relationship to turnover or profits.",
+    "vi": "Các cách khác gồm so sánh giữa các công ty và tỷ lệ cố định theo doanh thu hoặc lợi nhuận."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 36
+   },
+   "sourceQuote": "6.Internal customer–contractor relationship",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Chapter 9, the purpose of R&D is to:",
+   "options": [
+    "Register trademarks",
+    "Reduce marketing costs",
+    "Sell existing products in new markets",
+    "Develop new knowledge and apply scientific or engineering knowledge to connect knowledge across fields"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "R&D creates and applies knowledge.",
+    "vi": "R&D tạo ra và ứng dụng tri thức."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 5
+   },
+   "sourceQuote": "To develop new knowledge and apply scientific or engineering knowledge to connect the knowledge in one field to that in others.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the four main types of service processes, which corner has HIGH process variety and HIGH volume per unit?",
+   "options": [
+    "Capability",
+    "Simplicity",
+    "Commodity",
+    "Complexity"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Complexity = high variety, high volume.",
+    "vi": "Complexity = đa dạng cao, khối lượng cao."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "complexity",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the open innovation counterpart of \"The smart people in our field work for us\"?",
+   "options": [
+    "We should control our IP so competitors do not profit",
+    "Internal R&D alone creates all value",
+    "If we are first to market, we will win",
+    "Not all the smart people work for us, so we must find and tap into the knowledge of bright individuals outside our company"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Open innovation accepts that much expertise lies outside the firm.",
+    "vi": "Đổi mới mở chấp nhận rằng nhiều người giỏi làm việc bên ngoài doanh nghiệp."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Not all of the smart people work for us so we must find and tap into the knowledge and expertise of bright individuals outside our company.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the final stage in the overview of NPD stages?",
+   "options": [
+    "Test marketing",
+    "Commercialisation",
+    "Monitoring and evaluation",
+    "Idea screening"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The process ends with monitoring and evaluation.",
+    "vi": "Quy trình kết thúc bằng theo dõi và đánh giá."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Monitoring and evaluation",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What are the principal forms of defence for a pharmaceutical firm when its patent expires?",
+   "options": [
+    "Registering a new design",
+    "Brand development and further research",
+    "Lowering quality",
+    "Keeping the formula secret"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Firms build brand loyalty during the 10–20 years of patent protection.",
+    "vi": "Doanh nghiệp xây dựng lòng trung thành thương hiệu trong 10–20 năm được bảo hộ."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 14
+   },
+   "sourceQuote": "The principal forms of defense are brand development and further research.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Dynamic capabilities require a firm's choices to consider:",
+   "options": [
+    "Only competitors' prices",
+    "Only government regulations",
+    "Only the firm's past profits",
+    "Changes in the environment, technology, market conditions and demand"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Choices must consider changing environment, technology, market conditions and demands.",
+    "vi": "Lựa chọn phải tính đến thay đổi của môi trường, công nghệ, thị trường và nhu cầu."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Changing in environment, Changing levels of technology, Changing market conditions",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "An alliance partner that brings increased market share or manufacturing capacity helps by:",
+   "options": [
+    "Learning from partners",
+    "Low-cost entry into new industries",
+    "Facilitating technology standards",
+    "Utilising economies of scale"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Economies of scale are part of improving current operations.",
+    "vi": "Lợi thế quy mô thuộc nhóm cải thiện hoạt động hiện tại."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Utilizing economies of scale",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which company's matrix structure is shown in Figure 15.8?",
+   "options": [
+    "Sony",
+    "IBM",
+    "Siemens",
+    "3M"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Figure 15.8: Matrix structure at Siemens.",
+    "vi": "Hình 15.8: Cơ cấu ma trận của Siemens."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Matrix structure at Siemens",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Johnson and Jones's matrix for product development strategies replaces Ansoff's product variable with:",
+   "options": [
+    "Technology",
+    "Customers",
+    "Competition",
+    "Price"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Johnson and Jones's matrix replaces the product variable with technology (technology newness vs market newness).",
+    "vi": "Ma trận Johnson & Jones thay biến \"sản phẩm\" của Ansoff bằng \"công nghệ\" (độ mới công nghệ và độ mới thị trường)."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 16
+   },
+   "sourceQuote": "This matrix replaces Ansoff's product variable with technology.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A manufacturer makes goods that a supermarket sells under the supermarket's own brand. Which branding option is this?",
+   "options": [
+    "Selling the product to another party for them to place their trademark on it",
+    "Selling the product as a commodity with no brand",
+    "Developing a unique brand name",
+    "Buying in major components and company-branding them"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "One branding option is to sell the product to another party, who puts its own trademark on it.",
+    "vi": "Một lựa chọn là bán sản phẩm cho bên khác để họ gắn thương hiệu của họ."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 24
+   },
+   "sourceQuote": "The product could be sold to another party for them to place their trademark or branding on it",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "The economic benefits from technologies transferred into the private sector in 2003 were estimated to exceed:",
+   "options": [
+    "$41 billion",
+    "$410 billion",
+    "$4.1 billion",
+    "$1.3 billion"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Benefits were estimated to exceed $41 billion, far above the $1.3 billion of transfer revenues.",
+    "vi": "Lợi ích kinh tế ước tính vượt 41 tỷ USD, cao hơn nhiều doanh thu 1,3 tỷ USD."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 4
+   },
+   "sourceQuote": "where estimated to exceed $41 billion in value",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is listed as an R&D activity?",
+   "options": [
+    "Setting retail prices",
+    "Recruiting sales staff",
+    "Understanding research results from universities and other research institutions",
+    "Designing advertising campaigns"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "R&D also includes improving understanding of technologies in products and manufacturing.",
+    "vi": "R&D còn bao gồm hiểu sâu công nghệ trong sản phẩm và sản xuất."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Understanding research results from universities and other research institutions.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the sequential model, which phase includes idea screening, concept development, concept testing, business analysis and project authorisation?",
+   "options": [
+    "Evaluation",
+    "Realisation",
+    "Commercialisation",
+    "Idea generation"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Steps 3–7 form the evaluation phase.",
+    "vi": "Bước 3–7 thuộc giai đoạn đánh giá."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Evaluation",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "How does the literature separate brands and trademarks?",
+   "options": [
+    "Both are accounting terms",
+    "They are identical",
+    "Brands are legal; trademarks are marketing",
+    "Brands are in the sphere of marketing; trademarks are in the sphere of law"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Brands → marketing; trademarks → law.",
+    "vi": "Thương hiệu thuộc marketing; nhãn hiệu thuộc pháp luật."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 21
+   },
+   "sourceQuote": "brands remaining in the sphere of marketing and trademarks within the sphere of law.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which two dimensions does the share-growth matrix (Boston box) use to plot products?",
+   "options": [
+    "Market size and profit margin",
+    "Market share and market growth",
+    "Price and quality",
+    "Technology newness and market newness"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The Boston box plots products by market share and market growth.",
+    "vi": "Ma trận Boston (BCG) đặt sản phẩm theo thị phần và tốc độ tăng trưởng thị trường."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 13
+   },
+   "sourceQuote": "which used market share and market growth as dimensions",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm decides whether to build a sustainable advantage through cost, differentiation or a niche. Which part of the business model is this?",
+   "options": [
+    "Competitive strategy",
+    "Market segment",
+    "Position in value network",
+    "Value proposition"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Competitive strategy: how the company will develop a sustainable advantage, e.g. by cost, differentiation or niche.",
+    "vi": "Chiến lược cạnh tranh: cách tạo lợi thế bền vững, ví dụ bằng chi phí, khác biệt hóa hoặc thị trường ngách."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 7
+   },
+   "sourceQuote": "for example by means of a cost, differentiation or niche strategy",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT one of the four types of product development opportunities?",
+   "options": [
+    "Brand extensions into unrelated product fields",
+    "Derivatives of existing platforms",
+    "New product platforms",
+    "Incremental improvements to existing products"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The four types are: new product platforms, incremental improvements, fundamentally new (discontinuous) products and derivatives of existing platforms.",
+    "vi": "Bốn loại cơ hội: nền tảng mới, cải tiến dần sản phẩm hiện có, sản phẩm hoàn toàn mới (đột phá) và biến thể của nền tảng hiện có."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Product development opportunities are usually classified into four types",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Nike owns and manages its brand but relies on networks of manufacturers and distributors. Nike is therefore regarded as a:",
+   "options": [
+    "Network firm",
+    "Joint venture",
+    "Virtual company",
+    "R&D consortium"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Nike is frequently regarded as a network firm.",
+    "vi": "Nike thường được xem là doanh nghiệp mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 27
+   },
+   "sourceQuote": "Nike are frequently regarded as network firms.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What effect has the rapid advance of the Internet and e-commerce had on intellectual property?",
+   "options": [
+    "It has created a whole new set of problems concerning intellectual property rights",
+    "It has made intellectual property rights unnecessary",
+    "It has removed the need for trademarks",
+    "It has made patents cheaper to obtain"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Digital copying and online trade raise new IP issues.",
+    "vi": "Sao chép số và thương mại trực tuyến tạo ra vấn đề mới về sở hữu trí tuệ."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 3
+   },
+   "sourceQuote": "The rapid advance of the Internet and e-commerce has created a whole new set of problems concerning intellectual property rights.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Apple's App Store is given as an example of which consideration in designing a business model?",
+   "options": [
+    "Cash flow",
+    "Getting others to do the work",
+    "Protecting the business from competitors",
+    "Switching costs"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The slide lists \"protecting the business from competitors such as Apple's App Store\".",
+    "vi": "Slide ghi \"bảo vệ doanh nghiệp khỏi đối thủ, ví dụ App Store của Apple\"."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Protecting the business from competitors such as Apple's App Store",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which business model is based on the idea that buying and selling intellectual property is not very different from buying and selling other goods?",
+   "options": [
+    "Intellectual landlord",
+    "IP trader",
+    "Inventor",
+    "IP broker"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "IP traders buy and sell IP like other goods.",
+    "vi": "IP trader mua bán sở hữu trí tuệ như hàng hóa khác."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 12
+   },
+   "sourceQuote": "IP Trader : buying and selling intellectual property is not very different from buying and selling other goods.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the 16 business models, Volkswagen (automobiles) is an example of a:",
+   "options": [
+    "Inventor",
+    "Manufacturer",
+    "Wholesaler/retailer",
+    "Physical landlord"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "A creator of physical assets is a manufacturer (e.g. VW).",
+    "vi": "Người tạo tài sản vật chất là nhà sản xuất (ví dụ VW)."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Manufacturer (VW automobiles)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What does product positioning refer to?",
+   "options": [
+    "The price of the product relative to its production cost",
+    "Where the product is placed on store shelves",
+    "Customers' perceptions of the product's position in the market relative to competitor products",
+    "The firm's internal ranking of development projects"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Positioning is about how customers perceive the product relative to competitors and the factors they use to choose between products.",
+    "vi": "Định vị sản phẩm là nhận thức của khách hàng về vị trí sản phẩm trên thị trường so với sản phẩm cạnh tranh."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Product positioning refers to the perceptions customers have about the product's position in the market relative to competitor products",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "The dynamic competence-based theory of the firm sees:",
+   "options": [
+    "Only the internal environment as dynamic",
+    "Both environments as stable",
+    "Only the external environment as dynamic",
+    "Both the external and internal environments as dynamic"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Firms must keep developing competences as both environments change.",
+    "vi": "Doanh nghiệp phải liên tục phát triển năng lực vì cả hai môi trường đều thay đổi."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 8
+   },
+   "sourceQuote": "The dynamic competence-based theory of the firm sees both the external and internal environments as dynamic",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm has decided to exit a business. Which R&D strategy fits?",
+   "options": [
+    "Technology mastery",
+    "Survival",
+    "Competitive",
+    "Break the mould"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Survival activity is conducted when the decision is to exit the business.",
+    "vi": "Chiến lược \"survival\" dùng khi đã quyết định rút khỏi lĩnh vực kinh doanh."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 32
+   },
+   "sourceQuote": "This type of activity is conducted if the decision has been made to exit the business.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the customer-oriented process, customers may participate in the formation of the cross-functional team by:",
+   "options": [
+    "Only reading the final report",
+    "Paying for the team",
+    "Taking part in team selection or even forming part of the team",
+    "Replacing the managers"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Customers may help select or join the team.",
+    "vi": "Khách có thể tham gia chọn nhóm hoặc là thành viên nhóm."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Either participate in team selection or even form part of the team",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the concurrent model, the full launch phase includes:",
+   "options": [
+    "Business analysis",
+    "Idea screening",
+    "Full-scale launch and post-launch review",
+    "Personnel training"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Full launch = full-scale launch + post-launch review.",
+    "vi": "Ra mắt = ra mắt toàn diện + đánh giá sau ra mắt."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Full-scale launch • Post-launch review",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In product planning, deciding the balance between new products and improvements to existing products concerns:",
+   "options": [
+    "The timing of withdrawal",
+    "The pricing method",
+    "The brand name",
+    "The mix of the portfolio of projects"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Product planning asks what the mix of the project portfolio should be.",
+    "vi": "Lập kế hoạch sản phẩm xác định cơ cấu danh mục dự án."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 9
+   },
+   "sourceQuote": "What is the mix of the portfolio of projects such as new products, improving existing product etc?",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Why does Chapter 4 recommend a multiple-perspective approach to organisations and innovation?",
+   "options": [
+    "Because innovation is purely technical",
+    "Because organisations never change",
+    "Because each theory (classical, human relations, contingency, systems) explains only part of how organisations innovate",
+    "Because only one theory is correct"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Several perspectives are needed to understand patterns of interaction and behaviour.",
+    "vi": "Cần nhiều góc nhìn để hiểu hành vi và tương tác trong tổ chức."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 11
+   },
+   "sourceQuote": "The importance of a multiple-perspective approach",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is listed as an example of a core competency?",
+   "options": [
+    "Fast development of new products",
+    "Owning an old factory",
+    "Having a large car park",
+    "Paying the lowest wages"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Examples include fast NPD, high-quality manufacturing, after-sale service, technology expertise.",
+    "vi": "Ví dụ: phát triển sản phẩm nhanh, sản xuất chất lượng, dịch vụ hậu mãi, chuyên môn công nghệ."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Fast development of new products",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A core technology is one that is:",
+   "options": [
+    "New to the company with long-term significance",
+    "Central to all or most of the company's products",
+    "Additional technology essential in product development",
+    "Not incorporated in the product but useful to the business"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The other options describe complementary, peripheral and emerging technologies.",
+    "vi": "Các phương án còn lại mô tả công nghệ bổ trợ, ngoại vi và mới nổi."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 26
+   },
+   "sourceQuote": "The core technology is usually central to all or most of the company’s products.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Introducing the Persil ball for use in washing machines is which example of \"newness\" in Table 13.1?",
+   "options": [
+    "Changing the promoted image of the product",
+    "Changing the application advice for the product",
+    "Changing the availability of the product",
+    "Changing the performance capabilities of the product"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Table 13.1 gives the Persil ball as an example of changing the application advice.",
+    "vi": "Bảng 13.1 lấy Persil ball làm ví dụ cho việc thay đổi hướng dẫn sử dụng."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Changing the application advice for the product (for example, the use of the Persil ball in washing machines)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following appears in the slide list of core competency examples?",
+   "options": [
+    "Having the lowest wages",
+    "Owning the largest factory",
+    "Expertise in integrating multiple technologies to create whole families of new products",
+    "Holding the most cash"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Core competencies are skills and know-how, not just physical assets.",
+    "vi": "Năng lực cốt lõi là kỹ năng và bí quyết, không chỉ là tài sản vật chất."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Expertise in integrating multiple technologies to create whole families of new products",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The Derwent World Patents Index contains patent applications and grants from how many patent-issuing authorities?",
+   "options": [
+    "144",
+    "44",
+    "14",
+    "4"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "DWPI covers 44 of the world's patent-issuing authorities.",
+    "vi": "DWPI bao gồm 44 cơ quan cấp bằng sáng chế trên thế giới."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "grants 44 of the world's patent issuing authorities.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Stereolithography is also known as ____ manufacturing.",
+   "acceptedAnswers": [
+    "additive"
+   ],
+   "explanation": {
+    "en": "Additive manufacturing (AM).",
+    "vi": "Sản xuất bồi đắp (in 3D)."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Stereolithography or additive manufacturing (AM)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In the US and UK, services account for up to three-quarters of wealth and ____ per cent of employment.",
+   "acceptedAnswers": [
+    "85",
+    "eighty-five"
+   ],
+   "explanation": {
+    "en": "Services dominate developed economies.",
+    "vi": "Dịch vụ chiếm ưu thế ở các nền kinh tế phát triển."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "services now account for up to three-quarters of the wealth and 85 per cent of employment.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "____ models view new product development as numerous inputs into a \"black box\" where they are converted into an output.",
+   "acceptedAnswers": [
+    "Conversion-process",
+    "conversion process",
+    "conversion"
+   ],
+   "explanation": {
+    "en": "Conversion-process models treat NPD as a black box converting many inputs into an output.",
+    "vi": "Mô hình chuyển đổi (conversion-process) coi NPD như \"hộp đen\" biến nhiều đầu vào thành đầu ra."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 23
+   },
+   "sourceQuote": "Conversion-process models view new product development as numerous inputs into a 'black box'",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "The final stage in the inward technology transfer process is the ____ of the business opportunity for competitive advantage.",
+   "acceptedAnswers": [
+    "application"
+   ],
+   "explanation": {
+    "en": "The last stage is application: using the opportunity for competitive advantage.",
+    "vi": "Giai đoạn cuối là ứng dụng (application) cơ hội kinh doanh để tạo lợi thế cạnh tranh."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 23
+   },
+   "sourceQuote": "The final stage in the inward technology transfer process is the application of the business opportunity for competitive advantage",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The Knowledge Transfer Partnership programme aims to transfer technology between universities and ____ companies.",
+   "acceptedAnswers": [
+    "small"
+   ],
+   "explanation": {
+    "en": "It is funded by the UK Research Council.",
+    "vi": "Chương trình do Hội đồng Nghiên cứu Anh tài trợ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "aims to transfer technology between universities and small companies",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "One benefit of product platforms is reduced R&D ____ times.",
+   "acceptedAnswers": [
+    "lead"
+   ],
+   "explanation": {
+    "en": "Reduced R&D lead times.",
+    "vi": "Rút ngắn thời gian R&D."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced R&D lead times",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In NPD terminology, ____ analysis is a method for deriving the utility values consumers attach to varying levels of a product's attributes.",
+   "acceptedAnswers": [
+    "co-joint",
+    "conjoint",
+    "co joint"
+   ],
+   "explanation": {
+    "en": "Co-joint (conjoint) analysis.",
+    "vi": "Phân tích kết hợp."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Co-joint analysis",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The tendency of a project group to believe it possesses the monopoly of knowledge in its field is called ____ syndrome.",
+   "acceptedAnswers": [
+    "NIH",
+    "not invented here",
+    "not-invented-here"
+   ],
+   "explanation": {
+    "en": "This is NIH syndrome.",
+    "vi": "Đây là hội chứng NIH."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "NIH syndrome",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Describe the NPD process as a series of linked activities (Figure 15.2).",
+   "modelAnswer": "Guided by strategic planning, knowledge from R&D (scientific developments) and market research (society and market needs) is assembled to generate business opportunities, then product concepts, prototypes, market and technical testing and market introduction. Screening and evaluation is continual at every stage.",
+   "keyPoints": [
+    "Strategic planning; R&D and market research knowledge",
+    "Opportunities → concept → prototypes → testing → introduction",
+    "Screening/evaluation continual at every stage"
+   ],
+   "explanation": {
+    "en": "Figure 15.2.",
+    "vi": "Hình 15.2."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Figure 15.2: The NPD process as a series of linked activities",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe three online revenue models with an example of each.",
+   "modelAnswer": "Advertising: customers pay to be visible on your site (Google, Yahoo). Subscription: regular fee for content (The Economist). Transaction fee: commission for using the service (eBay, lastminute.com). Retail: paying for goods (Amazon). Affiliate: paid for sending traffic (Google).",
+   "keyPoints": [
+    "Correct description of a first model with example",
+    "Correct description of a second model with example",
+    "Correct description of a third model with example"
+   ],
+   "explanation": {
+    "en": "Any three of the five models on slide 17.",
+    "vi": "Ba trong năm mô hình ở slide 17."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Online revenue models",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "Give four reasons for new product failure from Table 15.3.",
+   "modelAnswer": "Product offers nothing new; inadequate budget; poor market research; lack of top management support; did not involve customer; exceptional factors; market too small; poor match with capabilities; inadequate channel support; strong competitive response; internal organisational problems; poor return on investment; unexpected changes in tastes.",
+   "keyPoints": [
+    "First reason",
+    "Second reason",
+    "Third reason",
+    "Fourth reason"
+   ],
+   "explanation": {
+    "en": "Any four of the 13 reasons.",
+    "vi": "Bốn trong 13 lý do."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Table 15.3: Reasons for new product failure",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe Levitt's four levels of product differentiation using a car as an example.",
+   "modelAnswer": "Core product: essential basics to compete (wheels, engine, transmission, chassis). Expected product: what customers see as normal (comfortable interior, accessories). Augmented product: features or services beyond normal expectations. Potential product: all features and services that could be predicted as beneficial.",
+   "keyPoints": [
+    "Core product with example",
+    "Expected product with example",
+    "Augmented product",
+    "Potential product"
+   ],
+   "explanation": {
+    "en": "Slides 15–16.",
+    "vi": "Slide 15–16."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Levitt (1986) suggests that there are four levels",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Compare departmental-stage models with cross-functional (team) models of NPD.",
+   "modelAnswer": "In departmental-stage models each department is responsible for certain tasks and the project passes from one department to the next. In cross-functional models a dedicated project team with people from a variety of functions carries out NPD together.",
+   "keyPoints": [
+    "Departmental-stage: each department does its own tasks in turn",
+    "Cross-functional: dedicated team from many functions"
+   ],
+   "explanation": {
+    "en": "See the models of NPD slides.",
+    "vi": "Xem các slide mô hình phát triển sản phẩm mới."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 23
+   },
+   "sourceQuote": "Cross-functional models (teams); dedicated project team representing people from a variety of functions.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Explain why the marketing–R&D interface often causes problems in NPD, and suggest one way to improve it.",
+   "modelAnswer": "Marketing and R&D often hold negative stereotypes of each other (e.g. marketing sees R&D as ivory-tower and unconcerned with customers; R&D sees marketing as short-term and superficial). They differ in goals, time horizons and language, which hinders communication and integration. Improvements include cross-functional teams, co-location, job rotation and involving both groups early in the process.",
+   "keyPoints": [
+    "Mutual negative perceptions / stereotypes",
+    "Different goals, time horizons or language hinder communication",
+    "Gives an integration mechanism (cross-functional teams, co-location, rotation, early joint involvement)"
+   ],
+   "explanation": {
+    "en": "See Table 15.2 on how marketing and R&D perceive each other.",
+    "vi": "Xem Bảng 15.2 về cách marketing và R&D nhìn nhận nhau."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Table 15.2: How marketing and R&D perceive each other",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "From which sources does product planning consider development opportunities?",
+   "modelAnswer": "Marketing, R&D, customers and competitor analysis.",
+   "keyPoints": [
+    "Marketing",
+    "R&D",
+    "Customers",
+    "Competitor analysis"
+   ],
+   "explanation": {
+    "en": "See \"Product planning\".",
+    "vi": "Xem slide hoạch định sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 10
+   },
+   "sourceQuote": "The planning process considers product development opportunities from many sources",
+   "cognitive": "nhớ"
+  }
+ ]
+}
