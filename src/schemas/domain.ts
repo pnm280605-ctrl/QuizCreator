@@ -193,6 +193,8 @@ export interface QuestionResult {
   feedback?: Bilingual;
   /** Lỗi khi chấm (ví dụ không gọi được API để chấm câu tự luận). */
   gradingError?: string;
+  /** Người làm bài tự chấm theo ý chính (khi không chấm được bằng AI). */
+  selfGraded?: boolean;
 }
 
 export interface AttemptRecord {

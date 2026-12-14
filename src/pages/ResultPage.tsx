@@ -5,8 +5,8 @@ import { BilingualText, ErrorBox, sourceLabel } from '../components/common';
 import { LETTERS, renderBlank, TYPE_LABEL } from '../components/QuestionView';
 import { db } from '../db/db';
 import { errorMessage } from '../lib/errors';
-import type { AnswerValue, Question, QuestionResult, QuizLanguage } from '../schemas/domain';
-import { regradeFailed } from '../services/grade';
+import type { AnswerValue, Question, QuestionResult, QuizLanguage, ShortQuestion } from '../schemas/domain';
+import { regradeFailed, saveSelfGrade } from '../services/grade';
 
 export function ResultPage() {
   const { id = '' } = useParams();
@@ -43,7 +43,7 @@ export function ResultPage() {
       </div>
       {failed.length > 0 && (
         <div className="alert warn row">
-          {failed.length} câu tự luận chưa chấm được (đang tạm tính 0 điểm).
+          {failed.length} câu trả lời ngắn chưa chấm được bằng Gemini (đang tạm tính 0 điểm). Bấm Chấm lại khi có key/hạn mức, hoặc tự chấm theo ý chính ở từng câu bên dưới.
           <button
             disabled={busy}
             onClick={async () => {
@@ -71,6 +71,7 @@ export function ResultPage() {
           answer={attempt.answers[q.id]}
           result={attempt.results[q.id]}
           language={language}
+          onSelfGrade={(scores) => void saveSelfGrade(attempt, questions, q as ShortQuestion, scores)}
         />
       ))}
     </>
@@ -83,12 +84,14 @@ function ReviewItem({
   answer,
   result,
   language,
+  onSelfGrade,
 }: {
   q: Question;
   index: number;
   answer?: AnswerValue;
   result?: QuestionResult;
   language: QuizLanguage;
+  onSelfGrade: (scores: number[]) => void;
 }) {
   const score = result?.score ?? 0;
   const status = score >= 1 ? 'ok' : score > 0 ? '' : 'bad';
@@ -133,23 +136,27 @@ function ReviewItem({
           <p className="pre">Bạn trả lời: {answer?.type === 'short' && answer.text.trim() ? answer.text : '(bỏ trống)'}</p>
           <p><strong>Đáp án mẫu:</strong> {q.modelAnswer}</p>
           {result?.gradingError && <div className="alert error">Lỗi khi chấm: {result.gradingError}</div>}
-          <table className="simple small">
-            <thead>
-              <tr><th>Ý chính</th><th>Điểm</th><th>Nhận xét</th></tr>
-            </thead>
-            <tbody>
-              {q.keyPoints.map((k, i) => {
-                const s = result?.keyPointScores?.[i];
-                return (
-                  <tr key={i}>
-                    <td>{k}</td>
-                    <td>{s ? formatScore(s.score) : '–'}</td>
-                    <td>{s?.comment ?? ''}</td>
-                  </tr>
-                );
-              })}
-            </tbody>
-          </table>
+          {result?.gradingError || result?.selfGraded ? (
+            <SelfGrade q={q} result={result} onSave={onSelfGrade} />
+          ) : (
+            <table className="simple small">
+              <thead>
+                <tr><th>Ý chính</th><th>Điểm</th><th>Nhận xét</th></tr>
+              </thead>
+              <tbody>
+                {q.keyPoints.map((k, i) => {
+                  const s = result?.keyPointScores?.[i];
+                  return (
+                    <tr key={i}>
+                      <td>{k}</td>
+                      <td>{s ? formatScore(s.score) : '–'}</td>
+                      <td>{s?.comment ?? ''}</td>
+                    </tr>
+                  );
+                })}
+              </tbody>
+            </table>
+          )}
           {result?.feedback && <BilingualText label="Nhận xét" value={result.feedback} first={language} />}
         </>
       )}
@@ -157,6 +164,55 @@ function ReviewItem({
       <BilingualText label="Giải thích" value={q.explanation} first={language} />
       <div className="quote small">“{q.sourceQuote}”</div>
       <div className="small muted" style={{ marginTop: '0.3rem' }}>Nguồn: {sourceLabel(q.source)}</div>
+    </div>
+  );
+}
+
+const SELF_OPTIONS: Array<[number, string]> = [
+  [0, 'Không có'],
+  [0.5, 'Một phần'],
+  [1, 'Đủ ý'],
+];
+
+/** Tự chấm câu trả lời ngắn theo từng ý chính, so với đáp án mẫu. */
+function SelfGrade({ q, result, onSave }: { q: ShortQuestion; result?: QuestionResult; onSave: (scores: number[]) => void }) {
+  const [scores, setScores] = useState<number[]>(() =>
+    q.keyPoints.map((_, i) => (result?.selfGraded ? (result.keyPointScores?.[i]?.score ?? 0) : 0)),
+  );
+  return (
+    <div className="self-grade" data-testid="self-grade">
+      <p className="small">
+        <strong>Tự chấm:</strong> so câu trả lời của bạn với từng ý chính, mỗi ý 0 / 0,5 / 1 điểm.
+        {result?.selfGraded && <span className="badge ok" style={{ marginLeft: '0.5rem' }}>Đã tự chấm</span>}
+      </p>
+      <table className="simple small">
+        <thead>
+          <tr><th>Ý chính</th><th>Bài của bạn có ý này?</th></tr>
+        </thead>
+        <tbody>
+          {q.keyPoints.map((k, i) => (
+            <tr key={i}>
+              <td>{k}</td>
+              <td>
+                <div className="row" role="radiogroup" aria-label={`Ý ${i + 1}`}>
+                  {SELF_OPTIONS.map(([v, label]) => (
+                    <label key={v} className="small">
+                      <input
+                        type="radio"
+                        name={`self-${q.id}-${i}`}
+                        checked={scores[i] === v}
+                        onChange={() => setScores((old) => old.map((x, j) => (j === i ? v : x)))}
+                      />{' '}
+                      {label}
+                    </label>
+                  ))}
+                </div>
+              </td>
+            </tr>
+          ))}
+        </tbody>
+      </table>
+      <button className="primary" onClick={() => onSave(scores)}>Lưu điểm tự chấm</button>
     </div>
   );
 }

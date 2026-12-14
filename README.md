@@ -108,6 +108,10 @@ Các prompt gửi cho Gemini nằm riêng trong `src/prompts/` để dễ chỉn
 }
 ```
 
+### Câu trả lời ngắn khi không dùng được Gemini
+
+Trắc nghiệm và điền khuyết luôn được chấm ngay trên trình duyệt. Câu trả lời ngắn được Gemini chấm theo từng ý chính. Nếu chưa có key hoặc đã hết hạn mức, ứng dụng ngừng gọi API sau lỗi đầu tiên, tạm tính 0 điểm cho các câu đó và hiện ô **Tự chấm** ở trang kết quả. Ở mỗi ý chính, chọn *Không có* / *Một phần* / *Đủ ý* (0 / 0,5 / 1 điểm) rồi bấm **Lưu điểm tự chấm**. Tổng điểm được tính lại và lưu vào lịch sử. Khi có hạn mức trở lại, có thể bấm **Chấm lại** để Gemini chấm.
+
 ## Cấu trúc thư mục
 
 ```

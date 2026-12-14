@@ -1,9 +1,17 @@
 import { db, newId } from '../db/db';
-import { errorMessage } from '../lib/errors';
+import { AppError, errorMessage } from '../lib/errors';
 import { gradeAuto, isBlank, shortScoreFromKeyPoints, totalOnTen } from '../lib/grading';
 import { gradeSystem, gradeUserPrompt } from '../prompts/grade';
 import { GradingOutputSchema } from '../schemas/ai';
-import type { AnswerValue, AttemptRecord, Question, QuestionResult, QuizLanguage, ShortQuestion } from '../schemas/domain';
+import type {
+  AnswerValue,
+  AttemptRecord,
+  KeyPointScore,
+  Question,
+  QuestionResult,
+  QuizLanguage,
+  ShortQuestion,
+} from '../schemas/domain';
 import { generateJson } from './gemini';
 
 /** Chấm câu tự luận ngắn bằng Gemini. Câu bỏ trống được 0 điểm, không gọi API. */
@@ -40,6 +48,8 @@ export async function gradeShort(
   return { questionId: q.id, score, correct: score >= 1, keyPointScores, feedback: { en: out.feedbackEn, vi: out.feedbackVi } };
 }
 
+const FATAL_CODES = new Set(['NO_API_KEY', 'INVALID_API_KEY', 'PERMISSION', 'RATE_LIMIT']);
+
 /** Chấm cả bài: tự động trên trình duyệt, câu tự luận ngắn gọi Gemini. */
 export async function gradeAttempt(
   questions: Question[],
@@ -53,12 +63,20 @@ export async function gradeAttempt(
     const r = gradeAuto(q, answers[q.id]);
     if (r) results[q.id] = r;
   }
+  // Lỗi không thể tự hết trong lúc chấm (chưa có key, key sai, hết hạn mức): dừng gọi API cho các câu còn lại.
+  let fatal: string | null = null;
   for (const [i, q] of shorts.entries()) {
+    if (fatal && !isBlank(answers[q.id])) {
+      results[q.id] = { questionId: q.id, score: 0, correct: false, gradingError: fatal };
+      continue;
+    }
     onProgress(`Đang chấm câu tự luận ${i + 1}/${shorts.length}…`);
     try {
       results[q.id] = await gradeShort(q, answers[q.id], language);
     } catch (e) {
-      results[q.id] = { questionId: q.id, score: 0, correct: false, gradingError: errorMessage(e) };
+      const msg = errorMessage(e);
+      results[q.id] = { questionId: q.id, score: 0, correct: false, gradingError: msg };
+      if (e instanceof AppError && FATAL_CODES.has(e.code)) fatal = msg;
     }
   }
   return results;
@@ -103,6 +121,40 @@ export async function regradeFailed(
     }
   }
   const updated = { ...attempt, results, total: totalOnTen(Object.values(results), questions.length) };
+  await db.attempts.put(updated);
+  return updated;
+}
+
+/**
+ * Người làm bài tự chấm một câu trả lời ngắn theo từng ý chính (0 / 0,5 / 1),
+ * dùng khi không chấm được bằng Gemini. Trả về bài làm đã cập nhật điểm (chưa lưu).
+ */
+export function applySelfGrade(
+  attempt: AttemptRecord,
+  questions: Question[],
+  question: ShortQuestion,
+  scores: number[],
+): AttemptRecord {
+  const keyPointScores: KeyPointScore[] = question.keyPoints.map((k, i) => ({
+    keyPoint: k,
+    score: [0, 0.5, 1].includes(scores[i] ?? -1) ? scores[i]! : 0,
+    comment: 'Tự chấm',
+  }));
+  const score = shortScoreFromKeyPoints(keyPointScores, question.keyPoints.length);
+  const results = {
+    ...attempt.results,
+    [question.id]: { questionId: question.id, score, correct: score >= 1, keyPointScores, selfGraded: true },
+  };
+  return { ...attempt, results, total: totalOnTen(Object.values(results), questions.length) };
+}
+
+export async function saveSelfGrade(
+  attempt: AttemptRecord,
+  questions: Question[],
+  question: ShortQuestion,
+  scores: number[],
+): Promise<AttemptRecord> {
+  const updated = applySelfGrade(attempt, questions, question, scores);
   await db.attempts.put(updated);
   return updated;
 }
