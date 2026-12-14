@@ -30,7 +30,7 @@ npm run build      # build ra thư mục dist/
 
 ## Cách dùng
 
-1. Mở app là có sẵn **10 đề Product Management** (50 câu mỗi đề: 35 trắc nghiệm, 8 điền khuyết, 7 trả lời ngắn). Muốn thêm đề khác: trang **Đề thi** → **Chọn file đề…** → chọn một hay nhiều file `.json` (định dạng ở dưới).
+1. Mở app là có sẵn **10 đề Product Management** (50 câu mỗi đề: 35 trắc nghiệm, 8 điền khuyết, 7 trả lời ngắn; không gồm Ch1, Ch5, Ch10 6th và Ch12). Muốn thêm đề khác: trang **Đề thi** → **Chọn file đề…** → chọn một hay nhiều file `.json` (định dạng ở dưới).
 2. Bấm **Làm bài**. Mặc định hiện **từng câu** (chuyển sang **Cả đề** nếu muốn xem tất cả).
 3. Trả lời rồi bấm **Kiểm tra** (bỏ trống thì nút là **Xem đáp án**). Câu được khóa lại và hiện ngay:
    - Trắc nghiệm: phương án đúng tô xanh, phương án bạn chọn sai tô đỏ.
@@ -64,7 +64,7 @@ Workflow `.github/workflows/deploy.yml` tự chạy test, build và deploy mỗi
 
 ## Đề có sẵn
 
-Mọi file `.json` trong `src/data/builtin/` được đóng gói vào app. Lần đầu mở app trên một trình duyệt, các đề này được nạp vào IndexedDB (`src/services/builtinQuizzes.ts`). Mỗi đề chỉ nạp một lần: xóa đề thì không bị nạp lại, và đề trùng tên với đề đã nhập tay sẽ được bỏ qua. Thêm đề có sẵn mới: chép file `.json` vào thư mục này rồi push lên `main`.
+Mọi file `.json` trong `src/data/builtin/` được đóng gói vào app. Lần đầu mở app trên một trình duyệt, các đề này được nạp vào IndexedDB (`src/services/builtinQuizzes.ts`). Mỗi đề chỉ nạp một lần: xóa đề thì không bị nạp lại, và đề trùng tên với đề đã nhập tay sẽ được bỏ qua. Thêm đề có sẵn mới: chép file `.json` vào thư mục này rồi push lên `main`. Khi thay bộ đề, đặt tên đề mới khác tên cũ và thêm tên đề cũ vào `RETIRED_TITLES`: đề cũ chưa có bài làm sẽ tự bị xóa khỏi trình duyệt, đề đã có bài làm được giữ lại.
 
 ## Định dạng file đề
 

@@ -1,7 +1,7 @@
 import 'fake-indexeddb/auto';
 import { beforeEach, describe, expect, it } from 'vitest';
 import { db } from '../src/db/db';
-import { seedQuizzes } from '../src/services/builtinQuizzes';
+import { retireQuizzes, seedQuizzes } from '../src/services/builtinQuizzes';
 import { importQuizFile } from '../src/services/importQuiz';
 
 const file = (title: string) =>
@@ -27,6 +27,18 @@ describe('đề có sẵn', () => {
   beforeEach(async () => {
     await db.quizzes.clear();
     await db.questions.clear();
+    await db.attempts.clear();
+  });
+
+  it('xóa đề cũ chưa có bài làm, giữ đề cũ đã có bài làm', async () => {
+    const a = await importQuizFile(file('Cũ A'));
+    const b = await importQuizFile(file('Cũ B'));
+    await importQuizFile(file('Khác'));
+    await db.attempts.add({ id: 'x', quizId: b.id, answers: {}, results: {}, total: 0, startedAt: 0, submittedAt: 1, durationSeconds: null });
+    expect(await retireQuizzes(['Cũ A', 'Cũ B'])).toBe(1);
+    expect(await db.quizzes.get(a.id)).toBeUndefined();
+    expect(await db.questions.where('quizId').equals(a.id).count()).toBe(0);
+    expect((await db.quizzes.toArray()).map((q) => q.title).sort()).toEqual(['Cũ B', 'Khác']);
   });
 
   it('nạp một lần, đề 01 hiện trên cùng, không nạp lại sau khi xóa', async () => {
@@ -59,7 +71,9 @@ describe('file đề có sẵn trong src/data/builtin', async () => {
   const dir = new URL('../src/data/builtin/', import.meta.url);
   const names = readdirSync(dir).filter((f) => f.endsWith('.json'));
   it('có đề', () => expect(names.length).toBeGreaterThan(0));
-  it.each(names)('%s hợp lệ', (n) => {
-    expect(() => parseQuizFile(readFileSync(new URL(n, dir), 'utf8'))).not.toThrow();
+  it.each(names)('%s hợp lệ, không có chương bị loại', (n) => {
+    const quiz = parseQuizFile(readFileSync(new URL(n, dir), 'utf8'));
+    const files = quiz.questions.map((q) => q.source.fileName);
+    expect(files.some((f) => /^(Ch01|Ch05|Ch12|Ch10_6th)/.test(f))).toBe(false);
   });
 });

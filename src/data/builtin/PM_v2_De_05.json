@@ -1,0 +1,1029 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 05 v2 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "A firm fills out its product line with different sizes and added features so that small segments cannot be used as an entry point by a new competitor. This is a:",
+   "options": [
+    "Diversification strategy",
+    "Product withdrawal",
+    "Brand extension",
+    "Reactive strategy"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "A reactive strategy could involve filling out product lines so no small segment is left for a new entrant.",
+    "vi": "Chiến lược phản ứng: lấp đầy dòng sản phẩm để không chừa phân khúc nhỏ cho đối thủ mới."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 12
+   },
+   "sourceQuote": "A reactive strategy could involve filling out product lines with different product sizes or added features",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In Den Hertog's four dimensions illustrated by eBay, the \"online auction community of traders\" is the:",
+   "options": [
+    "New service concept",
+    "New client interface",
+    "New service delivery system",
+    "Technological options"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The auction community is the service concept.",
+    "vi": "Cộng đồng đấu giá là khái niệm dịch vụ mới."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "New service concept Online auction community of traders",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "When does a competence become a core competence?",
+   "options": [
+    "When it resides in physical assets",
+    "When it is performed by one department alone",
+    "When it is protected by a patent",
+    "When the well-performed activity is central to the company's strategy, competitiveness and profitability"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Core competences are central to strategy and usually come from collaboration across the organisation.",
+    "vi": "Năng lực cốt lõi gắn với chiến lược và thường đến từ sự phối hợp trong tổ chức."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 13
+   },
+   "sourceQuote": "A competence becomes a core competence when the wellperformed activity is central to the company’s strategy, competitiveness and profitability.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the Ansoff matrix, selling current products in new markets is called:",
+   "options": [
+    "Diversification strategy",
+    "Product development strategy",
+    "Market penetration strategy",
+    "Market development strategy"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "New markets + current products = market development (cell 2).",
+    "vi": "Thị trường mới + sản phẩm hiện tại = phát triển thị trường (ô 2)."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Figure 13.3 Ansoff matrix",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following is a benefit of using product platforms?",
+   "options": [
+    "Reduced R&D lead times",
+    "Higher systemic complexity",
+    "Slower updating of products",
+    "More unique components in each model"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Benefits of product platforms: reduced production cost, shared components, reduced R&D lead times, reduced systemic complexity, better learning across projects, improved ability to update products.",
+    "vi": "Lợi ích của nền tảng sản phẩm: giảm chi phí sản xuất, dùng chung linh kiện, rút ngắn thời gian R&D, giảm độ phức tạp hệ thống, học hỏi tốt hơn giữa các dự án, dễ cập nhật sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced R&D lead times;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, a strategy that adds new technology to broaden the line of products offered to present consumers is called:",
+   "options": [
+    "Product line extension",
+    "Remerchandising",
+    "Market extension",
+    "Reformulation"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Product line extension (strengthened market + new technology) broadens the line offered to present consumers through new technology.",
+    "vi": "Mở rộng dòng sản phẩm: dùng công nghệ mới để mở rộng dòng sản phẩm cho khách hàng hiện tại."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Product line extension To broaden the line of products offered to present consumers through new technology",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "How can alliances help in \"managing uncertainty\"?",
+   "options": [
+    "They remove all risk",
+    "They guarantee monopoly profits",
+    "They may serve as \"real options\"",
+    "They replace market research"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Under facilitating entry and exit, alliances may serve as real options.",
+    "vi": "Liên minh có thể đóng vai trò như \"quyền chọn thực\"."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 14
+   },
+   "sourceQuote": "alliances may serve as 'real options'",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In NPD terminology, \"specifications\" are:",
+   "options": [
+    "Utility values of attributes",
+    "Precise details about the product, including features, characteristics and standards",
+    "A possible commercial idea",
+    "The product actually marketed"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Specifications = precise details including features, characteristics and standards.",
+    "vi": "Thông số = chi tiết chính xác gồm tính năng, đặc điểm, tiêu chuẩn."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Precise details about the product, including features, characteristics and standards.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "How does service development differ from product development, according to the chapter?",
+   "options": [
+    "Market development always comes years after the service",
+    "Services need no process development",
+    "Services are always developed by a single department",
+    "Offer development, process development and market development occur simultaneously"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "In services, offer, process and market development occur simultaneously.",
+    "vi": "Với dịch vụ, phát triển sản phẩm cung cấp, quy trình và thị trường diễn ra đồng thời."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 13
+   },
+   "sourceQuote": "offer development, process development and market development occur simultaneously",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "The Derwent World Patents Index contains patent applications and grants from how many patent-issuing authorities?",
+   "options": [
+    "14",
+    "4",
+    "144",
+    "44"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "DWPI covers 44 of the world's patent-issuing authorities.",
+    "vi": "DWPI bao gồm 44 cơ quan cấp bằng sáng chế trên thế giới."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "grants 44 of the world's patent issuing authorities.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Sony-Ericsson as a joint venture of two electronics firms illustrates which reason for an alliance?",
+   "options": [
+    "Use of distribution skills",
+    "Standardisation",
+    "Shared risk and liability",
+    "By-product utilisation"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Table: Sony-Ericsson = shared risk and liability.",
+    "vi": "Bảng: Sony-Ericsson = chia sẻ rủi ro và trách nhiệm."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Shared risk and liability Sony-Ericsson",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A carmaker uses the same chassis and engine across several models, so it buys parts in bulk and spends less in its factory. Which platform benefit is this mainly?",
+   "options": [
+    "Reduced cost of production",
+    "Reduced R&D lead times",
+    "Better learning across projects",
+    "Improved positioning"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Sharing components lowers production cost.",
+    "vi": "Dùng chung linh kiện giúp giảm chi phí sản xuất."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced cost of production;",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 4.1, what do efficient day-to-day operations require?",
+   "options": [
+    "A loose and flexible environment",
+    "No routines at all",
+    "Stable routines in stable and controlled environments",
+    "Room to try out new ideas"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Efficiency needs stable routines; creativity needs a loose, flexible environment.",
+    "vi": "Hiệu quả cần quy trình ổn định; sáng tạo cần môi trường linh hoạt."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 19
+   },
+   "sourceQuote": "require stable routines. This is usually achieved in stable and controlled environments.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is generally the intention of establishing a joint venture such as Sony-Ericsson?",
+   "options": [
+    "To license a complete business plan",
+    "To enable the organisation to 'stand alone'",
+    "To merge the two parents completely",
+    "To share only a supplier"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The joint venture operates as its own organisation.",
+    "vi": "Liên doanh hoạt động như một tổ chức độc lập."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 24
+   },
+   "sourceQuote": "The intention of establishing a joint venture is generally to enable the organization to ‘stand alone’.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm's ability to generate profits from its technology assets depends on:",
+   "options": [
+    "The level of protection over these assets and how easily others can imitate the competencies",
+    "The age of its technology",
+    "The size of its marketing budget only",
+    "The number of products it sells"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Protection and low imitability let firms capture profits.",
+    "vi": "Mức bảo hộ và khó bắt chước giúp doanh nghiệp giữ được lợi nhuận."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Firm's ability to generate profits from its technology assets depends on the level of protection it has over these assets",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which item is listed as something a business model should contain?",
+   "options": [
+    "A detailed five-year income statement for each product",
+    "A list of all employees and their job descriptions",
+    "A set of indicators or metrics for measuring the linkage between the activities",
+    "A guarantee of profit margins for investors"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "A business model should contain a graphical representation, a list of activities, a likely sequence for them and a set of indicators/metrics for the linkages.",
+    "vi": "Mô hình kinh doanh cần có: hình biểu diễn, danh sách hoạt động, trình tự hợp lý và bộ chỉ số đo mối liên kết giữa các hoạt động."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 8
+   },
+   "sourceQuote": "A set of indicators or metrics for measuring the linkage between the activities.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following is NOT listed as a reason for licensing technology?",
+   "options": [
+    "Saving R&D expense and delay",
+    "Obtaining improved production or processing technology",
+    "Gaining full legal ownership of the licensor's patents",
+    "Eliminating the uncertainty and risk of developing alternative technology"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Licensing gives access to a technology in return for a fee; ownership of the patent stays with the licensor. The other options are reasons listed on the slide.",
+    "vi": "Cấp phép chỉ cho quyền sử dụng công nghệ để đổi lấy phí; bằng sáng chế vẫn thuộc bên cấp phép. Ba phương án còn lại đều là lý do được liệt kê."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Save R&D expense and delay;",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the figure on a drug coming off-patent, what happens when generics enter the market?",
+   "options": [
+    "Nothing changes",
+    "Market share rises",
+    "The original drug's market share falls sharply",
+    "Generics are banned"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Market share drops steeply after patent expiry.",
+    "vi": "Thị phần giảm mạnh sau khi hết hạn bằng."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Generics enter the market",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What are the four parts of the business model (Osterwalder)?",
+   "options": [
+    "Inputs, processes, outputs and feedback",
+    "The offering, the customer side, the infrastructure and the finance",
+    "Product, price, place and promotion",
+    "Strategy, structure, systems and staff"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The parts of the business model are: the offering, the customer side, the infrastructure and the finance.",
+    "vi": "Bốn phần của mô hình kinh doanh: sản phẩm/giá trị cung cấp, phía khách hàng, cơ sở hạ tầng và tài chính."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 18
+   },
+   "sourceQuote": "1. The offering; 2. The customer side; 3. The infrastructure; 4. The finance",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the Trade Mark Act, a trademark is:",
+   "options": [
+    "An original work in tangible form",
+    "Any sign capable of being represented graphically that distinguishes the goods or services of one undertaking from others",
+    "The outward appearance of an article",
+    "Any invention that is novel and has industrial application"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Trademarks distinguish one firm's goods or services from another's.",
+    "vi": "Nhãn hiệu giúp phân biệt hàng hóa, dịch vụ của doanh nghiệp này với doanh nghiệp khác."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 18
+   },
+   "sourceQuote": "A trademark is any sign capable of being represented graphically which is capable of distinguishing goods or services",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm decides to earn money through leasing and support contracts rather than one-off sales. Which part of the business model is this?",
+   "options": [
+    "Value proposition",
+    "Competitive strategy",
+    "Revenue generation and margins",
+    "Market segment"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Revenue generation covers how revenue is generated (sales, leasing, subscription, support) and margins.",
+    "vi": "Tạo doanh thu và biên lợi nhuận: bán, cho thuê, thuê bao, hỗ trợ…"
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Revenue generation and margins How revenue is generated (sales, leasing, subscription, support, etc.)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "eBay introduced PayPal to help users trade more easily. Which of Den Hertog's four dimensions of service innovation does this illustrate?",
+   "options": [
+    "New client interface",
+    "Technological options",
+    "New service concept",
+    "New service delivery system"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "In the eBay example, PayPal is the new client interface; the online auction community is the service concept; infrastructure investment is the delivery system; Skype is a technological option.",
+    "vi": "Trong ví dụ eBay: PayPal là giao diện khách hàng mới; cộng đồng đấu giá là khái niệm dịch vụ; đầu tư hạ tầng là hệ thống cung cấp; Skype là lựa chọn công nghệ."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "New client interface Introduction of payment system that helps eBayers trade more easily – Paypal",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the chapter, what competes in today's markets?",
+   "options": [
+    "Governments, not firms",
+    "Networks, rather than individual firms",
+    "Individual firms only",
+    "Single products, not firms"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Nowadays networks compete rather than individual firms, so activities across the network must be coordinated.",
+    "vi": "Ngày nay các mạng lưới cạnh tranh với nhau chứ không chỉ từng doanh nghiệp, nên cần phối hợp hoạt động trong mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Nowadays, networks are competing, rather than individual firms",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Johnson and Jones's matrix differs from Ansoff's because its axes are:",
+   "options": [
+    "Uncertainty about ends and means",
+    "Market share and market growth",
+    "Increasing technology newness and increasing market newness",
+    "Price and quality"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "It replaces product with technology, giving technology newness vs market newness.",
+    "vi": "Nó thay sản phẩm bằng công nghệ: độ mới công nghệ và độ mới thị trường."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Increasing technology newness ... Increasing market newness",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Sony licensing its Blu-ray technology to other manufacturers illustrates which reason for an alliance?",
+   "options": [
+    "Better relationships with strategic partners",
+    "Access to technology",
+    "Shared risk",
+    "Standardisation"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Licensing Blu-ray helped secure the industry standard.",
+    "vi": "Cấp phép Blu-ray giúp giành chuẩn ngành."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Standardisation Sony licensed their Blu-ray technology",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In NPD terminology, a \"business opportunity\" is:",
+   "options": [
+    "The scale-up manufacturing process",
+    "Precise details of the product's features",
+    "The end product that meets its goals",
+    "A possible technical or commercial idea that may be transformed into a revenue-generating product"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Business opportunity = possible technical or commercial idea that may become a revenue-generating product.",
+    "vi": "Cơ hội kinh doanh = ý tưởng kỹ thuật hoặc thương mại có thể thành sản phẩm tạo doanh thu."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "A possible technical or commercial idea that may be transformed into a revenue-generating product.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of these is NOT in the list of models of new product development?",
+   "options": [
+    "Ansoff growth models",
+    "Cross-functional models (teams)",
+    "Decision-stage models",
+    "Conversion-process models"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The list: departmental-stage, activity-stage/concurrent engineering, cross-functional, decision-stage, conversion-process, response, network.",
+    "vi": "Danh sách: theo phòng ban, theo hoạt động/kỹ thuật đồng thời, đa chức năng, theo quyết định, chuyển đổi, phản hồi, mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Models of new product development",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Thompson supplied radio cassette players to Citroën and later helped develop steering-wheel radio controls. This shows:",
+   "options": [
+    "An industry cluster",
+    "Supplier relations developing into an alliance for new products",
+    "A franchise",
+    "A joint venture"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The supplier relationship developed into an NPD alliance.",
+    "vi": "Quan hệ nhà cung cấp phát triển thành liên minh phát triển sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 22
+   },
+   "sourceQuote": "This led to an alliance in the development of new products.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT a benefit of product platforms?",
+   "options": [
+    "Better learning across projects",
+    "Improved ability to update products",
+    "Shared components between models",
+    "Increased systemic complexity"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Platforms REDUCE systemic complexity.",
+    "vi": "Nền tảng sản phẩm GIẢM độ phức tạp hệ thống."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced systemic complexity;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Why can hiring skilled employees work as a form of technology transfer?",
+   "options": [
+    "New staff bring their own knowledge and the methods used by their previous organisation",
+    "It allows the firm to avoid NIH syndrome by excluding outsiders",
+    "It removes the need for any internal R&D capability",
+    "Employment contracts automatically transfer the previous employer's patents"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Hired people bring their own knowledge, ways of working and methods from their previous organisation into the firm.",
+    "vi": "Người mới tuyển mang theo kiến thức, cách làm việc và phương pháp của tổ chức cũ vào doanh nghiệp."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "the people will bring to the organization their own knowledge and the ways of working and methods used by their previous organization",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In departmental-stage models of NPD:",
+   "options": [
+    "Each department is responsible for certain tasks",
+    "The focus is on how individuals respond to a new idea",
+    "Knowledge accumulates gradually from many inputs",
+    "A dedicated team from many functions works together throughout"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "In departmental-stage models each department is responsible for certain tasks. A dedicated multi-function team describes cross-functional models.",
+    "vi": "Trong mô hình theo phòng ban, mỗi phòng ban phụ trách một số nhiệm vụ. Nhóm đa chức năng là mô hình cross-functional."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Departmental-stage models: each department is responsible for certain tasks",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Figure 13.5 shows a product as multi-dimensional. Which is NOT one of its dimensions?",
+   "options": [
+    "Level of service",
+    "Number of employees",
+    "Brand name",
+    "Packaging"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Dimensions: brand name, quality specifications, price, packaging, features, technology, level of service.",
+    "vi": "Các chiều: tên thương hiệu, thông số chất lượng, giá, bao bì, tính năng, công nghệ, mức dịch vụ."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Brand name Quality specifications Price Packaging Features Technology Level of service",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In licensing as a model of technology transfer:",
+   "options": [
+    "The technology must not be protected by patents",
+    "Ownership of the patent passes to the licensee",
+    "The licensee receives a fee for testing the technology",
+    "The technology owner receives a licence fee in return for access to the technology"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Licensing: owner receives a fee for access; the technology is usually protected by patents; the licensor may help the licensee.",
+    "vi": "Cấp phép: chủ công nghệ nhận phí để cho phép sử dụng; công nghệ thường được bảo hộ bằng sáng chế."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 12
+   },
+   "sourceQuote": "licensing involves the technology owner receiving a license fee in return for access to the technology.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "How can alliances shape the competitive environment?",
+   "options": [
+    "By closing factories",
+    "By raising every price",
+    "By facilitating technology standards so partners avoid a market battle",
+    "By eliminating all customers"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Partners may agree on a standard and avoid a standards battle.",
+    "vi": "Đối tác thống nhất tiêu chuẩn để tránh cuộc chiến tiêu chuẩn."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 13
+   },
+   "sourceQuote": "partners may agree on a standard and avoid a market battle for the standard",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT one of the four types of product development opportunities?",
+   "options": [
+    "Derivatives of existing platforms",
+    "Brand extensions into unrelated product fields",
+    "New product platforms",
+    "Incremental improvements to existing products"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The four types are: new product platforms, incremental improvements, fundamentally new (discontinuous) products and derivatives of existing platforms.",
+    "vi": "Bốn loại cơ hội: nền tảng mới, cải tiến dần sản phẩm hiện có, sản phẩm hoàn toàn mới (đột phá) và biến thể của nền tảng hiện có."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Product development opportunities are usually classified into four types",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Because services cannot be touched or seen like goods, they are described as ____.",
+   "acceptedAnswers": [
+    "intangible"
+   ],
+   "explanation": {
+    "en": "Intangible.",
+    "vi": "Vô hình."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services are intangible",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Discovering new applications for existing products is called ____.",
+   "acceptedAnswers": [
+    "repositioning",
+    "repositionings"
+   ],
+   "explanation": {
+    "en": "Repositioning.",
+    "vi": "Định vị lại."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Repositioning",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "A joint ____ is usually established for a specific project and ceases on its completion.",
+   "acceptedAnswers": [
+    "venture"
+   ],
+   "explanation": {
+    "en": "Joint ventures pool capacities for a common objective.",
+    "vi": "Liên doanh góp năng lực vì mục tiêu chung."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 23
+   },
+   "sourceQuote": "They are usually established for a specific project and will cease on its completion.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Coca-Cola protects its recipe with the keep-it-____ approach.",
+   "acceptedAnswers": [
+    "secret"
+   ],
+   "explanation": {
+    "en": "Keeping it secret prevents others seeing it.",
+    "vi": "Giữ bí mật để người khác không biết."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 5
+   },
+   "sourceQuote": "The keep-it-secret approach prevents anyone else seeing it",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Product platforms may change because of changes in manufacturing technology, customer needs and ____ offers.",
+   "acceptedAnswers": [
+    "competitors'",
+    "competitors",
+    "competitor",
+    "competition"
+   ],
+   "explanation": {
+    "en": "Competitors' offers.",
+    "vi": "Sản phẩm của đối thủ."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Competitors efforts offers",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Sequential service development models are also called Stage-____ models.",
+   "acceptedAnswers": [
+    "Gate"
+   ],
+   "explanation": {
+    "en": "Stage-Gate models.",
+    "vi": "Mô hình Stage-Gate."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Stage-Gate® models",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Table 15.2 shows how marketing and ____ perceive each other.",
+   "acceptedAnswers": [
+    "R&D",
+    "R and D",
+    "research and development",
+    "technical people"
+   ],
+   "explanation": {
+    "en": "Marketing and R&D.",
+    "vi": "Marketing và R&D."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Table 15.2: How marketing and R&D perceive each other",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The first capability an organisation needs for technology transfer is to search and scan for information that is new to the organisation; this stage is called ____.",
+   "acceptedAnswers": [
+    "awareness"
+   ],
+   "explanation": {
+    "en": "The four capabilities are awareness (search and scan), association (recognise potential benefit), assimilation (communicate within the organisation) and application (use for competitive advantage).",
+    "vi": "Bốn năng lực là: nhận biết (awareness – tìm kiếm, quét thông tin), liên kết (association), đồng hóa (assimilation) và ứng dụng (application)."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Search and scan for information that is new to the organization (awareness);",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Describe the branding strategy options available to a firm.",
+   "modelAnswer": "A firm can sell the product with no brand as a commodity, develop a unique brand name, sell the product to another party that places its own trademark on it, or buy in major components and company-brand them.",
+   "keyPoints": [
+    "No brand / commodity",
+    "Unique brand name",
+    "Sell to another party for its trademark",
+    "Buy in components and company-brand"
+   ],
+   "explanation": {
+    "en": "Slide 24.",
+    "vi": "Slide 24."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 24
+   },
+   "sourceQuote": "The branding strategy could be",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What criteria must an invention meet to be patentable?",
+   "modelAnswer": "Novelty, an inventive step (not obvious from common general knowledge in the art at the time), and industrial application.",
+   "keyPoints": [
+    "Novelty",
+    "Inventive step",
+    "Industrial application"
+   ],
+   "explanation": {
+    "en": "Slide 9.",
+    "vi": "Slide 9."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 9
+   },
+   "sourceQuote": "For a patent to benefit from legal protection it must meet strict criteria",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Why do firms need to manage networks and choose partners carefully, according to Chapter 13 (6th)?",
+   "modelAnswer": "Capabilities depend on the network of relationships around the firm (customers, suppliers, distributors, related firms). Today networks compete rather than individual firms, so activities across the network must be coordinated, and choosing appropriate partners and keeping them focused is key to network leadership.",
+   "keyPoints": [
+    "Capabilities lie in the network of relationships",
+    "Networks compete, so activities must be coordinated",
+    "Choose appropriate partners and keep them focused"
+   ],
+   "explanation": {
+    "en": "Slides 3–5.",
+    "vi": "Slide 3–5."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Nowadays, networks are competing, rather than individual firms",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe the phases of the concurrent service development model.",
+   "modelAnswer": "Design (objectives/strategy, idea generation and screening, concept development and testing); analysis (business analysis, project authorisation); development (service and process design, marketing programme, personnel training, pilot run, test marketing); full launch (full-scale launch, post-launch review). Enablers – people, teams, systems, technology, tools – support the product in its organisational context.",
+   "keyPoints": [
+    "Design and analysis phases",
+    "Development and full launch phases",
+    "Enablers around the product"
+   ],
+   "explanation": {
+    "en": "Slide 20.",
+    "vi": "Slide 20."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Concurrent service development models",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe the four main types of intellectual property and their protection.",
+   "modelAnswer": "Patents: 20-year monopoly. Copyright: exclusive rights for literary or artistic works. Registered designs: protect outward appearance for up to 15 years. Registered trademarks: distinctive name, mark or symbol identifying a company's products.",
+   "keyPoints": [
+    "Patents – 20-year monopoly",
+    "Copyright – literary/artistic works",
+    "Registered designs – appearance up to 15 years",
+    "Trademarks – distinctive mark"
+   ],
+   "explanation": {
+    "en": "Slide 7 table.",
+    "vi": "Bảng slide 7."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 7
+   },
+   "sourceQuote": "An overview of the main types of intellectual property",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Name three revenue models a business can use and give one example of each.",
+   "modelAnswer": "Common revenue models include: subscription, where customers pay a regular fee for access to content or services (e.g. The Economist); advertising, where the service is free and advertisers pay (e.g. Google search); and a sales/transaction model, where customers pay per product or transaction (e.g. a retailer or eBay commission).",
+   "keyPoints": [
+    "Names subscription with an example",
+    "Names advertising with an example",
+    "Names a third model (sales/transaction/licensing/commission) with an example"
+   ],
+   "explanation": {
+    "en": "Revenue models describe how value captured from customers becomes income.",
+    "vi": "Mô hình doanh thu mô tả cách giá trị thu từ khách hàng trở thành thu nhập."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Subscription Customers pay a regular fee for access to information, content",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe the basic stereolithography process.",
+   "modelAnswer": "Create a 3D CAD model; software slices it into thin layers (5–10 per mm); the laser paints one layer, hardening the liquid photopolymer; the platform drops a fraction of a millimetre and the next layer is painted; this repeats until the model is complete.",
+   "keyPoints": [
+    "Create CAD model and slice into layers",
+    "Laser hardens a layer of liquid photopolymer",
+    "Platform drops, repeat layer by layer"
+   ],
+   "explanation": {
+    "en": "Slide 9.",
+    "vi": "Slide 9."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "The basic stereolithography process goes like this",
+   "cognitive": "nhớ"
+  }
+ ]
+}

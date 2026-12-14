@@ -1,0 +1,1027 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 09 v2 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "The classical (scientific management) perspective contributed to the dominance of which model of innovation?",
+   "options": [
+    "The technology-push model",
+    "The market-pull model",
+    "The open innovation model",
+    "The network model"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "This school contributed to the dominance of the technology-push model.",
+    "vi": "Trường phái này góp phần làm mô hình \"đẩy công nghệ\" chiếm ưu thế."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 13
+   },
+   "sourceQuote": "This school of thought contributed to the dominance of the 'technology-push' model of innovation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the industry innovation cycle, what follows product innovations?",
+   "options": [
+    "Product withdrawal",
+    "Brand extensions",
+    "Patent expiry",
+    "Process innovations"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Product innovations are followed by process innovations.",
+    "vi": "Sau đổi mới sản phẩm là đổi mới quy trình."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Product innovations followed by process innovations",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Selling more of the current products in current markets is which Ansoff strategy?",
+   "options": [
+    "Product development strategy",
+    "Diversification strategy",
+    "Market development strategy",
+    "Market penetration strategy"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Current products + current markets = market penetration (cell 1).",
+    "vi": "Sản phẩm hiện tại + thị trường hiện tại = thâm nhập thị trường."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 15
+   },
+   "sourceQuote": "1 Market penetration strategy",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What is a potential problem of licensing technology in?",
+   "options": [
+    "Higher cost of technology development",
+    "Loss of all customers",
+    "Neglect of internal technology development",
+    "Slower entry to technologies"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Licensing speeds entry and cuts cost but risks neglecting internal development.",
+    "vi": "Cấp phép giúp nhanh và rẻ nhưng dễ bỏ bê phát triển nội bộ."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 20
+   },
+   "sourceQuote": "particularly the neglect of internal technology development.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which brand in the table was introduced most recently?",
+   "options": [
+    "Swatch (1982)",
+    "Body Shop (1976)",
+    "Nike (1972)",
+    "Eternity (1988)"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Eternity (1988) is the latest in the list.",
+    "vi": "Eternity (1988) là thương hiệu mới nhất trong bảng."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Eternity 1988",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "For a car, a reasonably comfortable interior and a range of accessories that customers now regard as normal belong to which of Levitt's product levels?",
+   "options": [
+    "The core product",
+    "The expected product",
+    "The potential product",
+    "The augmented product"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The expected product adds what customers have become accustomed to as normal in the market; for a car, a comfortable interior and accessories.",
+    "vi": "Sản phẩm kỳ vọng (expected product) gồm những gì khách hàng đã quen coi là bình thường; với ô tô là nội thất khá thoải mái và một số phụ kiện."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 15
+   },
+   "sourceQuote": "for a car this would be a reasonably comfortable interior and a range of accessories.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A car dealer adds free lifetime servicing that goes beyond what buyers normally expect. Which of Levitt's levels is this?",
+   "options": [
+    "Augmented product",
+    "Core product",
+    "Potential product",
+    "Expected product"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Features or services beyond normal expectations make up the augmented product.",
+    "vi": "Tính năng/dịch vụ vượt kỳ vọng thông thường là sản phẩm gia tăng."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 16
+   },
+   "sourceQuote": "The augmented product offers features, services or benefits that go beyond normal expectations.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Why do resources and distinctive capabilities create sustainable competitive advantage?",
+   "options": [
+    "They are protected by government subsidies",
+    "They are available to all firms",
+    "They are cheap to obtain",
+    "Other firms cannot easily buy them in the market or replicate them"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "They give unique products, cannot easily be bought or copied, and buyers pay a premium.",
+    "vi": "Chúng tạo sản phẩm độc đáo, khó mua hay sao chép, và khách sẵn sàng trả giá cao."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Other firms cannot easily buy them in the market",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the human relations approach, when will innovative solutions be imposed?",
+   "options": [
+    "When the organisation is stable and profitable",
+    "When the organisation is in a higher-stress threat situation",
+    "Whenever a routine solution is available",
+    "Only when top management has spare budget"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "High stress and threat demand innovative behaviour for the organisation to adapt.",
+    "vi": "Áp lực và đe dọa cao đòi hỏi hành vi đổi mới để tổ chức thích nghi."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Innovative solutions will only be imposed when the organization is in a higher stress threat situation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the open counterpart of \"If we discover it ourselves, we will get it to market first\"?",
+   "options": [
+    "We must ship everything ourselves",
+    "We should never license technology",
+    "We don't have to originate the research in order to profit from it",
+    "The first to market always wins"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Under open innovation, firms can profit from research originated elsewhere.",
+    "vi": "Theo đổi mới mở, doanh nghiệp có thể thu lợi từ nghiên cứu do người khác khởi xướng."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "We don't have to originate the research in order to profit from it.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "How is risk usually handled in R&D planning?",
+   "options": [
+    "It is spread over a portfolio of high-risk and low-risk projects",
+    "Only low-risk projects are funded",
+    "Risk is ignored in R&D decisions",
+    "All funds go to one high-risk project"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "A balanced portfolio spreads risk.",
+    "vi": "Danh mục cân bằng giúp phân tán rủi ro."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Usually risk is spread over a portfolio of projects and will include some high-risk projects and some developmental low-risk ones.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is one of the three strategic roles of R&D as viewed by the business?",
+   "options": [
+    "Selling patents only",
+    "Recruiting staff",
+    "Advertising",
+    "Exploratory research to develop understanding of technology"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Roles: R&D for existing businesses, drive new businesses, exploratory research.",
+    "vi": "Vai trò: R&D cho kinh doanh hiện có, thúc đẩy kinh doanh mới, nghiên cứu khám phá."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 23
+   },
+   "sourceQuote": "3 Exploratory research",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "How were new business models such as Facebook's created?",
+   "options": [
+    "By avoiding the internet",
+    "By relying only on patents",
+    "By challenging existing and conventional business",
+    "By copying conventional business exactly"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "New models arise from challenging existing assumptions.",
+    "vi": "Mô hình mới ra đời từ việc thách thức cách kinh doanh truyền thống."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 14
+   },
+   "sourceQuote": "New business models such as those developed by Facebook were created by challenging existing and conventional business.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is a reason for licensing technology?",
+   "options": [
+    "To avoid paying any fees",
+    "To stop all internal R&D by law",
+    "To improve the design and quality of existing products",
+    "To register a trademark"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Reasons include improving design/quality, better production technology, saving R&D, reducing risk.",
+    "vi": "Lý do gồm: cải thiện thiết kế/chất lượng, công nghệ sản xuất tốt hơn, tiết kiệm R&D, giảm rủi ro."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Improve the design and quality of existing products;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The overview states that \"getting started is tough\". This refers to:",
+   "options": [
+    "Brand withdrawal",
+    "Patent expiry",
+    "The Valley of Death",
+    "Test marketing"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Getting started is tough – valley of death.",
+    "vi": "\"Khởi đầu khó khăn\" chính là thung lũng chết."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Getting started is tough – valley of death",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which partners later joined the Airbus alliance?",
+   "options": [
+    "Sony and Ericsson",
+    "Boeing and Lockheed",
+    "CASA of Spain and British Aerospace",
+    "Siemens and GEC"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Airbus began with MBB and Aerospatiale and was later joined by CASA and British Aerospace.",
+    "vi": "Airbus bắt đầu với MBB và Aerospatiale, sau đó có thêm CASA và British Aerospace."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 6
+   },
+   "sourceQuote": "it was later joined by CASA of Spain and British Aerospace of the United Kingdom.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In \"the tangibility of knowledge\", which element lies between knowledge and action?",
+   "options": [
+    "Data",
+    "Technology",
+    "Know-how",
+    "Information"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The sequence is data, information, knowledge, know-how, action.",
+    "vi": "Trình tự: dữ liệu, thông tin, tri thức, bí quyết, hành động."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Knowledge Know-how Action",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What puzzle does the brand research raise?",
+   "options": [
+    "Why brands are never advertised",
+    "Why consumers keep paying a premium for brands when they cannot taste the difference",
+    "Why consumers never buy brands",
+    "Why store brands cost more"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Since consumers cannot recognise their brand, why pay a premium?",
+    "vi": "Người tiêu dùng không nhận ra thương hiệu nhưng vẫn trả giá cao, tại sao?"
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 20
+   },
+   "sourceQuote": "why do consumers continue to pay a premium for particular brands when they cannot taste the difference",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following is NOT one of the questions a business model must address?",
+   "options": [
+    "What is the cost structure?",
+    "Who are the firm's shareholders?",
+    "How does it reach, acquire and keep customers?",
+    "Who is the target customer?"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Listed questions: target customer, problem solved, value delivered, reach/acquire/keep, differentiation, revenue, cost structure, profit margin.",
+    "vi": "Các câu hỏi gồm: khách hàng mục tiêu, vấn đề giải quyết, giá trị, tiếp cận/giữ khách, khác biệt hóa, doanh thu, cấu trúc chi phí, biên lợi nhuận."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Who is the target customer?",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the Ansoff matrix, a firm that launches new products in its current markets is pursuing which strategy?",
+   "options": [
+    "Market penetration strategy",
+    "Market development strategy",
+    "Product development strategy",
+    "Diversification strategy"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Current markets + new products = product development (cell 3). New markets + new products = diversification.",
+    "vi": "Thị trường hiện tại + sản phẩm mới = phát triển sản phẩm (ô 3). Thị trường mới + sản phẩm mới = đa dạng hóa."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Figure 13.3 Ansoff matrix",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Newspaper price wars are given as which example of \"newness\"?",
+   "options": [
+    "Changing the price of the product",
+    "Changing the availability",
+    "Changing the promoted image",
+    "Changing the application advice"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Price wars illustrate changing the price.",
+    "vi": "Chiến tranh giá minh họa việc thay đổi giá."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Changing the price of the product (for example, the newspaper industry has experienced severe price wars)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the MP3-phone concept, \"music via mobile phone handset\" is the:",
+   "options": [
+    "Price",
+    "Need",
+    "Technology",
+    "Form"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "This is the need element.",
+    "vi": "Đây là yếu tố nhu cầu."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Need Music via mobile phone handset",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Because networks compete rather than individual firms, what is needed?",
+   "options": [
+    "Firms must avoid partners",
+    "Each firm must act alone",
+    "Activities across the network need to be coordinated",
+    "Networks must be dissolved yearly"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Network competition requires coordination of activities across the network.",
+    "vi": "Cạnh tranh giữa mạng lưới đòi hỏi phối hợp hoạt động trong mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 4
+   },
+   "sourceQuote": "thus the activities across the network need to be coordinated.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the United States and the United Kingdom, services now account for:",
+   "options": [
+    "Almost all wealth but few jobs",
+    "About a quarter of wealth and 30% of employment",
+    "About half of wealth and half of employment",
+    "Up to three-quarters of wealth and 85% of employment"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Services account for up to three-quarters of wealth and 85 per cent of employment.",
+    "vi": "Dịch vụ chiếm tới ba phần tư của cải và 85% việc làm."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "services now account for up to three-quarters of the wealth and 85 per cent of employment.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Two customers at the same hotel get noticeably different service depending on which staff member serves them. Which service characteristic is this?",
+   "options": [
+    "Services can be stored",
+    "Services are perishable",
+    "Services are intangible",
+    "Services are heterogeneous"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Heterogeneous = service varies between occasions.",
+    "vi": "Không đồng nhất = chất lượng dịch vụ thay đổi giữa các lần."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services are heterogeneous",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "How many parts of the business model are listed by Chesbrough and Rosenbloom et al.?",
+   "options": [
+    "Four",
+    "Six",
+    "Sixteen",
+    "Eight"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Value proposition, market segment, value chain structure, revenue and margins, position in value network, competitive strategy.",
+    "vi": "Sáu phần: tuyên bố giá trị, phân khúc, chuỗi giá trị, doanh thu, mạng giá trị, chiến lược cạnh tranh."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Parts of the business model",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which company is matched with \"smartphone users can organise private trip requests from drivers who use their own car\"?",
+   "options": [
+    "Ryanair",
+    "Airbnb",
+    "YouTube",
+    "Uber"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Uber created this new service and business model in transportation.",
+    "vi": "Uber tạo ra dịch vụ và mô hình kinh doanh mới này trong vận tải."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Smartphone users can organise private trip requests from Uber drivers who use their own car",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the matrix structure at Siemens (Figure 15.8), how are business teams formed?",
+   "options": [
+    "Teams report only to the finance department",
+    "They draw full-time and part-time staff from functions such as marketing, R&D, sales, production and finance",
+    "Only R&D staff can join business teams",
+    "Each team is a separate company with its own functions"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "In a matrix structure, business teams draw people (full time or part time) from several functions.",
+    "vi": "Trong cơ cấu ma trận, các nhóm kinh doanh lấy người (toàn thời gian hoặc bán thời gian) từ nhiều phòng chức năng."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Business team ... Full time ... Part time",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is an advantage of licensing?",
+   "options": [
+    "Full control of the licensee's pricing",
+    "Guaranteed market leadership",
+    "Stronger internal technology development",
+    "Speed of entry to different technologies and reduced cost of technology development"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The risk is neglecting internal technology development.",
+    "vi": "Rủi ro là lơ là phát triển công nghệ nội bộ."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 20
+   },
+   "sourceQuote": "speed of entry to different technologies and reduced cost of technology development",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is one of the six approaches for allocating funds to R&D?",
+   "options": [
+    "A fixed relationship to turnover",
+    "Spending whatever is left after dividends",
+    "Copying the competitor's share price",
+    "Random allocation each year"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Approaches: inter-firm comparisons, fixed relation to turnover, fixed relation to profits, previous levels, costing an agreed programme, internal customer–contractor.",
+    "vi": "Sáu cách: so sánh liên doanh nghiệp, tỷ lệ cố định theo doanh thu, theo lợi nhuận, theo mức chi trước, tính chi phí chương trình, quan hệ khách hàng–nhà thầu nội bộ."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 36
+   },
+   "sourceQuote": "A fixed relationship to turnover",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Chapter 4, innovation is increasingly viewed as:",
+   "options": [
+    "The work of lone inventors",
+    "An organisational activity",
+    "A random event outside management control",
+    "A purely technical activity of R&D laboratories"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The chapter stresses innovation as a management process within the organisation.",
+    "vi": "Chương này nhấn mạnh đổi mới là một quá trình quản lý trong tổ chức."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Innovation is increasingly viewed as an organizational activity.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which list correctly gives the operations that make up R&D?",
+   "options": [
+    "Basic research, applied research, development and technical service",
+    "Survival, competitive, mastery and break the mould",
+    "Licensing, franchising, joint ventures and consortia",
+    "Core, complementary, peripheral and emerging"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "R&D operations: basic research, applied research, development, technical service.",
+    "vi": "Các hoạt động R&D: nghiên cứu cơ bản, nghiên cứu ứng dụng, phát triển, dịch vụ kỹ thuật."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Basic research 2.Applied research 3.Development 4.Technical service",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Product positioning considers:",
+   "options": [
+    "The factors customers use in making judgments or choices between products",
+    "Only the production costs",
+    "Only the patent position",
+    "Only the firm's internal targets"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Positioning considers how customers discriminate between alternative products.",
+    "vi": "Định vị xét các yếu tố khách hàng dùng để chọn giữa các sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 17
+   },
+   "sourceQuote": "it considers the factors customers use in making judgments or choices between products",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "At the organisational level, the acquired knowledge ends up:",
+   "options": [
+    "Embedded in the organisation as capabilities",
+    "Lost when staff leave",
+    "Sold as licences",
+    "Stored only in patents"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Skills (individual) and routines (group) become capabilities embedded in the organisation.",
+    "vi": "Kỹ năng (cá nhân) và thói quen (nhóm) trở thành năng lực gắn vào tổ chức."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 24
+   },
+   "sourceQuote": "Embeded in the organisation as capabilities",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which company is matched with \"a community of users sharing home-made video clips plus recorded favourite clips\"?",
+   "options": [
+    "YouTube",
+    "Facebook",
+    "PartyGaming",
+    "Netflix"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "YouTube = online video and film archive shared by users.",
+    "vi": "YouTube = kho video do người dùng chia sẻ."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 6
+   },
+   "sourceQuote": "A community of users sharing home-made video clips plus recorded favourite clips",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "R&D as % of sales = (R&D expenditure / total ____ income × 100%).",
+   "acceptedAnswers": [
+    "sales"
+   ],
+   "explanation": {
+    "en": "R&D intensity compares R&D spending with sales.",
+    "vi": "Cường độ R&D so sánh chi R&D với doanh thu."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 7
+   },
+   "sourceQuote": "R&D as % of sales = (R&D expenditure/total sales income × 100%)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The three phases of the sequential service development model are idea generation, evaluation and ____.",
+   "acceptedAnswers": [
+    "realisation",
+    "realization"
+   ],
+   "explanation": {
+    "en": "Realisation.",
+    "vi": "Hiện thực hóa."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Realisation",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In NPD terminology, a tentative physical product or system procedure, including features and benefits, is called a ____.",
+   "acceptedAnswers": [
+    "prototype",
+    "pilot",
+    "prototype/pilot"
+   ],
+   "explanation": {
+    "en": "A prototype/pilot is a tentative physical product or system procedure including features and benefits.",
+    "vi": "Nguyên mẫu (prototype/pilot) là sản phẩm hoặc quy trình thử nghiệm, có tính năng và lợi ích."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "A tentative physical product or system procedure, including features and benefits.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Studying competitors' products by taking them apart is called reverse ____.",
+   "acceptedAnswers": [
+    "engineering"
+   ],
+   "explanation": {
+    "en": "Reverse engineering.",
+    "vi": "Kỹ thuật đảo ngược."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Competitors' products and reverse engineering",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "____ capabilities require a firm's choices to consider changes in environment, technology, market conditions and demands.",
+   "acceptedAnswers": [
+    "Dynamic"
+   ],
+   "explanation": {
+    "en": "Dynamic capabilities respond to change.",
+    "vi": "Năng lực động giúp ứng phó với thay đổi."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Dynamic Capabilities: the choices made by any firm must take place by considering",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "India is now viewed as a knowledge services ____ (KSC).",
+   "acceptedAnswers": [
+    "cluster"
+   ],
+   "explanation": {
+    "en": "KSC = knowledge services cluster.",
+    "vi": "KSC = cụm dịch vụ tri thức."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 8
+   },
+   "sourceQuote": "India is now viewed as a knowledge services cluster (KSC).",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "One benefit of product platforms is reduced R&D ____ times.",
+   "acceptedAnswers": [
+    "lead"
+   ],
+   "explanation": {
+    "en": "Reduced R&D lead times.",
+    "vi": "Rút ngắn thời gian R&D."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced R&D lead times",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In Osterwalder's framework, the customer block includes customer relationship, distribution channel and customer ____.",
+   "acceptedAnswers": [
+    "segment",
+    "segments"
+   ],
+   "explanation": {
+    "en": "Customer segment.",
+    "vi": "Phân khúc khách hàng."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Customer segment",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Explain, using the business process figure, how a firm uses its resources to create value.",
+   "modelAnswer": "Technology (a unique pathway) and societal needs feed entrepreneurial innovation and customer value recognition. Distinctive competency and resources build unique capabilities, which create a competitive advantage (a sustainable lead) and a surplus/profit (returns exceeding resources) for stakeholders.",
+   "keyPoints": [
+    "Technology and societal needs drive innovation/value recognition",
+    "Distinctive competency and resources create advantage",
+    "Result: surplus/profit for stakeholders"
+   ],
+   "explanation": {
+    "en": "Slide 9 figure.",
+    "vi": "Hình slide 9."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 9
+   },
+   "sourceQuote": "A business process showing how a firm uses its resources to create value",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "How does the prisoner's dilemma relate to trust in strategic alliances?",
+   "modelAnswer": "Each prisoner gains by confessing (cheating) whatever the other does, yet both are better off if neither confesses. Similarly, alliance partners face a temptation to cheat; cooperation and trust (especially in repeated games) give the best joint outcome.",
+   "keyPoints": [
+    "Individual incentive to cheat/confess",
+    "Mutual cooperation gives the best joint result",
+    "Link to trust between alliance partners"
+   ],
+   "explanation": {
+    "en": "Slides 36–38.",
+    "vi": "Slide 36–38."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 36
+   },
+   "sourceQuote": "Game theory and the prisoner’s dilemma",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Name and explain the four categories of a company's technology portfolio.",
+   "modelAnswer": "Core technologies: central to most products. Complementary technologies: additional technology essential in development. Peripheral technologies: not in the product but contribute to the business. Emerging technologies: new to the company with long-term significance.",
+   "keyPoints": [
+    "Core",
+    "Complementary",
+    "Peripheral",
+    "Emerging"
+   ],
+   "explanation": {
+    "en": "Slides 25–30.",
+    "vi": "Slide 25–30."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 25
+   },
+   "sourceQuote": "The technology portfolio",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "What does the oil services example show about services?",
+   "modelAnswer": "Providing services to oil companies has been a better business than producing oil: oil service firms' shares more than tripled while oil majors' only doubled, because scarce equipment and skilled staff during heavy investment pushed up service costs. The market was expected to grow from $350bn to $521bn.",
+   "keyPoints": [
+    "Oil services more profitable than producing oil",
+    "Service firms' shares tripled vs majors doubled",
+    "Scarcity of equipment and skills raised prices"
+   ],
+   "explanation": {
+    "en": "Slide 5.",
+    "vi": "Slide 5."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Huge growth in oil services",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Explain the Valley of Death in NPD.",
+   "modelAnswer": "The Valley of Death is the gap between opportunity discovery and product development. Existing research resources (technical and market) decline after discovery, while commercialisation resources only arrive later, so projects struggle to get started.",
+   "keyPoints": [
+    "Gap between discovery and development",
+    "Research resources decline",
+    "Commercialisation resources arrive later"
+   ],
+   "explanation": {
+    "en": "Figure 15.1.",
+    "vi": "Hình 15.1."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Space between opportunity discovery and product development",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Give four reasons for new product failure from Table 15.3.",
+   "modelAnswer": "Product offers nothing new; inadequate budget; poor market research; lack of top management support; did not involve customer; exceptional factors; market too small; poor match with capabilities; inadequate channel support; strong competitive response; internal organisational problems; poor return on investment; unexpected changes in tastes.",
+   "keyPoints": [
+    "First reason",
+    "Second reason",
+    "Third reason",
+    "Fourth reason"
+   ],
+   "explanation": {
+    "en": "Any four of the 13 reasons.",
+    "vi": "Bốn trong 13 lý do."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Table 15.3: Reasons for new product failure",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What are the four types of product development opportunities?",
+   "modelAnswer": "New product platforms; incremental improvements to existing products; fundamentally new (discontinuous) products; derivatives of existing platforms.",
+   "keyPoints": [
+    "New product platforms",
+    "Incremental improvements",
+    "Fundamentally new (discontinuous) products",
+    "Derivatives of existing platforms"
+   ],
+   "explanation": {
+    "en": "Slide 11.",
+    "vi": "Slide 11."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Product development opportunities are usually classified into four types",
+   "cognitive": "nhớ"
+  }
+ ]
+}

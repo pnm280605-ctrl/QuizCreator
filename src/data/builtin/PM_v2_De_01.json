@@ -1,0 +1,1023 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 01 v2 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "Can a brand name be stretched to a product field unrelated to the original?",
+   "options": [
+    "No, only the same field is allowed",
+    "Only if the product is withdrawn",
+    "Yes, the brand name might be stretched to an unrelated product field",
+    "Only for commodities"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Brand extension can even reach unrelated fields.",
+    "vi": "Thương hiệu có thể mở rộng sang lĩnh vực không liên quan."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 27
+   },
+   "sourceQuote": "The brand name might also be stretched to an unrelated product field.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "How does stereolithography (additive manufacturing) build an object?",
+   "options": [
+    "By cutting material away from a solid block with a laser",
+    "By pressing powder into shape under high pressure",
+    "By pouring molten metal into a mould",
+    "One layer at a time, by tracing a laser beam on the surface of a vat of liquid photopolymer"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The CAD model is sliced into thin layers; the laser hardens one layer, the platform drops, and this repeats until the model is complete.",
+    "vi": "Mô hình CAD được cắt thành lớp mỏng; tia laser làm cứng từng lớp, bệ hạ xuống và lặp lại đến khi xong."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "builds plastic parts or objects a layer at a time by tracing a laser beam on the surface of a vat of liquid photopolymer.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "How is new product development described as an industry innovation cycle?",
+   "options": [
+    "Only process innovations occur once an industry matures and products stop changing",
+    "Process innovations are followed by product innovations",
+    "Product and process innovations never influence each other",
+    "Product innovations are followed by process innovations"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The industry innovation cycle: product innovations are followed by process innovations.",
+    "vi": "Chu kỳ đổi mới ngành: đổi mới sản phẩm đi trước, sau đó là đổi mới quy trình."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Product innovations followed by process innovations",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is one of the three ways a brand can be evaluated as an asset?",
+   "options": [
+    "Its number of employees",
+    "A measure of the strength of consumers' attachment to the brand",
+    "Its R&D budget",
+    "Its patent count"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Value as separable asset; strength of attachment; associations and beliefs.",
+    "vi": "Giá trị tài sản tách rời; mức gắn bó của khách; liên tưởng và niềm tin."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 22
+   },
+   "sourceQuote": "A measure of the strength of consumers' attachment to a brand",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 15.2, what feeds market research?",
+   "options": [
+    "Society and market developments leading to needs",
+    "Prototype testing",
+    "Scientific and technological developments",
+    "Strategic planning only"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Scientific developments feed R&D; society and market developments feed market research.",
+    "vi": "Phát triển khoa học nuôi R&D; xu hướng xã hội và thị trường nuôi nghiên cứu thị trường."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Society and market developments leading to needs",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the underlying rationale of the science park model?",
+   "options": [
+    "Academic scientists get the opportunity to take laboratory ideas and develop them into real products",
+    "Universities can sell trademarks",
+    "Firms can avoid working with universities",
+    "Governments can own all patents"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Science parks link industry with a centre of excellence so lab ideas become products.",
+    "vi": "Khu khoa học giúp nhà khoa học biến ý tưởng phòng thí nghiệm thành sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "academic scientists will have the opportunity to take laboratory ideas and develop them into real products.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the business process figure, \"surplus/profit\" is defined as:",
+   "options": [
+    "A unique pathway to value creation",
+    "Societal needs expressed in the market place",
+    "A sustainable structural lead",
+    "Returns that exceed the resources employed"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Surplus/profit = returns exceeding the resources employed.",
+    "vi": "Thặng dư/lợi nhuận = lợi tức vượt nguồn lực đã dùng."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Surplus/profit Returns that exceed the resources employed",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Tasks that are certain, stable and repetitive with few exceptions fit best with:",
+   "options": [
+    "Organic flexible forms",
+    "Matrix teams",
+    "Bureaucratic organisational forms that stress formality",
+    "Virtual companies"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Contingency theory: certain tasks suit bureaucratic forms.",
+    "vi": "Thuyết ngẫu nhiên: nhiệm vụ ổn định hợp với cơ cấu quan liêu."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 16
+   },
+   "sourceQuote": "are compatible with bureaucratic organizational forms, which stress formality.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which question helps a firm challenge industry assumptions when designing a business model?",
+   "options": [
+    "Where is the head office?",
+    "What colour is the logo?",
+    "Do you let yourself be constrained by the assets and capabilities you possess?",
+    "How old is the company?"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The slide asks whether the firm is constrained by its own assets and capabilities.",
+    "vi": "Slide hỏi doanh nghiệp có bị giới hạn bởi tài sản và năng lực hiện có không."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Do you let yourself be constrained by the assets and capabilities you possess?",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "The resource-based perspective shifts strategic questions towards:",
+   "options": [
+    "\"What are our key resources?\" and \"How can we use our core competencies?\"",
+    "\"What business are we in?\"",
+    "\"Who are our shareholders?\"",
+    "\"What is our corporate mission?\""
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "RBP shifts away from mission/business-definition questions to key resources and core competencies.",
+    "vi": "Quan điểm nguồn lực chuyển trọng tâm sang nguồn lực chủ chốt và năng lực cốt lõi."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 5
+   },
+   "sourceQuote": "'What are our key resources?'",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What happened to Sony's alliances to make Betamax the industry standard?",
+   "options": [
+    "When JVC, Toshiba and others refused, the alliance existed in name only",
+    "Sony bought JVC",
+    "Betamax became the standard",
+    "The alliance was very successful"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Lack of cooperation left the alliance in name only.",
+    "vi": "Thiếu hợp tác khiến liên minh chỉ còn trên danh nghĩa."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 35
+   },
+   "sourceQuote": "the alliance existed in name only",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which view about marketing people is held by technical people in Table 15.2?",
+   "options": [
+    "They have a very narrow view of the world",
+    "They cannot make up their minds",
+    "They have no idea of the real world",
+    "They are interested only in technology"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Technical people think marketing cannot make up their minds.",
+    "vi": "Kỹ thuật cho rằng marketing không quyết đoán."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Cannot make up their minds",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the key idea of activity-stage models and concurrent engineering?",
+   "options": [
+    "Each activity must be fully finished before the next begins",
+    "Activities such as concept generation, technical development and commercialisation overlap over time",
+    "Only one department works on the product",
+    "Commercialisation happens before concept generation"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The figure shows activities overlapping across the time of the innovation process.",
+    "vi": "Hình cho thấy các hoạt động chồng lấn nhau theo thời gian."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 22
+   },
+   "sourceQuote": "Activity-stage models and concurrent engineering",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the four main types of service processes, which corner has LOW process variety and LOW volume per unit?",
+   "options": [
+    "Commodity",
+    "Capability",
+    "Simplicity",
+    "Complexity"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Simplicity = low variety, low volume.",
+    "vi": "Simplicity = đa dạng thấp, khối lượng thấp."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "simplicity",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the 16 business models, Trevor Baylis is given as an example of an:",
+   "options": [
+    "Entrepreneur",
+    "Intellectual landlord",
+    "IP trader",
+    "Inventor"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Creators of intangible assets are inventors (Trevor Baylis).",
+    "vi": "Người tạo tài sản vô hình là nhà phát minh (Trevor Baylis)."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Inventor (Trevor Bayliss)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the dynamic competence-based theory of the firm, an organisation's ability to evaluate and use external knowledge depends on:",
+   "options": [
+    "Its corporate mission statement",
+    "The size of its marketing budget",
+    "Its prior knowledge and expertise, driven by prior R&D investment",
+    "Its number of employees"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Ability to use external knowledge is related to prior knowledge, which in turn is driven by prior R&D investment.",
+    "vi": "Khả năng đánh giá và tận dụng tri thức bên ngoài phụ thuộc vào kiến thức sẵn có, vốn đến từ đầu tư R&D trước đó."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 8
+   },
+   "sourceQuote": "this prior knowledge is, in turn, driven by prior R&D investment.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "According to open innovation principles, what is the role of internal R&D?",
+   "options": [
+    "Internal R&D should be abolished",
+    "Internal R&D is needed to claim some portion of the value that external R&D can create",
+    "Internal R&D is the only source of value",
+    "Internal R&D is only for basic science"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "External R&D creates significant value; internal R&D helps claim part of it.",
+    "vi": "R&D bên ngoài tạo giá trị lớn; R&D nội bộ giúp giành lấy một phần giá trị đó."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "External R&D can create significant value; internal R&D is needed to claim some portion of that value.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "A UK firm wants a UK patent. According to the slides, what should it realistically budget?",
+   "options": [
+    "£10,000",
+    "£225",
+    "£1,000–£1,500",
+    "£50,000"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "£225 is only the application fee; protection in several countries costs about £10,000.",
+    "vi": "£225 chỉ là phí nộp đơn; bảo hộ ở nhiều nước tốn khoảng £10.000."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 11
+   },
+   "sourceQuote": "companies should be considering £1,000–£1,500 to obtain a UK patent.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In \"the tangibility of knowledge\", which elements fall within the \"projects and activities of the organisation\"?",
+   "options": [
+    "Data, information and knowledge",
+    "Knowledge, know-how and action",
+    "Information and action only",
+    "Data and information only"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The box covers knowledge, know-how and action, the most relevant to the firm.",
+    "vi": "Khung bao gồm tri thức, bí quyết và hành động."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Projects and activities of the organisation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is one of the steps in assessing whether a patent has an inventive step?",
+   "options": [
+    "Checking whether the product sold well",
+    "Checking how much the inventor spent on R&D",
+    "Deciding whether a brand name has been registered",
+    "Deciding whether it was common general knowledge in the art at the time"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Inventive step compares the invention with what was already known.",
+    "vi": "Tính sáng tạo được đánh giá bằng cách so sánh với hiểu biết đã có."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 9
+   },
+   "sourceQuote": "whether it was common general knowledge in the art at the time",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "A common weakness of departmental-stage models is that:",
+   "options": [
+    "All departments work as one team",
+    "Work passes from department to department, each responsible only for its own tasks",
+    "Customers design the product",
+    "Knowledge accumulates from many inputs"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Each department is responsible for certain tasks, so the project is handed over between departments.",
+    "vi": "Mỗi phòng ban chỉ lo phần việc của mình, dự án được chuyển giao qua lại."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 21
+   },
+   "sourceQuote": "each department is responsible for certain tasks",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "A student reads an article. Which use is acceptable under copyright, according to the slides?",
+   "options": [
+    "Rephrasing it and claiming it as their own",
+    "Digesting its ideas and weaving them with other sources into their own material",
+    "Changing some words and publishing it",
+    "Copying it in full without credit"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Copyright protects the expression, not the ideas.",
+    "vi": "Bản quyền bảo vệ cách diễn đạt, không bảo vệ ý tưởng."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 27
+   },
+   "sourceQuote": "You are, however, entitled to read an article, digest it, take the ideas from that article together with other sources and weave them into your own material",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "How are knowledge services clusters (KSCs), such as India, defined?",
+   "options": [
+    "Networks of universities that license research to local firms",
+    "Geographic concentrations of lower-cost skills serving global demand for increasingly commoditized knowledge services",
+    "Groups of firms that share a single patent portfolio",
+    "Government agencies that regulate outsourcing contracts"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "KSCs are geographic concentrations of lower-cost skills serving global demand for increasingly commoditized knowledge services.",
+    "vi": "KSC là nơi tập trung về địa lý các kỹ năng chi phí thấp, phục vụ nhu cầu toàn cầu về dịch vụ tri thức ngày càng phổ thông hóa."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 8
+   },
+   "sourceQuote": "KSCs are defined as geographic concentrations of lower-cost skills serving global demand for increasingly commoditized knowledge services.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which organisation is named in the list of technology transfer models?",
+   "options": [
+    "NASA",
+    "The European Space Agency (ESA)",
+    "The World Trade Organization",
+    "The European Patent Office"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "ESA appears in the list of models.",
+    "vi": "ESA (Cơ quan Vũ trụ châu Âu) có trong danh sách."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "European Space Agency (ESA)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The human relations approach views the organisation as:",
+   "options": [
+    "A political system in which change may cause conflict between units",
+    "A set of tasks that are certain and repetitive",
+    "An instrument for achieving established goals",
+    "A machine that produces orderly output"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Units resist an innovation if they think it will reduce their influence.",
+    "vi": "Các bộ phận chống lại đổi mới nếu cho rằng nó làm giảm ảnh hưởng của mình."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 14
+   },
+   "sourceQuote": "views the organization as a political system and suggests that change will result in some conflict",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which view about technical people is held by marketing people in Table 15.2?",
+   "options": [
+    "They should be kept away from customers",
+    "They cannot make up their minds",
+    "They are not interested in the scientist's problems",
+    "They are too quick in introducing new products"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Marketing thinks technical people should be kept away from customers.",
+    "vi": "Marketing cho rằng nên để kỹ thuật tránh xa khách hàng."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Should be kept away from customers",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In van der Panne's critical factors, which is a project-related factor?",
+   "options": [
+    "Timing of market entry",
+    "Relative price",
+    "Top management support",
+    "Organisational heritage"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Project-related: complementarity, management style, top management support.",
+    "vi": "Yếu tố dự án: tính bổ trợ, phong cách quản lý, hỗ trợ lãnh đạo."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 26
+   },
+   "sourceQuote": "Project-related factors: Complementarity Management style Top management support",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the business process figure, \"entrepreneurial innovation\" is:",
+   "options": [
+    "Returns exceeding resources",
+    "A unique competitive capability",
+    "A sustainable lead",
+    "A platform for delivering and capturing value"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Entrepreneurial innovation = platform for delivering and capturing value.",
+    "vi": "Đổi mới khởi nghiệp = nền tảng cung cấp và thu giá trị."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Entrepreneurial innovation A platform for delivering and capturing value",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In a functional company organisation (Figure 15.6), what lies directly beneath senior management?",
+   "options": [
+    "Product divisions with their own functions",
+    "Matrix teams",
+    "Functions (such as Function 1–4)",
+    "Business teams"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Senior management → functions → products/areas.",
+    "vi": "Lãnh đạo cấp cao → các phòng chức năng → sản phẩm/khu vực."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Senior management Function 1 Function 2",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which on-going activity is concerned with defining competitor position?",
+   "options": [
+    "On-going market planning",
+    "On-going corporate planning",
+    "On-going technology management",
+    "On-going brand withdrawal"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Corporate planning sets future direction; market planning defines competitor position; technology management looks at technical opportunities.",
+    "vi": "Hoạch định doanh nghiệp: định hướng; hoạch định thị trường: vị thế đối thủ; quản trị công nghệ: cơ hội kỹ thuật."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 13
+   },
+   "sourceQuote": "On-going market planning : defining competitor position",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A company launches a product based on a technology entirely new to the market, unlike anything it sold before. Which type of product development opportunity is this?",
+   "options": [
+    "Fundamentally new (discontinuous) product",
+    "Incremental improvement",
+    "Brand extension",
+    "Derivative of an existing platform"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Fundamentally new products are discontinuous.",
+    "vi": "Sản phẩm hoàn toàn mới là sản phẩm đột phá (discontinuous)."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Fundamentally new products (discontinuous products).",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Why do models of technology transfer have limitations?",
+   "options": [
+    "They work only for large firms",
+    "They are illegal in many countries",
+    "They need no internal capability",
+    "They require the organisation to have the capability to search, recognise, communicate and apply new information"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Transfer works only if the firm has awareness, association, assimilation and application capabilities.",
+    "vi": "Chuyển giao chỉ hiệu quả khi doanh nghiệp có đủ năng lực nhận biết, liên kết, đồng hóa và ứng dụng."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "This requires an organization to have the capability to",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which statement is a CLOSED innovation principle?",
+   "options": [
+    "To profit from R&D, we must discover, develop, produce and ship it ourselves",
+    "If we make the best use of internal and external ideas, we will win",
+    "We don't have to originate the research in order to profit from it",
+    "External R&D can create significant value"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Doing everything internally is the closed principle; the others are open principles.",
+    "vi": "Tự làm mọi thứ trong nội bộ là nguyên tắc đóng; các phương án khác là nguyên tắc mở."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "To profit from R&D, we must discover, develop, produce and ship it ourselves.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is shown as an external input in the network model of NPD?",
+   "options": [
+    "Payroll",
+    "Board meetings",
+    "University departments",
+    "Internal audit"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "External inputs include competitors, suppliers, distributors, customers, university departments, societal needs.",
+    "vi": "Đầu vào bên ngoài gồm đối thủ, nhà cung cấp, khách hàng, khoa đại học…"
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 26
+   },
+   "sourceQuote": "university departments",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In van der Panne's critical factors, which is a market-related factor?",
+   "options": [
+    "Management style",
+    "R&D intensity",
+    "Uniqueness",
+    "Timing of market entry"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Market-related: concentration, timing, competitive pressure, marketing.",
+    "vi": "Yếu tố thị trường: mức tập trung, thời điểm gia nhập, áp lực cạnh tranh, marketing."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 26
+   },
+   "sourceQuote": "Timing of market entry",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "____'s directional policy matrix is one of the clearest ways of identifying the growth options of a business.",
+   "acceptedAnswers": [
+    "Ansoff",
+    "Ansoffs"
+   ],
+   "explanation": {
+    "en": "Ansoff's matrix.",
+    "vi": "Ma trận Ansoff."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Ansoff's directional policy matrix",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Technology not necessarily incorporated into the product but whose application contributes to the business is called ____ technology.",
+   "acceptedAnswers": [
+    "peripheral"
+   ],
+   "explanation": {
+    "en": "Example: software adding security features to photocopiers.",
+    "vi": "Ví dụ: phần mềm thêm tính năng bảo mật cho máy photocopy."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 29
+   },
+   "sourceQuote": "Peripheral technology is defined as technology that is not necessarily incorporated into the product",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "____ models highlight the accumulation of knowledge from a variety of inputs such as marketing, R&D and manufacturing.",
+   "acceptedAnswers": [
+    "Network"
+   ],
+   "explanation": {
+    "en": "Network models.",
+    "vi": "Mô hình mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 25
+   },
+   "sourceQuote": "Network models highlight",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Some firms allow scientists to spend 10–15 per cent of their time on projects they choose, providing ____ for creativity.",
+   "acceptedAnswers": [
+    "slack"
+   ],
+   "explanation": {
+    "en": "Slack.",
+    "vi": "Khoảng trống (slack)."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 29
+   },
+   "sourceQuote": "a certain amount of 'slack'",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The Economist charging readers a regular fee for access to content uses the ____ revenue model.",
+   "acceptedAnswers": [
+    "subscription"
+   ],
+   "explanation": {
+    "en": "Subscription model.",
+    "vi": "Mô hình thuê bao."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Subscription Customers pay a regular fee for access to information, content",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "In licensing, the technology owner receives a licence ____ in return for access to the technology.",
+   "acceptedAnswers": [
+    "fee",
+    "fees"
+   ],
+   "explanation": {
+    "en": "The owner receives a licence fee.",
+    "vi": "Chủ công nghệ nhận phí cấp phép."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 12
+   },
+   "sourceQuote": "receiving a license fee",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Levitt's first level, the ____ product, comprises the essential basics needed to compete in a product market.",
+   "acceptedAnswers": [
+    "core"
+   ],
+   "explanation": {
+    "en": "Core product.",
+    "vi": "Sản phẩm cốt lõi."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 15
+   },
+   "sourceQuote": "The core product comprises the essential basics",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The ____ product offers features, services or benefits that go beyond normal expectations.",
+   "acceptedAnswers": [
+    "augmented"
+   ],
+   "explanation": {
+    "en": "Augmented product.",
+    "vi": "Sản phẩm gia tăng."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 16
+   },
+   "sourceQuote": "The augmented product offers features",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Describe Den Hertog's four dimensions of service innovation using the eBay example.",
+   "modelAnswer": "New service concept: online auction community of traders. New client interface: PayPal payment system. New service delivery system: huge investment in technology infrastructure. Technological options: Skype voice-over-IP.",
+   "keyPoints": [
+    "Service concept – auction community",
+    "Client interface – PayPal",
+    "Delivery system – infrastructure",
+    "Technological options – Skype"
+   ],
+   "explanation": {
+    "en": "Slide 16.",
+    "vi": "Slide 16."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Four dimensions of service innovation by eBay",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "When challenging conventional business models, which questions about assets should a firm ask? Give three.",
+   "modelAnswer": "Do you let yourself be constrained by your assets and capabilities? How many competitors already possess similar assets? Which assets are truly unique and hard to imitate or substitute? Do firms without them face a cost disadvantage? Which assets would you build if you started anew?",
+   "keyPoints": [
+    "A question about being constrained by own assets",
+    "A question about uniqueness/imitability of assets",
+    "A question about competitors' assets or starting anew"
+   ],
+   "explanation": {
+    "en": "Slides 15–16.",
+    "vi": "Slide 15–16."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Which of your assets are truly unique",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Give three examples of how customers can provide input into the new service development process.",
+   "modelAnswer": "Idea generation: state needs and problems, identify gaps. Idea screening: suggest features, react to concepts. Service design: jointly develop blueprints. Personnel training: participate in simulated delivery. Test marketing: comment on the marketing plan. Commercialisation: adopt as a trial and spread word of mouth.",
+   "keyPoints": [
+    "First stage with customer activity",
+    "Second stage with customer activity",
+    "Third stage with customer activity"
+   ],
+   "explanation": {
+    "en": "Slide 21.",
+    "vi": "Slide 21."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Customers’ input into the new service development process",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Explain the dilemma of innovation management.",
+   "modelAnswer": "Efficient day-to-day operations need stable routines in controlled environments, while developing new products needs creativity and room to try new ideas in loose, flexible environments. Firms must manage the tension between efficiency and creativity, e.g. by allowing some slack.",
+   "keyPoints": [
+    "Efficiency needs stable, controlled routines",
+    "Creativity needs loose, flexible environment",
+    "Firms must balance the two (e.g. slack)"
+   ],
+   "explanation": {
+    "en": "Figure 4.1.",
+    "vi": "Hình 4.1."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Managing the tension between the need for creativity and efficiency",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Using Johnson and Jones's matrix, explain how a firm could classify a new product that uses new technology for its existing market.",
+   "modelAnswer": "Johnson and Jones replaced Ansoff's product dimension with technology, so products are classified by how new the technology and the market are. A product using new (improved or new) technology for the existing market falls into the product improvement / replacement area (reformulation or replacement), rather than market extension or diversification.",
+   "keyPoints": [
+    "Matrix uses technology newness instead of product",
+    "Classifies by technology newness × market newness",
+    "Places new technology/existing market in improvement or replacement"
+   ],
+   "explanation": {
+    "en": "Johnson and Jones extended Ansoff's matrix.",
+    "vi": "Johnson và Jones mở rộng ma trận Ansoff."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 16
+   },
+   "sourceQuote": "This matrix replaces Ansoff's product variable with technology.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "What happens when a pharmaceutical patent expires, and how do firms defend themselves?",
+   "modelAnswer": "Competitors can use the technology and launch generic drugs; market share falls of about 85% are typical because drugs are easy to copy. The main defences are brand development and further research (and patent extensions/SPCs).",
+   "keyPoints": [
+    "Generics enter; market share falls sharply (~85%)",
+    "Defence: brand development and further research"
+   ],
+   "explanation": {
+    "en": "Slides 14–17.",
+    "vi": "Slide 14–17."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Expiry of a patent and patent extensions",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe the four blocks of Osterwalder's business model framework and their elements.",
+   "modelAnswer": "Eco system/infrastructure: partner network, core capabilities, value configuration. Offer: value proposition. Customer: customer relationship, distribution channel, customer segment. Finance: cost structure and revenue streams, which together determine success.",
+   "keyPoints": [
+    "Infrastructure: partners, core capabilities, value configuration",
+    "Offer: value proposition",
+    "Customer: relationship, channel, segment",
+    "Finance: cost structure and revenue streams"
+   ],
+   "explanation": {
+    "en": "Slide 19.",
+    "vi": "Slide 19."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Business model framework",
+   "cognitive": "hiểu"
+  }
+ ]
+}
