@@ -6,7 +6,7 @@ import { ACCEPTED_MIME } from '../config';
 import { db, deleteDocument } from '../db/db';
 import { errorMessage } from '../lib/errors';
 import { updateJob, useJobs } from '../lib/jobs';
-import type { DocumentRecord, DocumentStatus } from '../schemas/domain';
+import type { DocumentRecord, DocumentStatus, FocusGroup } from '../schemas/domain';
 import { addDocument, extractDocument } from '../services/extract';
 import { checkFile } from '../services/files';
 import { analyzeDocument } from '../services/knowledge';
@@ -107,6 +107,9 @@ export function DocumentsPage() {
               <strong>{d.kind === 'pdf' ? '📄' : '🖼️'} {d.fileName}</strong>
               <span className="badge">{d.kind === 'pdf' ? `${d.pageCount} trang` : 'ảnh'}</span>
               <span className={`badge ${d.status === 'ready' ? 'ok' : d.status === 'error' ? 'bad' : ''}`}>{STATUS[d.status]}</span>
+              <span className={`badge ${(d.focus ?? 'trongtam') === 'trongtam' ? 'high' : ''}`}>
+                {(d.focus ?? 'trongtam') === 'trongtam' ? 'Trọng tâm' : 'Ít tập trung'}
+              </span>
               <span className="spacer" />
               {(d.status === 'ready' || d.status === 'extracted') && <Link className="btn" to={`/tai-lieu/${d.id}`}>Xem / chọn kiến thức</Link>}
             </div>
@@ -126,6 +129,17 @@ export function DocumentsPage() {
                   onChange={(e) => db.documents.update(d.id, { includeSupplementary: e.target.checked })}
                 />
                 Đưa phần "đọc thêm" vào
+              </label>
+              <label className="small row">
+                Nhóm
+                <select
+                  value={d.focus ?? 'trongtam'}
+                  onChange={(e) => db.documents.update(d.id, { focus: e.target.value as FocusGroup })}
+                  aria-label={`Nhóm của ${d.fileName}`}
+                >
+                  <option value="trongtam">Trọng tâm (nhiều câu)</option>
+                  <option value="it">Ít tập trung (ít câu)</option>
+                </select>
               </label>
               <span className="spacer" />
               <button disabled={busy} onClick={() => processDocument(d, 'extract')}>

@@ -3,7 +3,7 @@ import { useMemo, useRef, useState } from 'react';
 import { useNavigate, useSearchParams } from 'react-router-dom';
 import { ApiKeyNotice, ErrorBox, ProgressBar } from '../components/common';
 import { db } from '../db/db';
-import { COGNITIVE_LEVELS, DIFFICULTY_PRESETS, typeCounts } from '../lib/allocation';
+import { COGNITIVE_LEVELS, DIFFICULTY_PRESETS, focusCounts, typeCounts } from '../lib/allocation';
 import { topSection } from '../lib/docText';
 import { errorMessage } from '../lib/errors';
 import type { CognitiveDistribution, Difficulty, QuizLanguage, QuizMode, QuizSettings } from '../schemas/domain';
@@ -31,7 +31,13 @@ export function CreateQuizPage() {
   const [params] = useSearchParams();
   const navigate = useNavigate();
   const docs = useLiveQuery(() => db.documents.orderBy('createdAt').toArray(), []);
-  const readyDocs = useMemo(() => docs?.filter((d) => d.status === 'ready') ?? [], [docs]);
+  const readyDocs = useMemo(
+    () =>
+      (docs?.filter((d) => d.status === 'ready') ?? []).sort(
+        (a, b) => Number((b.focus ?? 'trongtam') === 'trongtam') - Number((a.focus ?? 'trongtam') === 'trongtam'),
+      ),
+    [docs],
+  );
   const preselect = params.get('doc');
   const [docIds, setDocIds] = useState<string[] | null>(preselect ? [preselect] : null);
   const selectedDocIds = docIds ?? readyDocs.map((d) => d.id);
@@ -48,6 +54,11 @@ export function CreateQuizPage() {
   const activeSections = sections.filter((s) => allSections.includes(s));
   const inScope = (points ?? []).filter((p) => activeSections.length === 0 || activeSections.includes(topSection(p.section)));
   const max = inScope.length;
+  const focusOfDoc = new Map(readyDocs.map((d) => [d.id, d.focus ?? 'trongtam']));
+  const focusAvail = inScope.filter((p) => focusOfDoc.get(p.documentId) === 'trongtam').length;
+  const otherAvail = max - focusAvail;
+  const hasBothGroups = focusAvail > 0 && otherAvail > 0;
+  const [focusPercent, setFocusPercent] = useState(70);
 
   const [language, setLanguage] = useState<QuizLanguage>('en');
   const [mode, setMode] = useState<QuizMode>('tracnghiem');
@@ -66,6 +77,7 @@ export function CreateQuizPage() {
 
   const distribution = difficulty === 'tuychinh' ? custom : DIFFICULTY_PRESETS[difficulty];
   const tc = typeCounts(mode, Math.min(count, max), mcqPercent);
+  const fc = focusCounts(Math.min(count, max), focusAvail, otherAvail, focusPercent);
   const tooMany = count > max;
 
   const submit = async () => {
@@ -82,6 +94,7 @@ export function CreateQuizPage() {
       documentIds: selectedDocIds,
       sections: activeSections,
       timerMinutes: timerOn ? timer : null,
+      focusPercent: hasBothGroups ? focusPercent : undefined,
     };
     const name =
       title.trim() ||
@@ -118,6 +131,9 @@ export function CreateQuizPage() {
               }
             />
             {d.fileName}
+            <span className={`badge ${(d.focus ?? 'trongtam') === 'trongtam' ? 'high' : ''}`}>
+              {(d.focus ?? 'trongtam') === 'trongtam' ? 'Trọng tâm' : 'Ít tập trung'}
+            </span>
           </label>
         ))}
         {allSections.length > 1 && (
@@ -138,6 +154,32 @@ export function CreateQuizPage() {
           </>
         )}
         <p className="small muted">Có {max} điểm kiến thức được chọn trong phạm vi này → tối đa {max} câu.</p>
+        {hasBothGroups && (
+          <>
+            <label className="field">
+              Tỉ lệ câu hỏi: nhóm trọng tâm {focusPercent}% · nhóm ít tập trung {100 - focusPercent}%
+              <input
+                type="range"
+                min={50}
+                max={95}
+                step={5}
+                value={focusPercent}
+                onChange={(e) => setFocusPercent(Number(e.target.value))}
+                aria-label="Tỉ lệ nhóm trọng tâm"
+              />
+            </label>
+            <p className="small muted" data-testid="focus-breakdown" style={{ marginBottom: 0 }}>
+              → {fc.focus} câu nhóm trọng tâm ({focusAvail} điểm kiến thức), {fc.other} câu nhóm ít tập trung ({otherAvail} điểm kiến thức).
+              {fc.focus < Math.round((Math.min(count, max) * focusPercent) / 100) &&
+                ' Nhóm trọng tâm không đủ điểm kiến thức nên phần dư chuyển sang nhóm còn lại.'}
+            </p>
+          </>
+        )}
+        {!hasBothGroups && max > 0 && (
+          <p className="small muted" style={{ marginBottom: 0 }}>
+            Đổi nhóm "Trọng tâm / Ít tập trung" của từng tài liệu ở trang Tài liệu để phân bổ câu hỏi theo nhóm.
+          </p>
+        )}
       </div>
 
       <div className="card">

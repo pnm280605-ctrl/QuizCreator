@@ -89,9 +89,16 @@ export async function generateQuiz(
   const contexts = await loadContexts(settings.documentIds);
   const docText = [...contexts.values()].map((c) => segmentsToText(c.segments, c.doc.fileName)).join('\n\n');
 
-  const slots = planSlots(points, settings.questionCount, settings.mode, settings.mcqPercent, settings.distribution);
+  const isFocus = (p: KnowledgePointRecord) => (contexts.get(p.documentId)?.doc.focus ?? 'trongtam') === 'trongtam';
+  const split = settings.focusPercent !== undefined ? { isFocus, percent: settings.focusPercent } : undefined;
+  const slots = planSlots(points, settings.questionCount, settings.mode, settings.mcqPercent, settings.distribution, split);
   const usedPointIds = new Set(slots.map((s) => s.point.id));
   const spare = points.filter((p) => !usedPointIds.has(p.id));
+  /** Lấy điểm dự phòng cùng nhóm (trọng tâm / ít tập trung) với điểm bị thay. */
+  const takeSpare = (replaced: KnowledgePointRecord): KnowledgePointRecord | undefined => {
+    const i = spare.findIndex((p) => isFocus(p) === isFocus(replaced));
+    return i >= 0 ? spare.splice(i, 1)[0] : spare.shift();
+  };
 
   const accepted: { slot: Slot; q: GeneratedQuestion }[] = [];
   const seenQuestions = new Set<string>();
@@ -151,7 +158,7 @@ export async function generateQuiz(
     if (round === 1) {
       // Thay điểm kiến thức của các câu vẫn không đạt bằng điểm dự phòng (nếu còn).
       pending = failed.flatMap((s) => {
-        const p = spare.shift();
+        const p = takeSpare(s.point);
         return p ? [{ ...s, point: p }] : [];
       });
     } else {

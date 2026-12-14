@@ -70,6 +70,7 @@ Các prompt gửi cho Gemini nằm riêng trong `src/prompts/` để dễ chỉn
 1. **Trích xuất** (`src/services/extract.ts`): gửi PDF (theo từng phần trang) hoặc ảnh cho Gemini. Kết quả là các đoạn có số trang, chương/mục và loại (tiêu đề, in đậm, khung ghi nhớ, lưu ý, bảng, công thức, ví dụ, đọc thêm). Ảnh mờ hoặc không có chữ sẽ được báo lỗi.
 2. **Chọn lọc kiến thức** (`src/services/knowledge.ts`): tạo danh sách điểm kiến thức gồm nội dung, mức quan trọng, mức độ nhận thức, nguồn và trích dẫn. Bạn bỏ chọn hoặc thêm điểm trước khi tạo đề.
 3. **Sinh câu hỏi** (`src/services/generate.ts`):
+   - Mỗi tài liệu thuộc nhóm **Trọng tâm** hoặc **Ít tập trung** (chọn ở trang Tài liệu). Khi phạm vi đề có cả hai nhóm, trang Tạo đề có thanh chỉnh tỉ lệ câu hỏi (mặc định 70% trọng tâm / 30% ít tập trung). Nhóm nào thiếu điểm kiến thức thì phần câu dư chuyển sang nhóm kia.
    - Mỗi câu gắn với một điểm kiến thức. Ưu tiên điểm quan trọng cao và rải đều giữa các chương, không hỏi trùng ý. Số câu tối đa bằng số điểm kiến thức đã chọn.
    - Câu hỏi, phương án và đáp án viết bằng ngôn ngữ đề đã chọn; trích dẫn giữ nguyên ngôn ngữ của tài liệu; giải thích song ngữ.
    - Gemini trả JSON theo schema cố định, được validate bằng Zod; sai thì sinh lại.

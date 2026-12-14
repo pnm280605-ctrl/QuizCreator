@@ -44,6 +44,12 @@ export class QuizDb extends Dexie {
         }
       });
     });
+    // v3: nhóm phân bổ câu hỏi cho tài liệu (mặc định trọng tâm).
+    this.version(3).upgrade(async (tx) => {
+      await tx.table('documents').toCollection().modify((d: { focus?: string }) => {
+        d.focus ??= 'trongtam';
+      });
+    });
   }
 }
 

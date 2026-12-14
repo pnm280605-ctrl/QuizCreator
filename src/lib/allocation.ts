@@ -92,6 +92,49 @@ function roundRobin(points: readonly KnowledgePointRecord[]): KnowledgePointReco
   return out;
 }
 
+/** Cách phân bổ câu hỏi giữa nhóm trọng tâm và nhóm ít tập trung. */
+export interface FocusSplit {
+  isFocus: (p: KnowledgePointRecord) => boolean;
+  /** Tỉ lệ % câu hỏi cho nhóm trọng tâm. */
+  percent: number;
+}
+
+/** Số câu dự kiến cho mỗi nhóm; nhóm thiếu điểm kiến thức thì phần dư chuyển sang nhóm kia. */
+export function focusCounts(
+  n: number,
+  focusAvailable: number,
+  otherAvailable: number,
+  percent: number,
+): { focus: number; other: number } {
+  const total = Math.min(n, focusAvailable + otherAvailable);
+  if (focusAvailable === 0 || otherAvailable === 0) {
+    return { focus: Math.min(total, focusAvailable), other: Math.min(total, otherAvailable) };
+  }
+  const p = Math.min(100, Math.max(0, percent));
+  let { focus, other } = apportion(total, { focus: p, other: 100 - p });
+  if (focus > focusAvailable) {
+    other += focus - focusAvailable;
+    focus = focusAvailable;
+  }
+  if (other > otherAvailable) {
+    focus += other - otherAvailable;
+    other = otherAvailable;
+  }
+  return { focus, other };
+}
+
+/** Chọn điểm kiến thức theo tỉ lệ giữa hai nhóm. */
+export function pickPointsWithFocus(
+  points: readonly KnowledgePointRecord[],
+  n: number,
+  split: FocusSplit,
+): KnowledgePointRecord[] {
+  const focusPts = points.filter(split.isFocus);
+  const otherPts = points.filter((p) => !split.isFocus(p));
+  const c = focusCounts(n, focusPts.length, otherPts.length, split.percent);
+  return [...pickPoints(focusPts, c.focus), ...pickPoints(otherPts, c.other)];
+}
+
 /**
  * Lập kế hoạch các "ô câu hỏi": mỗi ô gồm điểm kiến thức, dạng câu và mức độ nhận thức.
  */
@@ -101,8 +144,10 @@ export function planSlots(
   mode: QuizMode,
   mcqPercent: number,
   distribution: CognitiveDistribution,
+  split?: FocusSplit,
 ): Slot[] {
-  const chosen = pickPoints(points, Math.min(count, points.length));
+  const n0 = Math.min(count, points.length);
+  const chosen = split ? pickPointsWithFocus(points, n0, split) : pickPoints(points, n0);
   const n = chosen.length;
   if (n === 0) return [];
 

@@ -31,6 +31,9 @@ export interface SourceRef {
 }
 
 export type DocumentKind = 'pdf' | 'image';
+
+/** Nhóm tài liệu khi phân bổ câu hỏi. */
+export type FocusGroup = 'trongtam' | 'it';
 export type DocumentStatus = 'pending' | 'extracting' | 'extracted' | 'analyzing' | 'ready' | 'error';
 
 export interface DocumentRecord {
@@ -44,6 +47,8 @@ export interface DocumentRecord {
   error?: string;
   /** Có đưa phần "đọc thêm" vào khi lọc kiến thức hay không. */
   includeSupplementary: boolean;
+  /** Nhóm phân bổ câu hỏi: "trongtam" được nhiều câu hơn, "it" được ít câu hơn. */
+  focus: FocusGroup;
   createdAt: number;
 }
 
@@ -149,6 +154,11 @@ export interface QuizSettings {
   /** Rỗng = tất cả chương/mục. */
   sections: string[];
   timerMinutes: number | null;
+  /**
+   * Tỉ lệ % câu hỏi dành cho nhóm "trọng tâm" khi phạm vi có cả hai nhóm.
+   * Không có (đề cũ) = không phân nhóm.
+   */
+  focusPercent?: number;
 }
 
 export interface QuizRecord {

@@ -30,6 +30,7 @@ export async function addDocument(file: File, kind: 'pdf' | 'image'): Promise<Do
     pageCount,
     status: 'pending',
     includeSupplementary: false,
+    focus: 'trongtam',
     createdAt: Date.now(),
   };
   await db.transaction('rw', [db.documents, db.files], async () => {
