@@ -50,6 +50,12 @@ export class QuizDb extends Dexie {
         d.focus ??= 'trongtam';
       });
     });
+    // v4: tổng điểm chuyển từ thang 10 sang thang 100.
+    this.version(4).upgrade(async (tx) => {
+      await tx.table('attempts').toCollection().modify((a: { total: number }) => {
+        a.total = Math.round(a.total * 10 * 100) / 100;
+      });
+    });
   }
 }
 

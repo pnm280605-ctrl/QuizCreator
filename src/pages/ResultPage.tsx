@@ -5,6 +5,7 @@ import { ErrorBox } from '../components/common';
 import { ReviewItem } from '../components/QuestionReview';
 import { db } from '../db/db';
 import { errorMessage } from '../lib/errors';
+import { MAX_TOTAL } from '../lib/grading';
 import type { ShortQuestion } from '../schemas/domain';
 import { regradeFailed, saveSelfGrade } from '../services/grade';
 
@@ -31,7 +32,7 @@ export function ResultPage() {
       <h1>Kết quả: {quiz.title}</h1>
       <div className="card row">
         <div>
-          <div className="score-big" data-testid="score">{attempt.total.toLocaleString('vi-VN')}/10</div>
+          <div className="score-big" data-testid="score">{attempt.total.toLocaleString('vi-VN')}/{MAX_TOTAL}</div>
           <div className="muted small">
             Đúng hoàn toàn {correct}/{questions.length} câu
           </div>

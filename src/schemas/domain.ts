@@ -202,7 +202,7 @@ export interface AttemptRecord {
   quizId: string;
   answers: Record<string, AnswerValue>;
   results: Record<string, QuestionResult>;
-  /** Điểm thang 10. */
+  /** Điểm thang 100 (bài làm cũ thang 10 được đổi khi nâng cấp DB v4). */
   total: number;
   startedAt: number;
   submittedAt: number | null;

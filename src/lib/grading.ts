@@ -44,11 +44,14 @@ export function gradeAuto(q: Question, answer: AnswerValue | undefined): Questio
   return null;
 }
 
-/** Tổng điểm quy về thang 10. */
-export function totalOnTen(results: readonly QuestionResult[], questionCount: number): number {
+/** Điểm tối đa của một bài. */
+export const MAX_TOTAL = 100;
+
+/** Tổng điểm quy về thang 100. */
+export function totalScore(results: readonly QuestionResult[], questionCount: number): number {
   if (questionCount <= 0) return 0;
   const sum = results.reduce((acc, r) => acc + clampScore(r.score), 0);
-  return round2((sum / questionCount) * 10);
+  return round2((sum / questionCount) * MAX_TOTAL);
 }
 
 export function isBlank(answer: AnswerValue | undefined): boolean {

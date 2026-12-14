@@ -1,6 +1,6 @@
 import { db, newId } from '../db/db';
 import { AppError, errorMessage } from '../lib/errors';
-import { gradeAuto, isBlank, shortScoreFromKeyPoints, totalOnTen } from '../lib/grading';
+import { gradeAuto, isBlank, shortScoreFromKeyPoints, totalScore } from '../lib/grading';
 import { gradeSystem, gradeUserPrompt } from '../prompts/grade';
 import { GradingOutputSchema } from '../schemas/ai';
 import type {
@@ -103,7 +103,7 @@ export async function saveAttempt(
     quizId,
     answers,
     results,
-    total: totalOnTen(Object.values(results), questions.length),
+    total: totalScore(Object.values(results), questions.length),
     startedAt,
     submittedAt,
     durationSeconds: null,
@@ -128,7 +128,7 @@ export async function regradeFailed(
       }
     }
   }
-  const updated = { ...attempt, results, total: totalOnTen(Object.values(results), questions.length) };
+  const updated = { ...attempt, results, total: totalScore(Object.values(results), questions.length) };
   await db.attempts.put(updated);
   return updated;
 }
@@ -144,7 +144,7 @@ export function applySelfGrade(
   scores: number[],
 ): AttemptRecord {
   const results = { ...attempt.results, [question.id]: selfGradeResult(question, scores) };
-  return { ...attempt, results, total: totalOnTen(Object.values(results), questions.length) };
+  return { ...attempt, results, total: totalScore(Object.values(results), questions.length) };
 }
 
 /** Kết quả một câu trả lời ngắn do người làm bài tự chấm; điểm mỗi ý ngoài {0, 0.5, 1} tính là 0. */

@@ -27,13 +27,13 @@ describe('tự chấm câu trả lời ngắn', () => {
   it('tính điểm theo ý chính và cập nhật tổng điểm', () => {
     const s = short('s', 1);
     const attempt: AttemptRecord = {
-      id: 'a', quizId: 'z', answers: {}, startedAt: 0, submittedAt: 1, durationSeconds: 1, total: 5,
+      id: 'a', quizId: 'z', answers: {}, startedAt: 0, submittedAt: 1, durationSeconds: 1, total: 50,
       results: { m: { questionId: 'm', score: 1, correct: true }, s: { questionId: 's', score: 0, correct: false, gradingError: 'quota' } },
     };
     const up = applySelfGrade(attempt, [mcq, s], s, [1, 0.5]);
     expect(up.results.s).toMatchObject({ score: 0.75, correct: false, selfGraded: true });
     expect(up.results.s!.gradingError).toBeUndefined();
-    expect(up.total).toBe(8.75);
+    expect(up.total).toBe(87.5);
     // Giá trị lạ bị coi là 0
     expect(applySelfGrade(attempt, [mcq, s], s, [7, 1]).results.s!.score).toBe(0.5);
   });

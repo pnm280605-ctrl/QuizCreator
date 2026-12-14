@@ -38,7 +38,7 @@ npm run build      # build ra thư mục dist/
    - Trả lời ngắn: đáp án mẫu và các ý chính. Bạn **tự chấm** từng ý (*Không có* / *Một phần* / *Đủ ý* = 0 / 0,5 / 1 điểm) rồi bấm **Lưu điểm tự chấm**.
    - Giải thích song ngữ, trích dẫn và nguồn.
 4. Thanh trên cùng cho biết số câu đã kiểm tra và điểm tạm tính. Ô số câu tô xanh (đúng), vàng (đúng một phần) hoặc đỏ (sai).
-5. Bấm **Nộp bài** để xem trang kết quả (thang 10) và lưu vào lịch sử dưới tên đề.
+5. Bấm **Nộp bài** để xem trang kết quả (thang 100) và lưu vào lịch sử dưới tên đề.
 
 ## Chấm câu trả lời ngắn bằng Gemini (tùy chọn)
 

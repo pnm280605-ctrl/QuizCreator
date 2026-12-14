@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { gradeAuto, gradeFill, gradeMcq, isBlank, shortScoreFromKeyPoints, totalOnTen } from '../src/lib/grading';
+import { gradeAuto, gradeFill, gradeMcq, isBlank, shortScoreFromKeyPoints, totalScore } from '../src/lib/grading';
 import type { FillQuestion, McqQuestion, ShortQuestion } from '../src/schemas/domain';
 
 const base = {
@@ -53,7 +53,7 @@ describe('điểm tự luận ngắn theo ý chính', () => {
   it('gradeAuto không chấm câu tự luận', () => expect(gradeAuto(short, { type: 'short', text: 'x' })).toBeNull());
 });
 
-describe('tổng điểm thang 10', () => {
+describe('tổng điểm thang 100', () => {
   it('quy đổi đúng', () => {
     const r = [
       { questionId: '1', score: 1, correct: true },
@@ -61,12 +61,12 @@ describe('tổng điểm thang 10', () => {
       { questionId: '3', score: 0.5, correct: false },
       { questionId: '4', score: 1, correct: true },
     ];
-    expect(totalOnTen(r, 4)).toBe(6.25);
+    expect(totalScore(r, 4)).toBe(62.5);
   });
   it('câu chưa có kết quả tính 0 điểm', () => {
-    expect(totalOnTen([{ questionId: '1', score: 1, correct: true }], 2)).toBe(5);
+    expect(totalScore([{ questionId: '1', score: 1, correct: true }], 2)).toBe(50);
   });
-  it('đề rỗng', () => expect(totalOnTen([], 0)).toBe(0));
+  it('đề rỗng', () => expect(totalScore([], 0)).toBe(0));
 });
 
 describe('isBlank', () => {

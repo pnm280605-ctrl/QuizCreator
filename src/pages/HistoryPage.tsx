@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { ErrorBox } from '../components/common';
 import { db, deleteQuiz } from '../db/db';
 import { errorMessage } from '../lib/errors';
+import { MAX_TOTAL } from '../lib/grading';
 import { importQuizFile } from '../services/importQuiz';
 
 /** Nạp đề soạn sẵn từ file JSON (không gọi AI). */
@@ -88,7 +89,7 @@ export function HistoryPage() {
                 {list.map((a) => (
                   <li key={a.id}>
                     <Link to={`/ket-qua/${a.id}`}>
-                      {new Date(a.submittedAt ?? a.startedAt).toLocaleString('vi-VN')}: {a.total.toLocaleString('vi-VN')}/10
+                      {new Date(a.submittedAt ?? a.startedAt).toLocaleString('vi-VN')}: {a.total.toLocaleString('vi-VN')}/{MAX_TOTAL}
                     </Link>
                   </li>
                 ))}
