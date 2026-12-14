@@ -1,0 +1,1023 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 07 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "In \"technology leverage and R&D strategies\", which two strategies are R&D for growth?",
+   "options": [
+    "Technology mastery and survival",
+    "Break the mould and technology mastery",
+    "Survival and break the mould",
+    "Competitiveness and survival"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Growth: break the mould, technology mastery; maintenance: competitiveness, survival.",
+    "vi": "Tăng trưởng: phá khuôn, làm chủ công nghệ; duy trì: cạnh tranh, sống còn."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 31
+   },
+   "sourceQuote": "R&D for growth Break the mould Technology mastery",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Adding a colour ink-jet printer to an established line of ink-jet printers is an example of:",
+   "options": [
+    "Repositioning",
+    "Additions to existing lines",
+    "Cost reductions",
+    "New-to-the-world products"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "This is given as an addition to an existing line.",
+    "vi": "Đây là ví dụ bổ sung vào dòng sản phẩm hiện có."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 7
+   },
+   "sourceQuote": "adding color ink-jet printer was an addition to its established line of ink-jet printers",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT listed as a source of product development opportunities?",
+   "options": [
+    "Customers",
+    "Marketing",
+    "Tax authorities",
+    "R&D"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Sources: marketing, R&D, customers, competitor analysis.",
+    "vi": "Nguồn: marketing, R&D, khách hàng, phân tích đối thủ."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Marketing, R&D, Customers, and Competitor analysis.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is one of the three ways a brand can be evaluated as an asset?",
+   "options": [
+    "A measure of the strength of consumers' attachment to the brand",
+    "Its R&D budget",
+    "Its patent count",
+    "Its number of employees"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Value as separable asset; strength of attachment; associations and beliefs.",
+    "vi": "Giá trị tài sản tách rời; mức gắn bó của khách; liên tưởng và niềm tin."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 22
+   },
+   "sourceQuote": "A measure of the strength of consumers' attachment to a brand",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "How should a company evaluate its core capabilities, according to Chapter 13 (6th)?",
+   "options": [
+    "By comparing office sizes",
+    "By looking only at its share price",
+    "By counting its patents only",
+    "By evaluating the network of relationships within, or around, the firm"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Capabilities are evaluated through relationships with customers, suppliers, distributors and related firms.",
+    "vi": "Năng lực được đánh giá qua mạng quan hệ với khách hàng, nhà cung cấp, nhà phân phối và doanh nghiệp liên quan."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 3
+   },
+   "sourceQuote": "evaluating the network of relationships within, or around, the firm.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "On the S-curve of cumulative adopters, innovators account for roughly the first:",
+   "options": [
+    "84%",
+    "50%",
+    "16%",
+    "2.5%"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Innovators 2.5%, early adopters up to 16%, early majority up to 50%, late majority up to 84%.",
+    "vi": "Người đổi mới 2,5%, sớm tới 16%, đa số sớm tới 50%, đa số muộn tới 84%."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 13
+   },
+   "sourceQuote": "2.5% Innovators",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A new law limits the materials a firm may use in its products. Which change in the competitive environment is this?",
+   "options": [
+    "Customer needs may change",
+    "Industry competitive structure may change",
+    "Technology may change",
+    "New regulations may appear"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "New laws are new regulations.",
+    "vi": "Luật mới thuộc nhóm quy định mới."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 14
+   },
+   "sourceQuote": "New regulations may appear",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "How many steps does Scheuing and Johnson's sequential service development model have?",
+   "options": [
+    "15",
+    "8",
+    "5",
+    "20"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The model has 15 steps grouped into three phases.",
+    "vi": "Mô hình có 15 bước trong ba giai đoạn."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "15 Post-launch review",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In \"interlinking systems of knowledge-transfer relationships\", what are the three levels of learning?",
+   "options": [
+    "Research, development and launch",
+    "Individual, group and organisation",
+    "Local, national and global",
+    "Data, information and knowledge"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Knowledge flows at individual, group and organisation levels, building skills, routines and finally capabilities embedded in the organisation.",
+    "vi": "Học tập diễn ra ở cấp cá nhân, nhóm và tổ chức; hình thành kỹ năng, thói quen và năng lực gắn vào tổ chức."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 24
+   },
+   "sourceQuote": "Individual Group Organisation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the four main types of service processes, fast-food restaurants (high volume per unit, low process variety) are an example of:",
+   "options": [
+    "Commodity",
+    "Capability",
+    "Simplicity",
+    "Complexity"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Fast-food restaurants sit in the high-volume, low-variety \"commodity\" corner. KIBS lie near the \"capability\" corner (high variety, low volume).",
+    "vi": "Nhà hàng thức ăn nhanh nằm ở góc \"commodity\" (khối lượng lớn, ít biến thể). KIBS nằm gần góc \"capability\" (nhiều biến thể, khối lượng nhỏ)."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Fast-food restaurants ... commodity",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the 16 business models, Volkswagen (automobiles) is an example of a:",
+   "options": [
+    "Manufacturer",
+    "Inventor",
+    "Physical landlord",
+    "Wholesaler/retailer"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "A creator of physical assets is a manufacturer (e.g. VW).",
+    "vi": "Người tạo tài sản vật chất là nhà sản xuất (ví dụ VW)."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Manufacturer (VW automobiles)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Why do sequential models increase communication problems?",
+   "options": [
+    "There are no departments",
+    "Customers lead every stage",
+    "Each stage must be completed before the next, across different departments",
+    "All departments work as one team"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Hand-offs between departments in sequence create communication problems.",
+    "vi": "Chuyển giao tuần tự giữa phòng ban gây khó khăn giao tiếp."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Increase the communication problems across different departments",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "A new law on handgun control suddenly hurts a handgun maker's new product. Which reason for failure in Table 15.3 is this?",
+   "options": [
+    "Poor market research",
+    "Market too small",
+    "Exceptional factors such as a government decision",
+    "Lack of top management support"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Table 15.3 gives a new handgun law as an exceptional factor.",
+    "vi": "Bảng 15.3 lấy luật súng mới làm ví dụ yếu tố ngoại lệ."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Exceptional factors such as government decision (e.g. new law on handgun control",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Technology transfer principally involves:",
+   "options": [
+    "Increased utilisation of the existing science/technology base in new areas of application",
+    "Expanding the science base through further R&D",
+    "Registering new trademarks",
+    "Cutting the firm's R&D budget"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "It uses the existing base in new areas rather than expanding it through more R&D.",
+    "vi": "Chuyển giao công nghệ tận dụng nền tảng sẵn có ở lĩnh vực mới, không mở rộng bằng R&D mới."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "the increased utilization of the existing science/technology base in new areas of application",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Why do innovative organisations need some \"slack\"?",
+   "options": [
+    "To reduce the number of R&D projects",
+    "To give individuals room to think, experiment, discuss ideas and be creative",
+    "To lower costs below competitors'",
+    "To speed up repetitive production"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Slack gives room for creativity, e.g. allowing scientists 10–15% of their time on projects they choose.",
+    "vi": "\"Slack\" tạo khoảng trống để sáng tạo, ví dụ cho nhà khoa học 10–15% thời gian cho dự án tự chọn."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 29
+   },
+   "sourceQuote": "there is also a need for a certain amount of 'slack' to allow individuals room to think, experiment, discuss ideas and be creative",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Incremental improvements to existing products are:",
+   "options": [
+    "A form of brand withdrawal",
+    "A level in Levitt's model",
+    "A type of trademark",
+    "One of the four types of product development opportunities"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "They are one of the four opportunity types.",
+    "vi": "Đây là một trong bốn loại cơ hội phát triển sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Incremental improvements to existing products.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "When challenging conventional business models, which question helps identify a real source of advantage?",
+   "options": [
+    "What is our corporate mission?",
+    "Which of your assets are truly unique and cannot be imitated or substituted easily by others?",
+    "Which supplier is the cheapest?",
+    "How many products do we sell?"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The slide asks which assets are truly unique and hard to imitate or substitute, and whether firms without them face a cost disadvantage.",
+    "vi": "Slide đặt câu hỏi: tài sản nào thực sự độc nhất, khó bắt chước hay thay thế."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Which of your assets are truly unique and cannot be imitated or substituted easily by others?",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "On the S-curve, the late majority brings cumulative adoption up to about:",
+   "options": [
+    "16%",
+    "100%",
+    "50%",
+    "84%"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Late majority takes adoption from 50% to 84%; laggards to 100%.",
+    "vi": "Đa số muộn đưa mức chấp nhận từ 50% lên 84%."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 13
+   },
+   "sourceQuote": "84% Late majority",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Chesbrough (2006), how has the process of innovation shifted?",
+   "options": [
+    "From market-pull models to technology-push models",
+    "From product innovation to process innovation only",
+    "From open networks of partners to closed, internally controlled R&D laboratories",
+    "From closed systems internal to the firm to open systems involving players up and down the supply chain"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Chesbrough argued innovation moved from closed, internal systems to open systems with many players across the supply chain, supported by the growing use of network theory.",
+    "vi": "Chesbrough cho rằng đổi mới đã chuyển từ hệ thống đóng trong nội bộ doanh nghiệp sang hệ thống mở với nhiều bên dọc chuỗi cung ứng."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 6
+   },
+   "sourceQuote": "the process of innovation has shifted even further from one of closed systems, internal to the firm, to a new mode of open systems",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In network models, how is knowledge built up?",
+   "options": [
+    "Gradually over time as the project progresses from initial idea through development",
+    "Only during idea screening",
+    "All at once at launch",
+    "Only by the R&D department"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Knowledge accumulates gradually through the project.",
+    "vi": "Tri thức tích lũy dần theo tiến trình dự án."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 25
+   },
+   "sourceQuote": "This knowledge is built up gradually over time as the project progresses",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which business model is based on the idea that buying and selling intellectual property is not very different from buying and selling other goods?",
+   "options": [
+    "Inventor",
+    "Intellectual landlord",
+    "IP trader",
+    "IP broker"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "IP traders buy and sell IP like other goods.",
+    "vi": "IP trader mua bán sở hữu trí tuệ như hàng hóa khác."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 12
+   },
+   "sourceQuote": "IP Trader : buying and selling intellectual property is not very different from buying and selling other goods.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm decides whether to build a sustainable advantage through cost, differentiation or a niche. Which part of the business model is this?",
+   "options": [
+    "Position in value network",
+    "Competitive strategy",
+    "Market segment",
+    "Value proposition"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Competitive strategy: how the company will develop a sustainable advantage, e.g. by cost, differentiation or niche.",
+    "vi": "Chiến lược cạnh tranh: cách tạo lợi thế bền vững, ví dụ bằng chi phí, khác biệt hóa hoặc thị trường ngách."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 7
+   },
+   "sourceQuote": "for example by means of a cost, differentiation or niche strategy",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which factor is listed as one that could force a company to withdraw a product?",
+   "options": [
+    "A successful brand extension",
+    "The launch of a new product platform",
+    "Strong customer loyalty",
+    "Poor sales performance"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Factors are: poor sales performance, possible future trends, and the costs and benefits of continuing or withdrawing.",
+    "vi": "Các yếu tố buộc rút sản phẩm: doanh số kém, xu hướng tương lai, và chi phí – lợi ích khi tiếp tục hay rút."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 28
+   },
+   "sourceQuote": "Poor sales performance",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The classical (scientific management) perspective contributed to the dominance of which model of innovation?",
+   "options": [
+    "The technology-push model",
+    "The open innovation model",
+    "The market-pull model",
+    "The network model"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "This school contributed to the dominance of the technology-push model.",
+    "vi": "Trường phái này góp phần làm mô hình \"đẩy công nghệ\" chiếm ưu thế."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 13
+   },
+   "sourceQuote": "This school of thought contributed to the dominance of the 'technology-push' model of innovation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, trying to increase sales to the types of consumers already served, with no technological change, is called:",
+   "options": [
+    "Remerchandising",
+    "Diversification",
+    "Reformulation",
+    "Replacement"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Remerchandising: strengthened market, no technological change.",
+    "vi": "Remerchandising: củng cố thị trường, không thay đổi công nghệ."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Remerchandising To increase sales to consumers of types now served by the company",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "How does the chapter define technology transfer?",
+   "options": [
+    "The sale of a firm's patents exclusively to its competitors",
+    "The application of technology to a new use or user",
+    "The relocation of manufacturing to lower-cost countries",
+    "The expansion of the science base through further basic research"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Technology transfer is the process by which technology developed for one purpose is employed in a different application or by a new user. It increases use of the existing science/technology base rather than expanding it through more R&D.",
+    "vi": "Chuyển giao công nghệ là đưa công nghệ vào một ứng dụng mới hoặc cho một người dùng mới. Nó tận dụng nền tảng khoa học/công nghệ sẵn có ở lĩnh vực mới, chứ không mở rộng nền tảng đó bằng nghiên cứu thêm."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Technology Transfer is the application of technology to a new use or user.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "eBay's huge investment in technology infrastructure to improve reliability and performance illustrates:",
+   "options": [
+    "New service concept",
+    "Technological options",
+    "New service delivery system",
+    "New client interface"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Infrastructure investment = new service delivery system.",
+    "vi": "Đầu tư hạ tầng = hệ thống cung cấp dịch vụ mới."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "New service delivery system Huge investment in technology infrastructure",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "The resource-based perspective shifts strategic questions towards:",
+   "options": [
+    "\"What business are we in?\"",
+    "\"What are our key resources?\" and \"How can we use our core competencies?\"",
+    "\"Who are our shareholders?\"",
+    "\"What is our corporate mission?\""
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "RBP shifts away from mission/business-definition questions to key resources and core competencies.",
+    "vi": "Quan điểm nguồn lực chuyển trọng tâm sang nguồn lực chủ chốt và năng lực cốt lõi."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 5
+   },
+   "sourceQuote": "'What are our key resources?'",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Chesbrough's open innovation figure, which is NOT shown as a route bringing outside technology in?",
+   "options": [
+    "Brand stretching",
+    "Technology acquisition",
+    "External research projects",
+    "Venture investing"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Routes shown: external research projects, venture investing, technology in-licensing, technology acquisition.",
+    "vi": "Các đường vào: dự án nghiên cứu bên ngoài, đầu tư mạo hiểm, nhận cấp phép công nghệ, mua công nghệ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Venture investing Technology acquisition",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 10.1, when the acquiring business has HIGH understanding of a technology but third parties have LOW understanding, the firm should:",
+   "options": [
+    "Purchase or license a patent",
+    "Purchase know-how embodied in people",
+    "Conduct internal R&D",
+    "Explore contract R&D"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "High own understanding + low external = internal R&D.",
+    "vi": "Hiểu biết nội bộ cao + bên ngoài thấp = R&D nội bộ."
+   },
+   "source": {
+    "fileName": "Ch10_6th_Managing_RD_Projects.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Conduct internal R&D",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is part of the R&D plan for the future?",
+   "options": [
+    "Office design",
+    "Dividend policy",
+    "Brand withdrawal",
+    "Capability analysis"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "R&D plan: environmental forecasts, technological cost-effectiveness, risk, capability analysis.",
+    "vi": "Kế hoạch R&D: dự báo môi trường, hiệu quả chi phí công nghệ, rủi ro, phân tích năng lực."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Capability analysis.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which company is matched with \"a monthly subscription service providing members with fast and easy access to movies and TV\"?",
+   "options": [
+    "YouTube",
+    "Napster",
+    "Ryanair",
+    "Netflix"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Netflix's subscription model in online movie and TV rental.",
+    "vi": "Mô hình thuê bao của Netflix."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 6
+   },
+   "sourceQuote": "A monthly subscription service providing members with fast and easy access to movies and television programmes",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What is frugal innovation?",
+   "options": [
+    "Asking customers to name a new product",
+    "Licensing technology from universities",
+    "Reducing the complexity and cost of a good, often by removing non-essential features to sell it in developing countries",
+    "Adding premium features to justify a higher price"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Frugal innovation reduces complexity and cost, usually by removing non-essential features to sell in developing countries.",
+    "vi": "Đổi mới tiết kiệm (frugal) là giảm độ phức tạp và chi phí, thường bỏ tính năng không thiết yếu để bán ở nước đang phát triển."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 16
+   },
+   "sourceQuote": "The process of reducing the complexity and cost of a good and its production.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "The 16 business models combine four archetypes (creator, distributor, landlord, broker) with which four types of asset?",
+   "options": [
+    "Core, complementary, peripheral and emerging",
+    "Product, price, place and promotion",
+    "Financial, physical, intangible and human",
+    "Land, labour, capital and enterprise"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The asset types are financial, physical, intangible and human, giving 4 × 4 = 16 models.",
+    "vi": "Bốn loại tài sản: tài chính, vật chất, vô hình và con người; 4 × 4 = 16 mô hình."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Financial Physical Intangible Human",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the figure on a drug coming off-patent, what happens when generics enter the market?",
+   "options": [
+    "Market share rises",
+    "The original drug's market share falls sharply",
+    "Nothing changes",
+    "Generics are banned"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Market share drops steeply after patent expiry.",
+    "vi": "Thị phần giảm mạnh sau khi hết hạn bằng."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Generics enter the market",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "____ models focus on the individual's or organisation's response to a new project proposal or idea.",
+   "acceptedAnswers": [
+    "Response"
+   ],
+   "explanation": {
+    "en": "Response models.",
+    "vi": "Mô hình phản hồi."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 24
+   },
+   "sourceQuote": "Response models focus",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The space between opportunity discovery and product development is called the Valley of ____.",
+   "acceptedAnswers": [
+    "Death"
+   ],
+   "explanation": {
+    "en": "Valley of Death.",
+    "vi": "Thung lũng chết."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Valley of Death",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The ____ model of technology transfer uses databases such as the Derwent World Patents Index.",
+   "acceptedAnswers": [
+    "directory"
+   ],
+   "explanation": {
+    "en": "Directory model.",
+    "vi": "Mô hình danh bạ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Directory model",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "A product recall after customers report defects is an external ____ cost.",
+   "acceptedAnswers": [
+    "failure"
+   ],
+   "explanation": {
+    "en": "External failure cost.",
+    "vi": "Chi phí sai hỏng bên ngoài."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 29
+   },
+   "sourceQuote": "External Failure costs",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "The tendency of a project group to believe it possesses the monopoly of knowledge in its field is called ____ syndrome.",
+   "acceptedAnswers": [
+    "NIH",
+    "not invented here",
+    "not-invented-here"
+   ],
+   "explanation": {
+    "en": "This is NIH syndrome.",
+    "vi": "Đây là hội chứng NIH."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "NIH syndrome",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Figure 15.8 shows a ____ structure at Siemens, where business teams draw staff from several functions.",
+   "acceptedAnswers": [
+    "matrix"
+   ],
+   "explanation": {
+    "en": "Matrix structure.",
+    "vi": "Cơ cấu ma trận."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Matrix structure at Siemens",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Because services cannot be stored for later sale, they are described as ____.",
+   "acceptedAnswers": [
+    "perishable"
+   ],
+   "explanation": {
+    "en": "Perishable.",
+    "vi": "Dễ mất đi (không lưu kho)."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services are perishable",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Consumer goods industries are given as an example of the market ____ model of innovation.",
+   "acceptedAnswers": [
+    "pull"
+   ],
+   "explanation": {
+    "en": "Market pull.",
+    "vi": "Kéo thị trường."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 24
+   },
+   "sourceQuote": "The market pull such as consumer goods industries",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "Describe the NPD process as a series of linked activities (Figure 15.2).",
+   "modelAnswer": "Guided by strategic planning, knowledge from R&D (scientific developments) and market research (society and market needs) is assembled to generate business opportunities, then product concepts, prototypes, market and technical testing and market introduction. Screening and evaluation is continual at every stage.",
+   "keyPoints": [
+    "Strategic planning; R&D and market research knowledge",
+    "Opportunities → concept → prototypes → testing → introduction",
+    "Screening/evaluation continual at every stage"
+   ],
+   "explanation": {
+    "en": "Figure 15.2.",
+    "vi": "Hình 15.2."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Figure 15.2: The NPD process as a series of linked activities",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "How do strategic alliances create value? Give the three main ways.",
+   "modelAnswer": "By improving current operations (economies of scale, learning from partners, sharing risk and cost), shaping the competitive environment (agreeing technology standards), and facilitating entry and exit (low-cost entry to new industries or regions, managing uncertainty as real options).",
+   "keyPoints": [
+    "Improving current operations",
+    "Shaping the competitive environment",
+    "Facilitating entry and exit"
+   ],
+   "explanation": {
+    "en": "Slides 11–14.",
+    "vi": "Slide 11–14."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 11
+   },
+   "sourceQuote": "How Strategic Alliances Create Value",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Name and briefly explain the four capabilities an organisation needs to benefit from technology transfer.",
+   "modelAnswer": "Awareness: searching and scanning for information new to the organisation. Association: recognising its potential benefit by linking it to internal needs and capabilities. Assimilation: communicating these opportunities within the organisation. Application: applying them for competitive advantage.",
+   "keyPoints": [
+    "Awareness – search and scan for new information",
+    "Association – recognise benefit by linking to internal needs",
+    "Assimilation – communicate opportunities within the organisation",
+    "Application – apply for competitive advantage"
+   ],
+   "explanation": {
+    "en": "Slides 19–20.",
+    "vi": "Slide 19–20."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Search and scan for information that is new to the organization (awareness);",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What did research on brand recognition find, and what question does it raise?",
+   "modelAnswer": "Consumers, from cigarettes to beer, could not recognise their usual brand from fundamental attributes alone. This raises the question of why consumers keep paying a premium for brands when they cannot taste the difference, showing the value of brand image.",
+   "keyPoints": [
+    "Consumers could not recognise their usual brand in tests",
+    "Raises why they still pay a premium for brands"
+   ],
+   "explanation": {
+    "en": "Slides 19–20.",
+    "vi": "Slide 19–20."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 20
+   },
+   "sourceQuote": "subjects are not capable of recognizing their usual brand.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Name the seven models of new product development.",
+   "modelAnswer": "Departmental-stage models; activity-stage models and concurrent engineering; cross-functional models (teams); decision-stage models; conversion-process models; response models; network models.",
+   "keyPoints": [
+    "Departmental-stage and activity-stage",
+    "Cross-functional and decision-stage",
+    "Conversion-process, response and network"
+   ],
+   "explanation": {
+    "en": "Slide 20.",
+    "vi": "Slide 20."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Models of new product development",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Describe the phases of the concurrent service development model.",
+   "modelAnswer": "Design (objectives/strategy, idea generation and screening, concept development and testing); analysis (business analysis, project authorisation); development (service and process design, marketing programme, personnel training, pilot run, test marketing); full launch (full-scale launch, post-launch review). Enablers – people, teams, systems, technology, tools – support the product in its organisational context.",
+   "keyPoints": [
+    "Design and analysis phases",
+    "Development and full launch phases",
+    "Enablers around the product"
+   ],
+   "explanation": {
+    "en": "Slide 20.",
+    "vi": "Slide 20."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Concurrent service development models",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe the four main types of intellectual property and their protection.",
+   "modelAnswer": "Patents: 20-year monopoly. Copyright: exclusive rights for literary or artistic works. Registered designs: protect outward appearance for up to 15 years. Registered trademarks: distinctive name, mark or symbol identifying a company's products.",
+   "keyPoints": [
+    "Patents – 20-year monopoly",
+    "Copyright – literary/artistic works",
+    "Registered designs – appearance up to 15 years",
+    "Trademarks – distinctive mark"
+   ],
+   "explanation": {
+    "en": "Slide 7 table.",
+    "vi": "Bảng slide 7."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 7
+   },
+   "sourceQuote": "An overview of the main types of intellectual property",
+   "cognitive": "nhớ"
+  }
+ ]
+}

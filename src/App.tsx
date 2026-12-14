@@ -1,4 +1,6 @@
+import { useEffect } from 'react';
 import { HashRouter, NavLink, Route, Routes } from 'react-router-dom';
+import { seedBuiltinQuizzes } from './services/builtinQuizzes';
 import { TakeQuizPage } from './pages/TakeQuizPage';
 import { ResultPage } from './pages/ResultPage';
 import { HistoryPage } from './pages/HistoryPage';
@@ -6,6 +8,9 @@ import { SettingsPage } from './pages/SettingsPage';
 
 /** Dùng HashRouter để tải lại trang không bị lỗi 404 trên GitHub Pages. */
 export function App() {
+  useEffect(() => {
+    void seedBuiltinQuizzes();
+  }, []);
   return (
     <HashRouter>
       <header className="top">

@@ -1,0 +1,1023 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 10 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "Which is listed as an example of a core competency?",
+   "options": [
+    "Paying the lowest wages",
+    "Fast development of new products",
+    "Having a large car park",
+    "Owning an old factory"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Examples include fast NPD, high-quality manufacturing, after-sale service, technology expertise.",
+    "vi": "Ví dụ: phát triển sản phẩm nhanh, sản xuất chất lượng, dịch vụ hậu mãi, chuyên môn công nghệ."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Fast development of new products",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which statement is an OPEN innovation principle (rather than a closed innovation principle)?",
+   "options": [
+    "If we are the first to commercialise an innovation, we will win",
+    "Building a better business model is better than getting to market first",
+    "The smart people in our field work for us",
+    "We should control our IP so that our competitors do not profit from our ideas"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "In Chesbrough's comparison, \"building a better business model is better than getting to market first\" is the open principle. The other three are closed innovation principles.",
+    "vi": "Trong bảng so sánh của Chesbrough, \"xây dựng mô hình kinh doanh tốt hơn quan trọng hơn ra thị trường trước\" là nguyên tắc đổi mới mở. Ba phương án còn lại là nguyên tắc đổi mới đóng."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Building a better business model is better than getting to market first.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Since the start of 2003, how did Exxon Mobil's shares perform compared with oil service firms?",
+   "options": [
+    "All fell by half",
+    "All rose by exactly 40%",
+    "Exxon Mobil tripled, oil service firms doubled",
+    "Exxon Mobil roughly doubled, while Halliburton and Schlumberger more than tripled"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Exxon doubled, Shell rose ~40%, oil service firms more than tripled.",
+    "vi": "Exxon tăng gấp đôi, Shell tăng ~40%, các hãng dịch vụ tăng hơn gấp ba."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Exxon Mobil's shares have roughly doubled",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "How many parts of the business model are listed by Chesbrough and Rosenbloom et al.?",
+   "options": [
+    "Sixteen",
+    "Six",
+    "Eight",
+    "Four"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Value proposition, market segment, value chain structure, revenue and margins, position in value network, competitive strategy.",
+    "vi": "Sáu phần: tuyên bố giá trị, phân khúc, chuỗi giá trị, doanh thu, mạng giá trị, chiến lược cạnh tranh."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Parts of the business model",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Money spent on training staff to stop defects before they happen is which cost of quality?",
+   "options": [
+    "External failure cost",
+    "Appraisal cost",
+    "Prevention cost",
+    "Internal failure cost"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Prevention costs prevent defects before they happen.",
+    "vi": "Chi phí phòng ngừa ngăn lỗi trước khi xảy ra."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 29
+   },
+   "sourceQuote": "Costs associated with preventing defects before they happen",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Sony-Ericsson as a joint venture of two electronics firms illustrates which reason for an alliance?",
+   "options": [
+    "Use of distribution skills",
+    "By-product utilisation",
+    "Standardisation",
+    "Shared risk and liability"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Table: Sony-Ericsson = shared risk and liability.",
+    "vi": "Bảng: Sony-Ericsson = chia sẻ rủi ro và trách nhiệm."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Shared risk and liability Sony-Ericsson",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "For both penicillin (1928) and DNA (1953), how long was it before commercial products emerged?",
+   "options": [
+    "About 1 year",
+    "About 5 years",
+    "Over 100 years",
+    "Over 20 years"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "In both cases it was over 20 years before commercial products emerged.",
+    "vi": "Cả hai trường hợp mất hơn 20 năm mới có sản phẩm thương mại."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 7
+   },
+   "sourceQuote": "it was over 20 years later that commercial products emerged",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the first stage in the overview of NPD stages?",
+   "options": [
+    "Business analysis",
+    "Idea generation",
+    "Idea screening",
+    "Concept testing"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The sequence starts with idea generation.",
+    "vi": "Trình tự bắt đầu bằng tạo ý tưởng."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Idea generation",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the customer-oriented process, at the service design and process system design stage customers:",
+   "options": [
+    "Review and jointly develop \"blueprints\" and identify weak or fail points",
+    "Provide only financial data",
+    "Adopt the service as a trial",
+    "State long-term plans"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Customers jointly develop blueprints and suggest improvements.",
+    "vi": "Khách cùng xây dựng bản thiết kế và chỉ ra điểm yếu."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Review and jointly develop 'blueprints'",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Compared with late adopters, individuals who adopt an innovation first:",
+   "options": [
+    "Require a shorter adoption period",
+    "Never reach critical mass",
+    "Require a longer adoption period",
+    "Do not affect diffusion"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Early adopters require a shorter adoption period than late adopters.",
+    "vi": "Người chấp nhận sớm cần thời gian chấp nhận ngắn hơn người chấp nhận muộn."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Individuals who first adopt an innovation require a shorter adoption period",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which company is matched with \"a community of users sharing home-made video clips plus recorded favourite clips\"?",
+   "options": [
+    "YouTube",
+    "PartyGaming",
+    "Netflix",
+    "Facebook"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "YouTube = online video and film archive shared by users.",
+    "vi": "YouTube = kho video do người dùng chia sẻ."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 6
+   },
+   "sourceQuote": "A community of users sharing home-made video clips plus recorded favourite clips",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A company invites customers online to suggest a name for its new product. This is an example of:",
+   "options": [
+    "Reverse engineering",
+    "Frugal innovation",
+    "Crowdsourcing for new product ideas",
+    "Lead user theory"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Asking customers to name the new product is one of the listed crowdsourcing approaches.",
+    "vi": "Mời khách hàng đặt tên sản phẩm mới là một cách crowdsourcing."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Ask customers to name the new product.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which two types of uncertainty does Chapter 4 distinguish?",
+   "options": [
+    "Uncertainty about staff and about machines",
+    "Uncertainty about patents and about brands",
+    "Uncertainty about ends and uncertainty about means",
+    "Uncertainty about price and about cost"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Ends = the eventual target; means = how to achieve it.",
+    "vi": "Bất định về mục tiêu (ends) và về cách thức (means)."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Uncertainty about ends ... Uncertainty about means",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A new venture division or a new internal communication system is which type of innovation?",
+   "options": [
+    "Process innovation",
+    "Product innovation",
+    "Commercial/marketing innovation",
+    "Organisational innovation"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "These are organisational innovations.",
+    "vi": "Đây là đổi mới tổ chức."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Organisational innovation A new venture division; a new internal communication system",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the interlinking systems of knowledge transfer, what kinds of knowledge flow continually between levels?",
+   "options": [
+    "Tacit and explicit knowledge",
+    "Only explicit knowledge",
+    "Only financial data",
+    "Only patented knowledge"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The figure shows continual flows of tacit and explicit knowledge.",
+    "vi": "Hình cho thấy dòng chảy liên tục của tri thức ngầm và tri thức hiện."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 24
+   },
+   "sourceQuote": "Continual flow of tacit and explicit knowledge",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the figure, where do many service processes lie?",
+   "options": [
+    "Only in the complexity corner",
+    "Close to the capability–commodity spectrum",
+    "Exactly at the simplicity corner",
+    "Outside the chart"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The figure notes that many processes lie close to the capability–commodity diagonal.",
+    "vi": "Nhiều quy trình nằm gần đường chéo capability–commodity."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Many processes lie close to this capability–commodity spectrum",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the 16 business models, a hotel or car rental firm is an example of a:",
+   "options": [
+    "Wholesaler/retailer",
+    "Financial landlord",
+    "Physical broker",
+    "Physical landlord"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Landlords give use of an asset; with physical assets (hotel, car rental) this is a physical landlord.",
+    "vi": "Cho thuê tài sản vật chất (khách sạn, thuê xe) là \"physical landlord\"."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Physical landlord (hotel, car rental)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which stage comes immediately after concept testing?",
+   "options": [
+    "Product development",
+    "Business analysis",
+    "Test marketing",
+    "Idea screening"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Concept testing → business analysis → product development.",
+    "vi": "Thử khái niệm → phân tích kinh doanh → phát triển sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Concept testing Business analysis",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 15.2, business opportunities are generated mainly by:",
+   "options": [
+    "Waiting for competitors to launch first",
+    "Market introduction alone",
+    "Assembling knowledge from R&D and market research",
+    "Cutting the R&D budget"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Scientific developments (R&D) and market needs (market research) are assembled into knowledge that generates business opportunities.",
+    "vi": "Tri thức từ R&D và nghiên cứu thị trường được kết hợp để tạo cơ hội kinh doanh."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Assembling knowledge",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What are the three design requirements?",
+   "options": [
+    "Price, place and promotion",
+    "A concept, a package of component products, and the process",
+    "Prevention, appraisal and failure",
+    "Research, development and launch"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Design needs a concept (benefits), a package (what the customer buys) and a process linking them.",
+    "vi": "Thiết kế cần: khái niệm (lợi ích), gói thành phần (thứ khách mua) và quy trình."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 7
+   },
+   "sourceQuote": "A concept ... A package of component products ... The process",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the concurrent model, service testing and pilot run belong to which phase?",
+   "options": [
+    "Analysis",
+    "Design",
+    "Development",
+    "Full launch"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Development includes service design & testing, process design, marketing programme, training, pilot run, test marketing.",
+    "vi": "Phát triển gồm thiết kế, thử dịch vụ, đào tạo, chạy thử, thử thị trường."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Development • Service design and testing ... Service testing and pilot run",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the network model figure, which functions surround the accumulation of knowledge?",
+   "options": [
+    "Marketing and sales, finance, engineering and manufacturing, and research and development",
+    "Legal, HR, PR and IT",
+    "Only R&D",
+    "Only marketing and finance"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Four internal quadrants with external inputs from competitors, suppliers, customers, universities, etc.",
+    "vi": "Bốn khối nội bộ cùng đầu vào bên ngoài từ đối thủ, nhà cung cấp, khách hàng, đại học…"
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 26
+   },
+   "sourceQuote": "Marketing and sales Finance Engineering and manufacturing Research and development",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the underlying idea of the EFQM Excellence Model?",
+   "options": [
+    "Quality is measured only by inspection",
+    "Results are achieved through a number of enablers in managing the transformation processes",
+    "Only financial results matter",
+    "Results depend only on luck"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Results (people, customer, society, key performance) are achieved through enablers.",
+    "vi": "Kết quả (con người, khách hàng, xã hội, hiệu quả chính) đạt được nhờ các yếu tố thúc đẩy (enablers)."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 33
+   },
+   "sourceQuote": "results (people, customer, society and key performance) are achieved through a number of enablers",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the customer-oriented process, at the business analysis stage customers give:",
+   "options": [
+    "Possible feedback on financial data, including profitability of concepts",
+    "Training simulations",
+    "Blueprints",
+    "Word of mouth"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "At business analysis, customers may give feedback on financial data.",
+    "vi": "Ở bước phân tích kinh doanh, khách góp ý về dữ liệu tài chính."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Possible feedback on financial data, including profitability of concepts",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to Table 15.2, how do TECHNICAL people see marketing people?",
+   "options": [
+    "They have no sense of time",
+    "They do not care about costs",
+    "They focus on customers who do not know what they want",
+    "They are interested only in technology"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "This is how technical people see marketing; the other options are how marketing sees technical people.",
+    "vi": "Đây là cách kỹ thuật nhìn marketing; các phương án khác là cách marketing nhìn kỹ thuật."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Are focusing on customers who do not know what they want",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the MP3-phone concept, \"digital MP3 file player; additional memory required\" is the:",
+   "options": [
+    "Brand",
+    "Need",
+    "Form",
+    "Technology"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "This is the technology element.",
+    "vi": "Đây là yếu tố công nghệ."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Technology Digital MP3 file player; additional memory required",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What is co-joint analysis?",
+   "options": [
+    "A method for deriving the utility values that consumers attach to varying levels of a product's attributes",
+    "A joint venture between marketing and R&D",
+    "A series of technical and commercial evaluations of a concept",
+    "Precise details about the product's features and standards"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Co-joint (conjoint) analysis derives the utility values consumers attach to different levels of product attributes.",
+    "vi": "Phân tích kết hợp (co-joint) suy ra giá trị hữu dụng mà người tiêu dùng gán cho các mức thuộc tính sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "A method for deriving the utility values that consumers attach to varying levels of a product's attributes.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the 16 business models, Tesco and Amazon are examples of a:",
+   "options": [
+    "Physical broker",
+    "Manufacturer",
+    "Financial trader",
+    "Wholesaler/retailer"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Distributors of physical assets are wholesalers/retailers.",
+    "vi": "Nhà phân phối tài sản vật chất là bán buôn/bán lẻ."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Wholesaler/retailer (Tesco, Amazon)",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "New financing arrangements, a new sales approach or direct marketing are examples of:",
+   "options": [
+    "Service innovation",
+    "Commercial/marketing innovation",
+    "Process innovation",
+    "Organisational innovation"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "These are commercial/marketing innovations.",
+    "vi": "Đây là đổi mới thương mại/marketing."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Commercial/marketing innovation New financing arrangements; new sales approach",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which statement about licensing as technology transfer is correct?",
+   "options": [
+    "The licensee always pays nothing",
+    "The technology is never patented",
+    "The licensor sometimes helps the licensee in all aspects of development and final use of the technology",
+    "The licensor loses all rights to the technology"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Sometimes the licensor helps the licensee with development and final use.",
+    "vi": "Đôi khi bên cấp phép hỗ trợ bên nhận trong mọi khâu phát triển và sử dụng."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Sometimes, the licensor will help the licensee in all aspects of development and final use of the technology.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, the cell with no technological change and no market change is labelled:",
+   "options": [
+    "Sustain",
+    "Remerchandising",
+    "Reformulation",
+    "New use"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "No change on both axes = sustain.",
+    "vi": "Không đổi cả hai trục = duy trì (sustain)."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Sustain",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "The overview states that \"getting started is tough\". This refers to:",
+   "options": [
+    "Patent expiry",
+    "Brand withdrawal",
+    "The Valley of Death",
+    "Test marketing"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Getting started is tough – valley of death.",
+    "vi": "\"Khởi đầu khó khăn\" chính là thung lũng chết."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Getting started is tough – valley of death",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In \"the tangibility of knowledge\", which element lies between knowledge and action?",
+   "options": [
+    "Technology",
+    "Data",
+    "Information",
+    "Know-how"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The sequence is data, information, knowledge, know-how, action.",
+    "vi": "Trình tự: dữ liệu, thông tin, tri thức, bí quyết, hành động."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "Knowledge Know-how Action",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A company finds an old patent of its own that was never commercialised and turns it into a product idea. Which source of opportunity is this?",
+   "options": [
+    "Unexploited patents",
+    "Customers and vendors",
+    "Senior and top management",
+    "Individuals"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Unexploited patents are a listed source.",
+    "vi": "Bằng sáng chế chưa khai thác là một nguồn."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Unexploited patents",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following is NOT listed as a model of technology transfer?",
+   "options": [
+    "Research clubs",
+    "Consultancy",
+    "Franchising",
+    "Ferret model"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "The list: licensing, science park, intermediary agency, directory, KTP, ferret, hiring skilled employees, technology transfer units, research clubs, ESA, consultancy.",
+    "vi": "Danh sách gồm: cấp phép, khu khoa học, cơ quan trung gian, danh bạ, KTP, ferret, tuyển người giỏi, đơn vị chuyển giao, câu lạc bộ nghiên cứu, ESA, tư vấn."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Models of technology transfer",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Stereolithography is also known as ____ manufacturing.",
+   "acceptedAnswers": [
+    "additive"
+   ],
+   "explanation": {
+    "en": "Additive manufacturing (AM).",
+    "vi": "Sản xuất bồi đắp (in 3D)."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Stereolithography or additive manufacturing (AM)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Fundamentally new products are also called ____ products.",
+   "acceptedAnswers": [
+    "discontinuous"
+   ],
+   "explanation": {
+    "en": "Discontinuous products.",
+    "vi": "Sản phẩm đột phá (không liên tục)."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Fundamentally new products (discontinuous products).",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "QFD stands for quality ____ deployment.",
+   "acceptedAnswers": [
+    "function"
+   ],
+   "explanation": {
+    "en": "Quality function deployment.",
+    "vi": "Triển khai chức năng chất lượng."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Quality function deployment (QFD)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "When a pharmaceutical patent expires, copies of the drug are referred to as ____ drugs.",
+   "acceptedAnswers": [
+    "generic"
+   ],
+   "explanation": {
+    "en": "Generic drugs.",
+    "vi": "Thuốc generic."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 14
+   },
+   "sourceQuote": "generic drugs",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The Boston box plots products by market share and market ____.",
+   "acceptedAnswers": [
+    "growth"
+   ],
+   "explanation": {
+    "en": "Market share and market growth.",
+    "vi": "Thị phần và tăng trưởng thị trường."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 13
+   },
+   "sourceQuote": "used market share and market growth as dimensions",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "IKEA illustrates the business model consideration of getting ____ to do the work.",
+   "acceptedAnswers": [
+    "others",
+    "other people",
+    "customers"
+   ],
+   "explanation": {
+    "en": "Getting others (customers) to do the work.",
+    "vi": "Để người khác (khách hàng) làm thay."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Getting others to do the work such as IKEA",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "Chesbrough (2006) argued that innovation has shifted from closed systems to a new mode of ____ systems.",
+   "acceptedAnswers": [
+    "open"
+   ],
+   "explanation": {
+    "en": "From closed to open systems.",
+    "vi": "Từ hệ thống đóng sang hệ thống mở."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 6
+   },
+   "sourceQuote": "to a new mode of open systems",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "An IP ____ mediates between the buyer and seller of intellectual property.",
+   "acceptedAnswers": [
+    "broker"
+   ],
+   "explanation": {
+    "en": "IP broker.",
+    "vi": "Môi giới sở hữu trí tuệ."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 13
+   },
+   "sourceQuote": "An intellectual property broker mediates",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "How does the prisoner's dilemma relate to trust in strategic alliances?",
+   "modelAnswer": "Each prisoner gains by confessing (cheating) whatever the other does, yet both are better off if neither confesses. Similarly, alliance partners face a temptation to cheat; cooperation and trust (especially in repeated games) give the best joint outcome.",
+   "keyPoints": [
+    "Individual incentive to cheat/confess",
+    "Mutual cooperation gives the best joint result",
+    "Link to trust between alliance partners"
+   ],
+   "explanation": {
+    "en": "Slides 36–38.",
+    "vi": "Slide 36–38."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 36
+   },
+   "sourceQuote": "Game theory and the prisoner’s dilemma",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Give three reasons why a firm might license technology from another firm.",
+   "modelAnswer": "Licensing lets a firm improve the design and quality of existing products, obtain improved production or processing technology, save R&D expense and delay, and eliminate the uncertainty and risk of developing alternative technology itself.",
+   "keyPoints": [
+    "Improve design and quality of existing products",
+    "Obtain improved production/processing technology",
+    "Save R&D expense and delay",
+    "Eliminate uncertainty and risk of developing alternatives"
+   ],
+   "explanation": {
+    "en": "Any three of the four reasons on slide 13.",
+    "vi": "Ba trong bốn lý do ở slide 13."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Other reasons for licensing are to",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "What is disruptive innovation? Give two examples.",
+   "modelAnswer": "A disruptive innovation is a discontinuous step change that causes very significant change in an industry; it may start below customer demand but improves faster. Examples: telephone/internet banking, music downloads disrupting CDs, internet shopping disrupting high-street retail.",
+   "keyPoints": [
+    "Discontinuous step change / significant change",
+    "Two correct examples"
+   ],
+   "explanation": {
+    "en": "Slides 28–29.",
+    "vi": "Slide 28–29."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 28
+   },
+   "sourceQuote": "Disruptive innovations",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Describe Den Hertog's four dimensions of service innovation using the eBay example.",
+   "modelAnswer": "New service concept: online auction community of traders. New client interface: PayPal payment system. New service delivery system: huge investment in technology infrastructure. Technological options: Skype voice-over-IP.",
+   "keyPoints": [
+    "Service concept – auction community",
+    "Client interface – PayPal",
+    "Delivery system – infrastructure",
+    "Technological options – Skype"
+   ],
+   "explanation": {
+    "en": "Slide 16.",
+    "vi": "Slide 16."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Four dimensions of service innovation by eBay",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "How does Johnson and Jones's matrix differ from the Ansoff matrix? Give two of its strategies.",
+   "modelAnswer": "It develops Ansoff's matrix by replacing the product variable with technology, so its axes are technology newness and market newness. Strategies include remerchandising, reformulation, replacement, improved product, product line extension, new use, market extension and diversification.",
+   "keyPoints": [
+    "Replaces product with technology",
+    "Axes: technology newness and market newness",
+    "Two correct strategies"
+   ],
+   "explanation": {
+    "en": "Slides 16–17.",
+    "vi": "Slide 16–17."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 16
+   },
+   "sourceQuote": "This matrix replaces Ansoff's product variable with technology.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Name three revenue models a business can use and give one example of each.",
+   "modelAnswer": "Common revenue models include: subscription, where customers pay a regular fee for access to content or services (e.g. The Economist); advertising, where the service is free and advertisers pay (e.g. Google search); and a sales/transaction model, where customers pay per product or transaction (e.g. a retailer or eBay commission).",
+   "keyPoints": [
+    "Names subscription with an example",
+    "Names advertising with an example",
+    "Names a third model (sales/transaction/licensing/commission) with an example"
+   ],
+   "explanation": {
+    "en": "Revenue models describe how value captured from customers becomes income.",
+    "vi": "Mô hình doanh thu mô tả cách giá trị thu từ khách hàng trở thành thu nhập."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Subscription Customers pay a regular fee for access to information, content",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Explain the network model of NPD.",
+   "modelAnswer": "Network models see NPD as the accumulation of knowledge from many inputs (marketing and sales, R&D, engineering and manufacturing, finance, plus external inputs like suppliers, customers, competitors, universities). Knowledge builds up gradually as the project moves from idea through development.",
+   "keyPoints": [
+    "Accumulation of knowledge from many inputs",
+    "Inputs internal and external",
+    "Knowledge builds gradually over the project"
+   ],
+   "explanation": {
+    "en": "Slides 25–26.",
+    "vi": "Slide 25–26."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 25
+   },
+   "sourceQuote": "Network models highlight the process of accumulation of knowledge",
+   "cognitive": "hiểu"
+  }
+ ]
+}

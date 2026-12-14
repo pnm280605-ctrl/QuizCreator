@@ -1,0 +1,1027 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 05 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "A firm fills out its product line with different sizes and added features so that small segments cannot be used as an entry point by a new competitor. This is a:",
+   "options": [
+    "Brand extension",
+    "Reactive strategy",
+    "Product withdrawal",
+    "Diversification strategy"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "A reactive strategy could involve filling out product lines so no small segment is left for a new entrant.",
+    "vi": "Chiến lược phản ứng: lấp đầy dòng sản phẩm để không chừa phân khúc nhỏ cho đối thủ mới."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 12
+   },
+   "sourceQuote": "A reactive strategy could involve filling out product lines with different product sizes or added features",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In Den Hertog's four dimensions illustrated by eBay, the \"online auction community of traders\" is the:",
+   "options": [
+    "New service delivery system",
+    "New service concept",
+    "New client interface",
+    "Technological options"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The auction community is the service concept.",
+    "vi": "Cộng đồng đấu giá là khái niệm dịch vụ mới."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "New service concept Online auction community of traders",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Where do core competencies typically reside?",
+   "options": [
+    "In its buildings and machinery",
+    "In its patents alone",
+    "In its financial reserves",
+    "In a company's people rather than its physical assets"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "A competence becomes core when it is central to strategy; core competencies typically reside in people, not physical assets.",
+    "vi": "Năng lực cốt lõi thường nằm ở con người của công ty, không phải ở tài sản vật chất."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Typically, core competencies reside in a company's people, not in its physical assets.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Pilkington's float glass manufacturing process is given as an example of which type of innovation?",
+   "options": [
+    "Product innovation",
+    "Service innovation",
+    "Process innovation",
+    "Commercial/marketing innovation"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "A new manufacturing process such as float glass is a process innovation.",
+    "vi": "Quy trình sản xuất mới như kính nổi Pilkington là đổi mới quy trình."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 19
+   },
+   "sourceQuote": "The development of a new manufacturing process such as Pilkington's float glass process",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A defect is discovered after the customer has received the product. Which cost of quality is this?",
+   "options": [
+    "Internal failure cost",
+    "Prevention cost",
+    "Appraisal cost",
+    "External failure cost"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "External failure costs arise when a defect is found after the customer receives the product; internal failure costs are found during production.",
+    "vi": "Chi phí sai hỏng bên ngoài phát sinh khi lỗi bị phát hiện sau khi khách nhận hàng; sai hỏng bên trong là lỗi phát hiện trong sản xuất."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 29
+   },
+   "sourceQuote": "Costs that arise when a defect is discovered after the customer receives the service or product",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of these is shown in Figure 15.3 as a source of business opportunity?",
+   "options": [
+    "Employee holiday plans",
+    "Government tax audits",
+    "Unexploited patents",
+    "Share buy-backs"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Sources: competitors' products and reverse engineering, technology, unexploited patents, customers and vendors, senior management, brainstorming and synectics, individuals, existing products.",
+    "vi": "Nguồn cơ hội: sản phẩm đối thủ/kỹ thuật đảo ngược, công nghệ, bằng sáng chế chưa khai thác, khách hàng và nhà cung cấp, lãnh đạo, động não, cá nhân, sản phẩm hiện có."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Unexploited patents",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, a strategy that adds new technology to broaden the line of products offered to present consumers is called:",
+   "options": [
+    "Product line extension",
+    "Market extension",
+    "Remerchandising",
+    "Reformulation"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Product line extension (strengthened market + new technology) broadens the line offered to present consumers through new technology.",
+    "vi": "Mở rộng dòng sản phẩm: dùng công nghệ mới để mở rộng dòng sản phẩm cho khách hàng hiện tại."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Product line extension To broaden the line of products offered to present consumers through new technology",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "A carmaker uses the same chassis and engine across several models, so it buys parts in bulk and spends less in its factory. Which platform benefit is this mainly?",
+   "options": [
+    "Reduced R&D lead times",
+    "Better learning across projects",
+    "Reduced cost of production",
+    "Improved positioning"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Sharing components lowers production cost.",
+    "vi": "Dùng chung linh kiện giúp giảm chi phí sản xuất."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced cost of production;",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Johnson and Jones's matrix differs from Ansoff's because its axes are:",
+   "options": [
+    "Market share and market growth",
+    "Price and quality",
+    "Uncertainty about ends and means",
+    "Increasing technology newness and increasing market newness"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "It replaces product with technology, giving technology newness vs market newness.",
+    "vi": "Nó thay sản phẩm bằng công nghệ: độ mới công nghệ và độ mới thị trường."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Increasing technology newness ... Increasing market newness",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What are the three critical dimensions of change for technology-intensive products?",
+   "options": [
+    "Novelty, inventive step and application",
+    "Product capability, technology capability and pattern of consumption",
+    "Price, place and promotion",
+    "Awareness, association and application"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The three dimensions measured from existing product/no change.",
+    "vi": "Ba chiều: năng lực sản phẩm, năng lực công nghệ, mô thức tiêu dùng."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Product capability Technology capability Pattern of consumption",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "eBay introduced PayPal to help users trade more easily. Which of Den Hertog's four dimensions of service innovation does this illustrate?",
+   "options": [
+    "Technological options",
+    "New client interface",
+    "New service concept",
+    "New service delivery system"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "In the eBay example, PayPal is the new client interface; the online auction community is the service concept; infrastructure investment is the delivery system; Skype is a technological option.",
+    "vi": "Trong ví dụ eBay: PayPal là giao diện khách hàng mới; cộng đồng đấu giá là khái niệm dịch vụ; đầu tư hạ tầng là hệ thống cung cấp; Skype là lựa chọn công nghệ."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "New client interface Introduction of payment system that helps eBayers trade more easily – Paypal",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which item is listed as something a business model should contain?",
+   "options": [
+    "A set of indicators or metrics for measuring the linkage between the activities",
+    "A guarantee of profit margins for investors",
+    "A list of all employees and their job descriptions",
+    "A detailed five-year income statement for each product"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "A business model should contain a graphical representation, a list of activities, a likely sequence for them and a set of indicators/metrics for the linkages.",
+    "vi": "Mô hình kinh doanh cần có: hình biểu diễn, danh sách hoạt động, trình tự hợp lý và bộ chỉ số đo mối liên kết giữa các hoạt động."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 8
+   },
+   "sourceQuote": "A set of indicators or metrics for measuring the linkage between the activities.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In NPD terminology, a \"business opportunity\" is:",
+   "options": [
+    "The end product that meets its goals",
+    "The scale-up manufacturing process",
+    "Precise details of the product's features",
+    "A possible technical or commercial idea that may be transformed into a revenue-generating product"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Business opportunity = possible technical or commercial idea that may become a revenue-generating product.",
+    "vi": "Cơ hội kinh doanh = ý tưởng kỹ thuật hoặc thương mại có thể thành sản phẩm tạo doanh thu."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "A possible technical or commercial idea that may be transformed into a revenue-generating product.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following is NOT listed as a reason for licensing technology?",
+   "options": [
+    "Gaining full legal ownership of the licensor's patents",
+    "Eliminating the uncertainty and risk of developing alternative technology",
+    "Saving R&D expense and delay",
+    "Obtaining improved production or processing technology"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Licensing gives access to a technology in return for a fee; ownership of the patent stays with the licensor. The other options are reasons listed on the slide.",
+    "vi": "Cấp phép chỉ cho quyền sử dụng công nghệ để đổi lấy phí; bằng sáng chế vẫn thuộc bên cấp phép. Ba phương án còn lại đều là lý do được liệt kê."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 13
+   },
+   "sourceQuote": "Save R&D expense and delay;",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In the dynamic competence-based theory of the firm, an organisation's ability to evaluate and use external knowledge depends on:",
+   "options": [
+    "Its number of employees",
+    "Its prior knowledge and expertise, driven by prior R&D investment",
+    "The size of its marketing budget",
+    "Its corporate mission statement"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Ability to use external knowledge is related to prior knowledge, which in turn is driven by prior R&D investment.",
+    "vi": "Khả năng đánh giá và tận dụng tri thức bên ngoài phụ thuộc vào kiến thức sẵn có, vốn đến từ đầu tư R&D trước đó."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 8
+   },
+   "sourceQuote": "this prior knowledge is, in turn, driven by prior R&D investment.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In departmental-stage models of NPD:",
+   "options": [
+    "Knowledge accumulates gradually from many inputs",
+    "Each department is responsible for certain tasks",
+    "A dedicated team from many functions works together throughout",
+    "The focus is on how individuals respond to a new idea"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "In departmental-stage models each department is responsible for certain tasks. A dedicated multi-function team describes cross-functional models.",
+    "vi": "Trong mô hình theo phòng ban, mỗi phòng ban phụ trách một số nhiệm vụ. Nhóm đa chức năng là mô hình cross-functional."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 21
+   },
+   "sourceQuote": "Departmental-stage models: each department is responsible for certain tasks",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which is NOT a benefit of product platforms?",
+   "options": [
+    "Improved ability to update products",
+    "Better learning across projects",
+    "Shared components between models",
+    "Increased systemic complexity"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Platforms REDUCE systemic complexity.",
+    "vi": "Nền tảng sản phẩm GIẢM độ phức tạp hệ thống."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Reduced systemic complexity;",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Figure 13.5 shows a product as multi-dimensional. Which is NOT one of its dimensions?",
+   "options": [
+    "Level of service",
+    "Packaging",
+    "Brand name",
+    "Number of employees"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Dimensions: brand name, quality specifications, price, packaging, features, technology, level of service.",
+    "vi": "Các chiều: tên thương hiệu, thông số chất lượng, giá, bao bì, tính năng, công nghệ, mức dịch vụ."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Brand name Quality specifications Price Packaging Features Technology Level of service",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "According to the chapter, what competes in today's markets?",
+   "options": [
+    "Governments, not firms",
+    "Networks, rather than individual firms",
+    "Individual firms only",
+    "Single products, not firms"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Nowadays networks compete rather than individual firms, so activities across the network must be coordinated.",
+    "vi": "Ngày nay các mạng lưới cạnh tranh với nhau chứ không chỉ từng doanh nghiệp, nên cần phối hợp hoạt động trong mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Nowadays, networks are competing, rather than individual firms",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Besides technology, what do alliances allow firms to exchange?",
+   "options": [
+    "Only buildings",
+    "Only trademarks",
+    "Only cash",
+    "Skills and know-how, often referred to as competencies"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Technology is embedded with know-how and tacit knowledge.",
+    "vi": "Công nghệ gắn với bí quyết và tri thức ngầm."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 16
+   },
+   "sourceQuote": "alliances allow not only for exchange of technology but also for the exchange of skills and knowhow",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "What is the open innovation counterpart of \"The smart people in our field work for us\"?",
+   "options": [
+    "If we are first to market, we will win",
+    "Internal R&D alone creates all value",
+    "Not all the smart people work for us, so we must find and tap into the knowledge of bright individuals outside our company",
+    "We should control our IP so competitors do not profit"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Open innovation accepts that much expertise lies outside the firm.",
+    "vi": "Đổi mới mở chấp nhận rằng nhiều người giỏi làm việc bên ngoài doanh nghiệp."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 10
+   },
+   "sourceQuote": "Not all of the smart people work for us so we must find and tap into the knowledge and expertise of bright individuals outside our company.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In NPD terminology, \"specifications\" are:",
+   "options": [
+    "Precise details about the product, including features, characteristics and standards",
+    "Utility values of attributes",
+    "A possible commercial idea",
+    "The product actually marketed"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Specifications = precise details including features, characteristics and standards.",
+    "vi": "Thông số = chi tiết chính xác gồm tính năng, đặc điểm, tiêu chuẩn."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Precise details about the product, including features, characteristics and standards.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "How does service development differ from product development, according to the chapter?",
+   "options": [
+    "Market development always comes years after the service",
+    "Services need no process development",
+    "Offer development, process development and market development occur simultaneously",
+    "Services are always developed by a single department"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "In services, offer, process and market development occur simultaneously.",
+    "vi": "Với dịch vụ, phát triển sản phẩm cung cấp, quy trình và thị trường diễn ra đồng thời."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 13
+   },
+   "sourceQuote": "offer development, process development and market development occur simultaneously",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "The Derwent World Patents Index contains patent applications and grants from how many patent-issuing authorities?",
+   "options": [
+    "144",
+    "4",
+    "44",
+    "14"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "DWPI covers 44 of the world's patent-issuing authorities.",
+    "vi": "DWPI bao gồm 44 cơ quan cấp bằng sáng chế trên thế giới."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "grants 44 of the world's patent issuing authorities.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the Ansoff matrix, selling current products in new markets is called:",
+   "options": [
+    "Diversification strategy",
+    "Product development strategy",
+    "Market penetration strategy",
+    "Market development strategy"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "New markets + current products = market development (cell 2).",
+    "vi": "Thị trường mới + sản phẩm hiện tại = phát triển thị trường (ô 2)."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Figure 13.3 Ansoff matrix",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In the customer-oriented new service development process, what do customers do at the idea generation stage?",
+   "options": [
+    "State needs and problems, criticise existing services and identify gaps in the market",
+    "Give feedback on the marketing plan",
+    "Adopt the service as a trial",
+    "Participate in simulated service delivery"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "At idea generation, customers state needs, problems, criticise existing services, identify gaps and state service requirements.",
+    "vi": "Ở bước tạo ý tưởng, khách hàng nêu nhu cầu, vấn đề, phê bình dịch vụ hiện có, chỉ ra khoảng trống thị trường."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "State needs, problems, criticise existing services; identify gaps in the market",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Dynamic capabilities require a firm's choices to consider:",
+   "options": [
+    "Only competitors' prices",
+    "Only the firm's past profits",
+    "Changes in the environment, technology, market conditions and demand",
+    "Only government regulations"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Choices must consider changing environment, technology, market conditions and demands.",
+    "vi": "Lựa chọn phải tính đến thay đổi của môi trường, công nghệ, thị trường và nhu cầu."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 4
+   },
+   "sourceQuote": "Changing in environment, Changing levels of technology, Changing market conditions",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Product development times in industries such as aircraft and pharmaceuticals are:",
+   "options": [
+    "More than 10 years",
+    "About 2 years",
+    "Exactly 5 years",
+    "Less than 1 year"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Aircraft and pharmaceutical products take more than 10 years.",
+    "vi": "Máy bay và dược phẩm mất hơn 10 năm phát triển."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 8
+   },
+   "sourceQuote": "aircraft and pharmaceutical products > 10 years",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the technology-push linear model, what is the sequence?",
+   "options": [
+    "Manufacturing → R&D → user → marketing",
+    "User → marketing → manufacturing → R&D",
+    "Research and development → manufacturing → marketing → user",
+    "Marketing → R&D → manufacturing → user"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Technology push starts with R&D; market pull starts with marketing.",
+    "vi": "Đẩy công nghệ bắt đầu từ R&D; kéo thị trường bắt đầu từ marketing."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 23
+   },
+   "sourceQuote": "Technology push Research and development Manufacturing Marketing User",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of these is NOT in the list of models of new product development?",
+   "options": [
+    "Cross-functional models (teams)",
+    "Ansoff growth models",
+    "Decision-stage models",
+    "Conversion-process models"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The list: departmental-stage, activity-stage/concurrent engineering, cross-functional, decision-stage, conversion-process, response, network.",
+    "vi": "Danh sách: theo phòng ban, theo hoạt động/kỹ thuật đồng thời, đa chức năng, theo quyết định, chuyển đổi, phản hồi, mạng lưới."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Models of new product development",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In licensing as a model of technology transfer:",
+   "options": [
+    "The licensee receives a fee for testing the technology",
+    "The technology must not be protected by patents",
+    "Ownership of the patent passes to the licensee",
+    "The technology owner receives a licence fee in return for access to the technology"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Licensing: owner receives a fee for access; the technology is usually protected by patents; the licensor may help the licensee.",
+    "vi": "Cấp phép: chủ công nghệ nhận phí để cho phép sử dụng; công nghệ thường được bảo hộ bằng sáng chế."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 12
+   },
+   "sourceQuote": "licensing involves the technology owner receiving a license fee in return for access to the technology.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the EFQM excellence model, which is one of the \"enablers\"?",
+   "options": [
+    "Leadership",
+    "Key performance results",
+    "Customer results",
+    "Society results"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Enablers: leadership, people, policy and strategy, partnerships and resources, processes.",
+    "vi": "Yếu tố thúc đẩy: lãnh đạo, con người, chính sách & chiến lược, đối tác & nguồn lực, quy trình."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 34
+   },
+   "sourceQuote": "Enablers Leadership People Policy and strategy",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Afuah's matrix, a core competence with LOW imitability leads to:",
+   "options": [
+    "Long-term profits",
+    "Short-term profits",
+    "No profits",
+    "Negligible profits"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Core + low imitability = long-term profits.",
+    "vi": "Cốt lõi + khó bắt chước = lợi nhuận dài hạn."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Long-term profits",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which relationships may a firm's network cover?",
+   "options": [
+    "Customers, suppliers, distributors and other firms in related activities",
+    "Only employees",
+    "Only government agencies",
+    "Only shareholders"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The network covers customers, suppliers, distributors and other related firms.",
+    "vi": "Mạng lưới gồm khách hàng, nhà cung cấp, nhà phân phối và doanh nghiệp liên quan."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 3
+   },
+   "sourceQuote": "These relationships might cover customers, suppliers, distributors or other firms engaged in related activities.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What are the four parts of the business model (Osterwalder)?",
+   "options": [
+    "Inputs, processes, outputs and feedback",
+    "The offering, the customer side, the infrastructure and the finance",
+    "Strategy, structure, systems and staff",
+    "Product, price, place and promotion"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The parts of the business model are: the offering, the customer side, the infrastructure and the finance.",
+    "vi": "Bốn phần của mô hình kinh doanh: sản phẩm/giá trị cung cấp, phía khách hàng, cơ sở hạ tầng và tài chính."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 18
+   },
+   "sourceQuote": "1. The offering; 2. The customer side; 3. The infrastructure; 4. The finance",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Sequential service development models are also called Stage-____ models.",
+   "acceptedAnswers": [
+    "Gate"
+   ],
+   "explanation": {
+    "en": "Stage-Gate models.",
+    "vi": "Mô hình Stage-Gate."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Stage-Gate® models",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The approach that asks \"What are our key resources?\" is called the ____-Based Perspective.",
+   "acceptedAnswers": [
+    "Resource"
+   ],
+   "explanation": {
+    "en": "Resource-Based Perspective (RBP).",
+    "vi": "Quan điểm dựa trên nguồn lực."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Resource-Based Perspective (RBP)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Product platforms may change because of changes in manufacturing technology, customer needs and ____ offers.",
+   "acceptedAnswers": [
+    "competitors'",
+    "competitors",
+    "competitor",
+    "competition"
+   ],
+   "explanation": {
+    "en": "Competitors' offers.",
+    "vi": "Sản phẩm của đối thủ."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 6
+   },
+   "sourceQuote": "Competitors efforts offers",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Table 15.2 shows how marketing and ____ perceive each other.",
+   "acceptedAnswers": [
+    "R&D",
+    "R and D",
+    "research and development",
+    "technical people"
+   ],
+   "explanation": {
+    "en": "Marketing and R&D.",
+    "vi": "Marketing và R&D."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Table 15.2: How marketing and R&D perceive each other",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Because services cannot be touched or seen like goods, they are described as ____.",
+   "acceptedAnswers": [
+    "intangible"
+   ],
+   "explanation": {
+    "en": "Intangible.",
+    "vi": "Vô hình."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services are intangible",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "TQM stands for total ____ management.",
+   "acceptedAnswers": [
+    "quality"
+   ],
+   "explanation": {
+    "en": "Total quality management.",
+    "vi": "Quản lý chất lượng toàn diện."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 30
+   },
+   "sourceQuote": "TQM",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "The first capability an organisation needs for technology transfer is to search and scan for information that is new to the organisation; this stage is called ____.",
+   "acceptedAnswers": [
+    "awareness"
+   ],
+   "explanation": {
+    "en": "The four capabilities are awareness (search and scan), association (recognise potential benefit), assimilation (communicate within the organisation) and application (use for competitive advantage).",
+    "vi": "Bốn năng lực là: nhận biết (awareness – tìm kiếm, quét thông tin), liên kết (association), đồng hóa (assimilation) và ứng dụng (application)."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Search and scan for information that is new to the organization (awareness);",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Discovering new applications for existing products is called ____.",
+   "acceptedAnswers": [
+    "repositioning",
+    "repositionings"
+   ],
+   "explanation": {
+    "en": "Repositioning.",
+    "vi": "Định vị lại."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Repositioning",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "List four approaches to setting the R&D budget.",
+   "modelAnswer": "Inter-firm comparisons; a fixed relationship to turnover; a fixed relationship to profits; reference to previous levels of expenditure; costing of an agreed programme; internal customer–contractor relationship.",
+   "keyPoints": [
+    "First approach",
+    "Second approach",
+    "Third approach",
+    "Fourth approach"
+   ],
+   "explanation": {
+    "en": "Slide 36.",
+    "vi": "Slide 36."
+   },
+   "source": {
+    "fileName": "Ch09_Research_and_Development.pdf",
+    "page": 36
+   },
+   "sourceQuote": "Setting the R&D budget",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Compare the technology-push and market-pull models of innovation with an example of each.",
+   "modelAnswer": "Technology push: R&D → manufacturing → marketing → user, driven by science (e.g. pharmaceuticals). Market pull: marketing → R&D → manufacturing → user, driven by customer needs (e.g. consumer goods, McCain Foods).",
+   "keyPoints": [
+    "Technology push sequence and example",
+    "Market pull sequence and example"
+   ],
+   "explanation": {
+    "en": "Slides 23–24.",
+    "vi": "Slide 23–24."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 24
+   },
+   "sourceQuote": "Linear models of innovation",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "How can hiring skilled employees transfer technology into a firm?",
+   "modelAnswer": "New employees bring with them their own knowledge and skills, as well as the ways of working and methods used by their previous organisation, so this knowledge enters the hiring firm.",
+   "keyPoints": [
+    "Brings their own knowledge and skills",
+    "Brings ways of working/methods of the previous organisation"
+   ],
+   "explanation": {
+    "en": "Slide 18.",
+    "vi": "Slide 18."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "the people will bring to the organization their own knowledge",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "Using the MP3-phone example, explain what a new product concept consists of.",
+   "modelAnswer": "A concept is the overlap of need, form and technology. Need: music via a mobile phone handset. Form: existing handset with earphones and keypad. Technology: digital MP3 file player with additional memory.",
+   "keyPoints": [
+    "Concept = need + form + technology",
+    "Need and form in the example",
+    "Technology in the example"
+   ],
+   "explanation": {
+    "en": "Figure 15.4.",
+    "vi": "Hình 15.4."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Figure 15.4: A new product concept",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "What are the four types of product development opportunities?",
+   "modelAnswer": "New product platforms; incremental improvements to existing products; fundamentally new (discontinuous) products; derivatives of existing platforms.",
+   "keyPoints": [
+    "New product platforms",
+    "Incremental improvements",
+    "Fundamentally new (discontinuous) products",
+    "Derivatives of existing platforms"
+   ],
+   "explanation": {
+    "en": "Slide 11.",
+    "vi": "Slide 11."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Product development opportunities are usually classified into four types",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Describe three online revenue models with an example of each.",
+   "modelAnswer": "Advertising: customers pay to be visible on your site (Google, Yahoo). Subscription: regular fee for content (The Economist). Transaction fee: commission for using the service (eBay, lastminute.com). Retail: paying for goods (Amazon). Affiliate: paid for sending traffic (Google).",
+   "keyPoints": [
+    "Correct description of a first model with example",
+    "Correct description of a second model with example",
+    "Correct description of a third model with example"
+   ],
+   "explanation": {
+    "en": "Any three of the five models on slide 17.",
+    "vi": "Ba trong năm mô hình ở slide 17."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Online revenue models",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "What is NIH syndrome and why does it hinder technology transfer?",
+   "modelAnswer": "NIH (not-invented-here) syndrome is the tendency of a project group to believe it has a monopoly of knowledge in its field. As a result it rejects new ideas from outsiders, which blocks the inward transfer of external technology.",
+   "keyPoints": [
+    "Group believes it has a monopoly of knowledge in its field",
+    "Leads to rejecting new ideas from outsiders",
+    "Blocks use of external technology"
+   ],
+   "explanation": {
+    "en": "Slide 21.",
+    "vi": "Slide 21."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 21
+   },
+   "sourceQuote": "This is defined as the tendency of a project group to believe that it possesses the monopoly of knowledge in its field",
+   "cognitive": "hiểu"
+  }
+ ]
+}

@@ -1,0 +1,1023 @@
+{
+ "format": "quizcreator-quiz",
+ "version": 1,
+ "title": "Product Management – Đề 08 (35 TN + 15 TL)",
+ "language": "en",
+ "timerMinutes": 75,
+ "questions": [
+  {
+   "type": "mcq",
+   "question": "In the sequential model, personnel training belongs to which phase?",
+   "options": [
+    "Evaluation",
+    "Strategy formulation",
+    "Idea generation",
+    "Realisation"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Realisation covers steps 8–15, including personnel training.",
+    "vi": "Hiện thực hóa gồm bước 8–15, có đào tạo nhân sự."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 18
+   },
+   "sourceQuote": "11 Personnel training",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A strategic alliance is:",
+   "options": [
+    "The full merger of two firms",
+    "Any cooperative effort between two or more independent organisations to develop, manufacture or sell products or services",
+    "A firm's internal R&D department",
+    "A government regulation on competition"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Strategic alliance = cooperation between independent organisations.",
+    "vi": "Liên minh chiến lược = hợp tác giữa các tổ chức độc lập để phát triển, sản xuất hoặc bán."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 4
+   },
+   "sourceQuote": "any cooperative effort between two or more independent organizations",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Quality circles, just-in-time (JIT) manufacturing and MRP II software are examples of:",
+   "options": [
+    "Management innovation",
+    "Production innovation",
+    "Organisational innovation",
+    "Service innovation"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "These are production innovations.",
+    "vi": "Đây là đổi mới sản xuất."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Production innovation Quality circles; just-in-time (JIT) manufacturing system",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which two types of new service development models are named?",
+   "options": [
+    "Open and closed models",
+    "Push and pull models",
+    "Sequential (Stage-Gate) models and concurrent models",
+    "Linear and circular models"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Sequential/Stage-Gate and concurrent.",
+    "vi": "Tuần tự (Stage-Gate) và đồng thời."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Sequential service development models or Stage-Gate® models Concurrent service development models",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the branding system, brand strategy leads first to:",
+   "options": [
+    "Brand performance",
+    "Degree of branding",
+    "Product withdrawal",
+    "Buyer behaviour"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Brand strategy → degree of branding → buyer perception and attitude…",
+    "vi": "Chiến lược thương hiệu → mức độ gắn thương hiệu → nhận thức người mua…"
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 23
+   },
+   "sourceQuote": "Brand strategy Degree of branding",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "What does Apple's iPod illustrate about innovative products?",
+   "options": [
+    "Technology alone guarantees success",
+    "Consumption patterns never change",
+    "New products are more than simple bundles of technology",
+    "Price is the only factor"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Products combine technology with consumption patterns.",
+    "vi": "Sản phẩm không chỉ là gói công nghệ."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 9
+   },
+   "sourceQuote": "new products are more than simple bundles of technology, as Apple has demonstrated with its iPod.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Recognising the potential benefit of new information by linking it to internal needs and capabilities is which capability?",
+   "options": [
+    "Assimilation",
+    "Application",
+    "Awareness",
+    "Association"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Association = recognising potential benefit by associating information with internal needs and capabilities.",
+    "vi": "Liên kết (association) = nhận ra lợi ích tiềm năng bằng cách gắn thông tin với nhu cầu và năng lực nội bộ."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Recognize the potential benefit of this information by associating it with internal organizational needs and capabilities;",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Launching new products into new markets is which Ansoff strategy?",
+   "options": [
+    "Market development strategy",
+    "Product development strategy",
+    "Market penetration strategy",
+    "Diversification strategy"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "New products + new markets = diversification (cell 4).",
+    "vi": "Sản phẩm mới + thị trường mới = đa dạng hóa."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 15
+   },
+   "sourceQuote": "4 Diversification strategy",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "An alliance partner that brings increased market share or manufacturing capacity helps by:",
+   "options": [
+    "Facilitating technology standards",
+    "Low-cost entry into new industries",
+    "Utilising economies of scale",
+    "Learning from partners"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Economies of scale are part of improving current operations.",
+    "vi": "Lợi thế quy mô thuộc nhóm cải thiện hoạt động hiện tại."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 12
+   },
+   "sourceQuote": "Utilizing economies of scale",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm releases a revised version of its product with better features. This is classified as:",
+   "options": [
+    "Repositioning",
+    "Additions to existing lines",
+    "New-to-the-world products",
+    "Improvements and revisions to existing products"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Improvements and revisions are a listed class.",
+    "vi": "Cải tiến và sửa đổi là một loại được liệt kê."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Improvements and revisions to existing products",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which product performance criterion relates to how quickly and reliably goods reach customers?",
+   "options": [
+    "Attractive appearance",
+    "Operator comfort",
+    "Technical sophistication",
+    "Efficient delivery"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Efficient delivery is criterion 4.",
+    "vi": "\"Efficient delivery\" (giao hàng hiệu quả) là tiêu chí số 4."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Efficient delivery",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In Johnson and Jones's matrix, maintaining an optimum balance of cost, quality and availability in the formulae of present products is:",
+   "options": [
+    "Replacement",
+    "Reformulation",
+    "Remerchandising",
+    "Improved product"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Reformulation: no market change, improved technology.",
+    "vi": "Reformulation: thị trường không đổi, cải tiến công thức."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 17
+   },
+   "sourceQuote": "Reformulation To maintain an optimum balance of cost, quality and availability in the formulae of present products",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In Pearson's uncertainty map, \"applications engineering\" has:",
+   "options": [
+    "Low uncertainty about both",
+    "High uncertainty about both",
+    "High uncertainty about output but low uncertainty about process",
+    "Low uncertainty about output but high about process"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Applications engineering = quadrant 3.",
+    "vi": "Applications engineering = ô 3."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 22
+   },
+   "sourceQuote": "3 Applications engineering",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 4.1, what do efficient day-to-day operations require?",
+   "options": [
+    "Stable routines in stable and controlled environments",
+    "No routines at all",
+    "Room to try out new ideas",
+    "A loose and flexible environment"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Efficiency needs stable routines; creativity needs a loose, flexible environment.",
+    "vi": "Hiệu quả cần quy trình ổn định; sáng tạo cần môi trường linh hoạt."
+   },
+   "source": {
+    "fileName": "Ch04_Managing_Innovation_within_Firms.pdf",
+    "page": 19
+   },
+   "sourceQuote": "require stable routines. This is usually achieved in stable and controlled environments.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Poor communication between departments causes a launch to fail. Which reason in Table 15.3 is this?",
+   "options": [
+    "Inadequate support from channel",
+    "Internal organisational problems",
+    "Unexpected changes in consumer tastes",
+    "Did not involve customer"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Internal organisational problems, often linked to poor communication.",
+    "vi": "Vấn đề tổ chức nội bộ, thường do giao tiếp kém."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 15
+   },
+   "sourceQuote": "Internal organisational problems, often associated with poor communication",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "In NPD terminology, \"screening\" is:",
+   "options": [
+    "A series of evaluations, including technical, commercial and business assessments of the concept",
+    "The launch of the product",
+    "The messy getting-started period",
+    "The product produced by scale-up manufacturing"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Screening = series of evaluations (technical, commercial, business) of the concept.",
+    "vi": "Sàng lọc = chuỗi đánh giá kỹ thuật, thương mại và kinh doanh đối với khái niệm."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 4
+   },
+   "sourceQuote": "A series of evaluations, including technical, commercial and business assessments of the concept.",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the core competencies tree (Hamel and Prahalad), core competencies support:",
+   "options": [
+    "Only patents",
+    "Only end products directly",
+    "Only the finance department",
+    "Core products, which feed business units and end products"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Core competencies (roots) → core products → business units → end products.",
+    "vi": "Năng lực cốt lõi (rễ) → sản phẩm cốt lõi → đơn vị kinh doanh → sản phẩm cuối."
+   },
+   "source": {
+    "fileName": "Ch07_Managing_Organizational_Knowledge.pdf",
+    "page": 11
+   },
+   "sourceQuote": "Core competencies Core products Business units End products",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Which firm is described as the world market leader for oil services?",
+   "options": [
+    "Schlumberger",
+    "Halliburton",
+    "Exxon Mobil",
+    "Royal Dutch Shell"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Schlumberger is the world market leader for oil services.",
+    "vi": "Schlumberger dẫn đầu thế giới về dịch vụ dầu khí."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Schlumberger, the world market leader for oil services",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Thompson supplied radio cassette players to Citroën and later helped develop steering-wheel radio controls. This shows:",
+   "options": [
+    "A joint venture",
+    "Supplier relations developing into an alliance for new products",
+    "An industry cluster",
+    "A franchise"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "The supplier relationship developed into an NPD alliance.",
+    "vi": "Quan hệ nhà cung cấp phát triển thành liên minh phát triển sản phẩm."
+   },
+   "source": {
+    "fileName": "Ch08_Strategic_Alliances_and_Networks.pdf",
+    "page": 22
+   },
+   "sourceQuote": "This led to an alliance in the development of new products.",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Which question is part of product planning?",
+   "options": [
+    "Which brand should be withdrawn first?",
+    "How should the factory be financed?",
+    "Who should be on the board of directors?",
+    "What is the timing and sequence of the projects?"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Product planning asks which projects, the mix of the portfolio, and the timing and sequence of projects.",
+    "vi": "Lập kế hoạch sản phẩm hỏi: làm dự án nào, cơ cấu danh mục ra sao, thời điểm và trình tự dự án."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 9
+   },
+   "sourceQuote": "What is the timing and sequence of the projects?",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of the following is NOT listed as an example of knowledge-intensive business services?",
+   "options": [
+    "ERP",
+    "Online retailers",
+    "Social networks such as LinkedIn",
+    "Coal mining"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "Examples: ICT, internet, ERP, entertainment/gaming, social networks, online retailers.",
+    "vi": "Ví dụ KIBS: CNTT-TT, internet, ERP, giải trí/game, mạng xã hội, bán lẻ trực tuyến."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 6
+   },
+   "sourceQuote": "knowledge-intensive business services Information Communication technology Internet ERP",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the concurrent model, which are the \"enablers\" around the product?",
+   "options": [
+    "People, teams, systems, technology and tools",
+    "Banks and insurers",
+    "Patents and trademarks",
+    "Price and promotion"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Enablers: people, teams, systems, technology, tools within the organisational context.",
+    "vi": "Yếu tố thúc đẩy: con người, nhóm, hệ thống, công nghệ, công cụ."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Enablers People Teams Product Technology Systems Tools",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which topic is listed in the overview of Chapter 15 (7th)?",
+   "options": [
+    "High attrition rates of new products",
+    "The Boston box",
+    "The prisoner's dilemma",
+    "Supplementary protection certificates"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Overview includes valley of death, key activities, cross-functional teams, marketing/R&D interface, high attrition rates, 3M case.",
+    "vi": "Tổng quan gồm thung lũng chết, hoạt động chính, nhóm đa chức năng, giao diện marketing/R&D, tỷ lệ thất bại cao, ca 3M."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 3
+   },
+   "sourceQuote": "High attrition rates of new products",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "After outsourcing design work abroad, a firm finds its supplier has shared its ideas with competitors. Which outsourcing risk is this?",
+   "options": [
+    "Lower operational costs",
+    "Access to external expertise",
+    "Knowledge leakage",
+    "Focus on core competencies"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Knowledge leakage is a listed risk.",
+    "vi": "Rò rỉ tri thức là rủi ro được liệt kê."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Knowledge leakage",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "Copyright provides:",
+   "options": [
+    "Protection of a brand symbol",
+    "A 20-year monopoly on inventions",
+    "Exclusive rights to creative individuals for their literary or artistic productions",
+    "Protection of a product's shape"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Copyright protects literary or artistic productions.",
+    "vi": "Bản quyền bảo hộ tác phẩm văn học, nghệ thuật."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Provides exclusive rights to creative individuals for the protection of their literary or artistic productions",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Which of these is NOT among the product performance criteria?",
+   "options": [
+    "Number of shareholders",
+    "Safety in use",
+    "Environmental impact",
+    "Durability"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Criteria include durability, safety in use, environmental impact, etc.",
+    "vi": "Tiêu chí gồm độ bền, an toàn khi dùng, tác động môi trường…"
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 18
+   },
+   "sourceQuote": "Durability",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "Chapter 15 (6th) opens by introducing the concept of:",
+   "options": [
+    "The resource curse",
+    "The barter economy",
+    "The planned economy",
+    "The knowledge-based economy"
+   ],
+   "correctIndex": 3,
+   "explanation": {
+    "en": "The introduction starts with the knowledge-based economy.",
+    "vi": "Phần mở đầu giới thiệu khái niệm kinh tế tri thức."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "The concept of knowledge-based economy",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "In the concurrent service development model, which phase includes formulation of objectives, idea generation and screening, and concept development and testing?",
+   "options": [
+    "Full launch",
+    "Design",
+    "Development",
+    "Analysis"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "Design covers objectives, ideas and concepts.",
+    "vi": "Thiết kế gồm mục tiêu, ý tưởng và khái niệm."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 20
+   },
+   "sourceQuote": "Design • Formulation of new services objectives/strategy",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A haircut is produced at the same moment the customer receives it. Which characteristic is this?",
+   "options": [
+    "Services are produced and consumed simultaneously",
+    "Services are intangible",
+    "Services are heterogeneous",
+    "Services are perishable"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "Production and consumption happen at once.",
+    "vi": "Sản xuất và tiêu dùng diễn ra đồng thời."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Services are produced and consumed simultaneously",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "The Schumpeterian view sees innovation performance as influenced by:",
+   "options": [
+    "Pure luck",
+    "The firm's age only",
+    "The way a firm manages its resources over time and develops capabilities",
+    "Government subsidies only"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Firms differ in how they manage resources and build capabilities.",
+    "vi": "Doanh nghiệp khác nhau ở cách quản lý nguồn lực và phát triển năng lực."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 8
+   },
+   "sourceQuote": "it is the way a firm manages its resources over time and develops capabilities",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Figure 13.4, which sits at the centre of the brand contacts?",
+   "options": [
+    "The brand, with brand management and the finance department",
+    "The sales force",
+    "The packaging",
+    "The customer clubs"
+   ],
+   "correctIndex": 0,
+   "explanation": {
+    "en": "The centre shows the brand surrounded by brand management and finance.",
+    "vi": "Trung tâm là thương hiệu cùng bộ phận quản lý thương hiệu và tài chính."
+   },
+   "source": {
+    "fileName": "Ch13_6th_Product_and_Brand_Strategy.pdf",
+    "page": 26
+   },
+   "sourceQuote": "Finance department The brand Brand management",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "Operations management is defined as:",
+   "options": [
+    "The management of a firm's brands and trademarks",
+    "The systematic design, direction and control of processes that transform inputs into services and products",
+    "The legal protection of intellectual property",
+    "The selection of strategic alliance partners"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "OM = systematic design, direction and control of transformation processes for internal and external customers.",
+    "vi": "Quản trị vận hành = thiết kế, điều hành và kiểm soát có hệ thống các quá trình biến đầu vào thành sản phẩm/dịch vụ."
+   },
+   "source": {
+    "fileName": "Ch05_Operations_and_Process_Innovation.pdf",
+    "page": 3
+   },
+   "sourceQuote": "The systematic design, direction, and control of processes that transform inputs into services and products",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "mcq",
+   "question": "A firm redesigns its product to make it cheaper to produce without changing what it does. This is classified as:",
+   "options": [
+    "Repositioning",
+    "New product lines",
+    "Cost reductions",
+    "New-to-the-world products"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Cost reductions are a listed class of new products.",
+    "vi": "Giảm chi phí là một loại sản phẩm mới."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Cost reductions",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "mcq",
+   "question": "What does the comparison of 2003 technology transfer revenues and economic benefits suggest?",
+   "options": [
+    "Technology transfer produced no measurable benefit",
+    "The wider economic benefits were many times larger than the revenues earned from transfer",
+    "Revenues were larger than the economic benefits",
+    "Benefits and revenues were roughly equal"
+   ],
+   "correctIndex": 1,
+   "explanation": {
+    "en": "About $1.3bn revenue versus more than $41bn of economic benefit.",
+    "vi": "Doanh thu khoảng 1,3 tỷ USD so với lợi ích hơn 41 tỷ USD."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 4
+   },
+   "sourceQuote": "technology transfer revenues where approximately $1.3 billion",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "mcq",
+   "question": "In Chesbrough's open innovation figure, internal and external projects flow from research towards:",
+   "options": [
+    "The competitor's labs",
+    "The R&D budget",
+    "The current market and business model",
+    "The patent office"
+   ],
+   "correctIndex": 2,
+   "explanation": {
+    "en": "Projects move from basic research through new product development to the current market and business model.",
+    "vi": "Dự án đi từ nghiên cứu cơ bản qua phát triển sản phẩm đến thị trường và mô hình kinh doanh hiện tại."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Current market and business model",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Reducing the complexity and cost of a good, often for developing countries, is called ____ innovation.",
+   "acceptedAnswers": [
+    "frugal"
+   ],
+   "explanation": {
+    "en": "Frugal innovation.",
+    "vi": "Đổi mới tiết kiệm."
+   },
+   "source": {
+    "fileName": "Ch12_Market_Adoption.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Frugal innovation",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Johnson and Jones's matrix is a development of ____'s directional policy matrix.",
+   "acceptedAnswers": [
+    "Ansoff",
+    "Ansoffs"
+   ],
+   "explanation": {
+    "en": "It develops Ansoff's matrix by replacing product with technology.",
+    "vi": "Nó phát triển từ ma trận của Ansoff."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 16
+   },
+   "sourceQuote": "A development of Ansoff's directional policy matrix",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "Specialised business services that provide critical inputs to firms in all sectors are called knowledge-intensive business services, abbreviated ____.",
+   "acceptedAnswers": [
+    "KIBS"
+   ],
+   "explanation": {
+    "en": "KIBS = knowledge-intensive business services.",
+    "vi": "KIBS là viết tắt của dịch vụ kinh doanh thâm dụng tri thức."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 4
+   },
+   "sourceQuote": "knowledge-intensive business services (KIBS)",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "A new product concept is the overlap of need, form and ____.",
+   "acceptedAnswers": [
+    "technology"
+   ],
+   "explanation": {
+    "en": "Need, form, technology.",
+    "vi": "Nhu cầu, hình thức, công nghệ."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 8
+   },
+   "sourceQuote": "Need Form Technology",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In eBay's four dimensions of service innovation, PayPal is an example of a new client ____.",
+   "acceptedAnswers": [
+    "interface"
+   ],
+   "explanation": {
+    "en": "New client interface.",
+    "vi": "Giao diện khách hàng mới."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 16
+   },
+   "sourceQuote": "New client interface",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "fill",
+   "text": "In the interlinking systems of knowledge transfer, learning at group level is represented by ____.",
+   "acceptedAnswers": [
+    "routines",
+    "routine"
+   ],
+   "explanation": {
+    "en": "Individual level → skills; group level → routines; organisation → capabilities.",
+    "vi": "Cá nhân → kỹ năng; nhóm → thói quen (routines); tổ chức → năng lực."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 24
+   },
+   "sourceQuote": "Routines",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "fill",
+   "text": "Invention is the conception of the idea, whereas ____ is the subsequent translation of the invention into the economy.",
+   "acceptedAnswers": [
+    "innovation"
+   ],
+   "explanation": {
+    "en": "Innovation translates invention into the economy.",
+    "vi": "Đổi mới đưa phát minh vào nền kinh tế."
+   },
+   "source": {
+    "fileName": "Ch01_Innovation_Management.pdf",
+    "page": 18
+   },
+   "sourceQuote": "whereas innovation is the subsequent translation",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "fill",
+   "text": "In stereolithography, software chops the CAD model into thin layers, typically 5–10 layers per ____.",
+   "acceptedAnswers": [
+    "millimetre",
+    "millimeter",
+    "mm"
+   ],
+   "explanation": {
+    "en": "The CAD model is sliced into 5–10 layers per millimetre.",
+    "vi": "Mô hình CAD được cắt thành 5–10 lớp mỗi milimét."
+   },
+   "source": {
+    "fileName": "Ch15_7th_Managing_NPD_Process.pdf",
+    "page": 9
+   },
+   "sourceQuote": "typically 5–10 layers per millimetre",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "List the stages of the NPD process in order.",
+   "modelAnswer": "Idea generation, idea screening, concept testing, business analysis, product development, test marketing, commercialisation, monitoring and evaluation.",
+   "keyPoints": [
+    "Idea generation → screening → concept testing",
+    "Business analysis → product development",
+    "Test marketing → commercialisation → monitoring"
+   ],
+   "explanation": {
+    "en": "Overview of NPD theories (slide 19).",
+    "vi": "Slide 19."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 19
+   },
+   "sourceQuote": "Idea generation Idea screening Concept testing",
+   "cognitive": "nhớ"
+  },
+  {
+   "type": "short",
+   "question": "Define technology transfer and explain how it differs from expanding the technology base through R&D.",
+   "modelAnswer": "Technology transfer is the application of technology to a new use or user: technology developed for one purpose is used in a different application or by a new user. It increases the use of the existing science/technology base in new areas, rather than expanding that base through further research and development.",
+   "keyPoints": [
+    "Application of technology to a new use or a new user",
+    "Uses the existing science/technology base in new areas",
+    "Not expansion of the base through further R&D"
+   ],
+   "explanation": {
+    "en": "See the definition on slide 9.",
+    "vi": "Xem định nghĩa ở slide 9."
+   },
+   "source": {
+    "fileName": "Ch10_7th_Open_Innovation.pdf",
+    "page": 9
+   },
+   "sourceQuote": "Technology Transfer is the application of technology to a new use or user.",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Give three examples of \"newness\" from Table 13.1.",
+   "modelAnswer": "Changing performance (improved detergent); changing application advice (Persil ball); changing after-sales service (car service frequency); changing promoted image (green refill packs); changing availability (chocolate vending machines); changing price (newspaper price wars).",
+   "keyPoints": [
+    "First example of newness",
+    "Second example of newness",
+    "Third example of newness"
+   ],
+   "explanation": {
+    "en": "Table 13.1.",
+    "vi": "Bảng 13.1."
+   },
+   "source": {
+    "fileName": "Ch13_7th_New_Product_Development.pdf",
+    "page": 5
+   },
+   "sourceQuote": "Table 13.1: Different examples of ‘newness’",
+   "cognitive": "vận dụng"
+  },
+  {
+   "type": "short",
+   "question": "What happens when a pharmaceutical patent expires, and how do firms defend themselves?",
+   "modelAnswer": "Competitors can use the technology and launch generic drugs; market share falls of about 85% are typical because drugs are easy to copy. The main defences are brand development and further research (and patent extensions/SPCs).",
+   "keyPoints": [
+    "Generics enter; market share falls sharply (~85%)",
+    "Defence: brand development and further research"
+   ],
+   "explanation": {
+    "en": "Slides 14–17.",
+    "vi": "Slide 14–17."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 14
+   },
+   "sourceQuote": "Expiry of a patent and patent extensions",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "When challenging conventional business models, which questions about assets should a firm ask? Give three.",
+   "modelAnswer": "Do you let yourself be constrained by your assets and capabilities? How many competitors already possess similar assets? Which assets are truly unique and hard to imitate or substitute? Do firms without them face a cost disadvantage? Which assets would you build if you started anew?",
+   "keyPoints": [
+    "A question about being constrained by own assets",
+    "A question about uniqueness/imitability of assets",
+    "A question about competitors' assets or starting anew"
+   ],
+   "explanation": {
+    "en": "Slides 15–16.",
+    "vi": "Slide 15–16."
+   },
+   "source": {
+    "fileName": "Ch11_Business_Models.pdf",
+    "page": 16
+   },
+   "sourceQuote": "Which of your assets are truly unique",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Give the benefits and risks of outsourcing services.",
+   "modelAnswer": "Benefits: focus on core competencies, access to industry-leading external expertise, lower operational costs, turning fixed costs into variable costs. Risks: dependence on a supplier, hidden costs such as loss of know-how (especially core competencies), and knowledge leakage.",
+   "keyPoints": [
+    "At least two benefits",
+    "Dependence on supplier / loss of know-how",
+    "Knowledge leakage"
+   ],
+   "explanation": {
+    "en": "Slides 7–9.",
+    "vi": "Slide 7–9."
+   },
+   "source": {
+    "fileName": "Ch15_6th_New_Service_Innovation.pdf",
+    "page": 7
+   },
+   "sourceQuote": "Outsourcing and service growth",
+   "cognitive": "hiểu"
+  },
+  {
+   "type": "short",
+   "question": "Compare the patent systems in Europe and the United States.",
+   "modelAnswer": "In Europe a patent is invalid if the inventor publishes before filing, and applications are published while pending so others can object. In the US inventors may talk first and file later, and applications remain secret until granted.",
+   "keyPoints": [
+    "Europe: publishing before filing invalidates the patent",
+    "Europe: applications published while pending",
+    "US: talk first/file later; secret until granted"
+   ],
+   "explanation": {
+    "en": "Slide 12.",
+    "vi": "Slide 12."
+   },
+   "source": {
+    "fileName": "Ch06_Managing_Intellectual_Property.pdf",
+    "page": 12
+   },
+   "sourceQuote": "First to file versus first to invent",
+   "cognitive": "hiểu"
+  }
+ ]
+}
