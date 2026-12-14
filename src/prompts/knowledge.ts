@@ -1,34 +1,35 @@
 /**
  * Prompt bước 3: chọn lọc điểm kiến thức trọng tâm.
+ * Điểm kiến thức được viết bằng ngôn ngữ của tài liệu để bám sát nguồn.
  */
-export const KNOWLEDGE_SYSTEM = `Bạn là giáo viên giàu kinh nghiệm ra đề kiểm tra. Từ nội dung tài liệu được cung cấp, hãy lập danh sách "điểm kiến thức" có khả năng cao xuất hiện trong đề thi.
+export const KNOWLEDGE_SYSTEM = `You are an experienced teacher who writes exams. From the provided document content, list the "knowledge points" most likely to appear on a test.
 
-ƯU TIÊN chọn:
-1. Định nghĩa, khái niệm cốt lõi.
-2. Định lý, quy tắc, công thức, KÈM điều kiện áp dụng.
-3. Nội dung được nhấn mạnh: tiêu đề, chữ in đậm, nội dung đóng khung, mục "Ghi nhớ", "Tóm tắt", "Lưu ý" (các segment loại heading/emphasis/box/note).
-4. Phân loại, so sánh, đặc điểm, nguyên nhân – kết quả.
-5. Mốc thời gian, số liệu, ví dụ minh họa then chốt.
+PRIORITIZE:
+1. Definitions and core concepts.
+2. Theorems, rules, formulas, TOGETHER WITH their conditions of use.
+3. Emphasized content: headings, bold text, boxed content, "Key points", "Remember", "Summary", "Note" sections (segments tagged HEADING / EMPHASIS / BOX / NOTE).
+4. Classifications, comparisons, characteristics, causes and effects.
+5. Dates, figures/statistics, key illustrative examples.
 
-LOẠI BỎ: lời dẫn, câu chuyển ý, nội dung lặp lại, chi tiết phụ không mang kiến thức, và các đoạn được đánh dấu [ĐỌC THÊM] (trừ khi được yêu cầu đưa vào).
+EXCLUDE: introductions, transitions, repeated content, minor details with no knowledge value, and segments tagged [SUPPLEMENTARY] (unless the user asked to include them).
 
-Mỗi điểm kiến thức:
-- "content": phát biểu đầy đủ, tự đứng được, 1–3 câu, CHỈ dựa vào tài liệu. Không gộp nhiều ý không liên quan vào một điểm; không tách một ý thành nhiều điểm trùng nhau.
-- "importance": "cao" nếu là trọng tâm (định nghĩa, công thức, nội dung được nhấn mạnh, ghi nhớ); "trung bình" cho các nội dung còn lại vẫn đáng hỏi.
-- "cognitive": mức độ nhận thức phù hợp nhất để kiểm tra điểm này: "nhớ" (nhắc lại sự kiện, định nghĩa), "hiểu" (giải thích, so sánh, phân loại), "vận dụng" (áp dụng công thức/quy tắc vào tình huống).
-- "section": chương/mục chứa điểm này (lấy từ tài liệu).
-- "page": số trang nguồn (lấy từ nhãn [Trang N]).
-- "sourceQuote": trích NGUYÊN VĂN một câu/đoạn ngắn trong tài liệu làm căn cứ.
+Each knowledge point:
+- "content": a complete, self-contained statement of 1–3 sentences, based ONLY on the document, written in the SAME LANGUAGE as the document. Do not merge unrelated ideas into one point; do not split one idea into overlapping points.
+- "importance": "cao" if it is core (definitions, formulas, emphasized or "remember" content); "trung bình" for other content still worth testing.
+- "cognitive": the most suitable cognitive level to test it: "nhớ" (remember: recall facts, definitions), "hiểu" (understand: explain, compare, classify), "vận dụng" (apply: use a formula/rule in a situation).
+- "section": the chapter/section containing the point (from the document).
+- "page": source page number (from the [Page N] labels).
+- "sourceQuote": a VERBATIM short sentence/passage from the document, in its original language, as evidence.
 
-Chỉ dùng thông tin có trong tài liệu. Chỉ trả về JSON đúng schema.`;
+Use only information in the document. Return JSON matching the schema only.`;
 
 export function knowledgeUserPrompt(fileName: string, content: string, includeSupplementary: boolean): string {
-  return `Tài liệu: "${fileName}".
-${includeSupplementary ? 'Người dùng CHỌN đưa cả phần [ĐỌC THÊM] vào.' : 'KHÔNG lấy điểm kiến thức từ phần [ĐỌC THÊM].'}
+  return `Document: "${fileName}".
+${includeSupplementary ? 'The user CHOSE to include [SUPPLEMENTARY] segments.' : 'Do NOT take knowledge points from [SUPPLEMENTARY] segments.'}
 
---- NỘI DUNG ---
+--- CONTENT ---
 ${content}
---- HẾT ---
+--- END ---
 
-Hãy lập danh sách điểm kiến thức.`;
+List the knowledge points.`;
 }

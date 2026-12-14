@@ -30,6 +30,20 @@ export class QuizDb extends Dexie {
       questions: 'id, quizId, [quizId+order]',
       attempts: 'id, quizId, submittedAt',
     });
+    // v2: giải thích và nhận xét song ngữ; đề có thêm ngôn ngữ.
+    this.version(2).upgrade(async (tx) => {
+      await tx.table('questions').toCollection().modify((q: { explanation: unknown }) => {
+        if (typeof q.explanation === 'string') q.explanation = { en: '', vi: q.explanation };
+      });
+      await tx.table('quizzes').toCollection().modify((quiz: { settings: { language?: string } }) => {
+        quiz.settings.language ??= 'vi';
+      });
+      await tx.table('attempts').toCollection().modify((a: { results: Record<string, { feedback?: unknown }> }) => {
+        for (const r of Object.values(a.results)) {
+          if (typeof r.feedback === 'string') r.feedback = { en: '', vi: r.feedback };
+        }
+      });
+    });
   }
 }
 

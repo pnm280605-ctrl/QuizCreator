@@ -6,13 +6,18 @@ import { db } from '../db/db';
 import { COGNITIVE_LEVELS, DIFFICULTY_PRESETS, typeCounts } from '../lib/allocation';
 import { topSection } from '../lib/docText';
 import { errorMessage } from '../lib/errors';
-import type { CognitiveDistribution, Difficulty, QuizMode, QuizSettings } from '../schemas/domain';
+import type { CognitiveDistribution, Difficulty, QuizLanguage, QuizMode, QuizSettings } from '../schemas/domain';
 import { generateQuiz } from '../services/generate';
 
 const MODES: { value: QuizMode; label: string; hint: string }[] = [
   { value: 'tracnghiem', label: 'Trắc nghiệm', hint: 'Chỉ câu nhiều lựa chọn' },
   { value: 'tuluan', label: 'Tự luận', hint: 'Điền khuyết và trả lời ngắn' },
   { value: 'ketHop', label: 'Trắc nghiệm + Tự luận', hint: 'Kết hợp, chỉnh được tỉ lệ' },
+];
+
+const LANGUAGES: { value: QuizLanguage; label: string }[] = [
+  { value: 'en', label: 'English' },
+  { value: 'vi', label: 'Tiếng Việt' },
 ];
 
 const DIFFICULTIES: { value: Difficulty; label: string }[] = [
@@ -44,6 +49,7 @@ export function CreateQuizPage() {
   const inScope = (points ?? []).filter((p) => activeSections.length === 0 || activeSections.includes(topSection(p.section)));
   const max = inScope.length;
 
+  const [language, setLanguage] = useState<QuizLanguage>('en');
   const [mode, setMode] = useState<QuizMode>('tracnghiem');
   const [count, setCount] = useState(10);
   const [mcqPercent, setMcqPercent] = useState(60);
@@ -68,6 +74,7 @@ export function CreateQuizPage() {
     if (tooMany) return setError(`Phạm vi đã chọn chỉ đủ tạo tối đa ${max} câu.`);
     const settings: QuizSettings = {
       mode,
+      language,
       questionCount: count,
       mcqPercent,
       difficulty,
@@ -131,6 +138,21 @@ export function CreateQuizPage() {
           </>
         )}
         <p className="small muted">Có {max} điểm kiến thức được chọn trong phạm vi này → tối đa {max} câu.</p>
+      </div>
+
+      <div className="card">
+        <h2 style={{ marginTop: 0 }}>Ngôn ngữ đề</h2>
+        <div className="row">
+          {LANGUAGES.map((l) => (
+            <label key={l.value} className="row">
+              <input type="radio" name="language" checked={language === l.value} onChange={() => setLanguage(l.value)} />
+              {l.label}
+            </label>
+          ))}
+        </div>
+        <p className="small muted" style={{ marginBottom: 0 }}>
+          Câu hỏi, phương án và đáp án viết bằng ngôn ngữ đã chọn. Phần giải thích luôn có cả tiếng Anh và tiếng Việt.
+        </p>
       </div>
 
       <div className="card">

@@ -45,7 +45,11 @@ export const FORBIDDEN_OPTION_PATTERNS: RegExp[] = [
   /t[aấ]t\s*c[aả]\s*(c[aá]c)?\s*(đ[aá]p\s*[aá]n|ph[uư][oơ]ng\s*[aá]n|[yý])/i,
   /kh[oô]ng\s*c[oó]\s*(đ[aá]p\s*[aá]n|ph[uư][oơ]ng\s*[aá]n)\s*n[aà]o/i,
   /c[aả]\s*[A-D]\s*(,|và)\s*[A-D]/i,
-  /all of the above|none of the above/i,
+  /\b(all|none)\s+of\s+(the\s+)?(above|these|them)\b/i,
+  /\ball\s+the\s+above\b/i,
+  /\bneither\s+[A-D]\s+nor\s+[A-D]\b/i,
+  // Phương án chỉ gồm các chữ cái: "Both A and B", "A and C", "A, B and C are correct"
+  /^\s*(both\s+)?[A-D]\s*(,|and|&|và)\s*[A-D](\s*(,|and|&|và)\s*[A-D])*\s*(are\s+(correct|true)|đều\s+đúng)?\s*\.?\s*$/i,
 ];
 
 export const BLANK_MARKER = '____';
@@ -64,7 +68,8 @@ export const GeneratedQuestionSchema = z
     acceptedAnswers: z.array(z.string()),
     modelAnswer: z.string(),
     keyPoints: z.array(z.string()),
-    explanation: nonEmpty,
+    explanationEn: nonEmpty,
+    explanationVi: nonEmpty,
     sourceQuote: nonEmpty,
     page: z.number().int().min(1),
     check: z.object({
@@ -111,7 +116,8 @@ export const GradingOutputSchema = z.object({
       comment: z.string(),
     }),
   ),
-  feedback: z.string(),
+  feedbackEn: z.string(),
+  feedbackVi: z.string(),
 });
 export type GradingOutput = z.infer<typeof GradingOutputSchema>;
 

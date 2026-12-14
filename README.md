@@ -5,6 +5,7 @@ Web app tĩnh: tải lên PDF hoặc ảnh (sách, slide, vở ghi) → Gemini �
 - Không có máy chủ riêng: trình duyệt gọi thẳng Gemini API bằng key của bạn.
 - Tài liệu, đề thi và bài làm lưu trong **IndexedDB** của trình duyệt.
 - Mỗi câu hỏi có đáp án, giải thích, trích dẫn nguyên văn và nguồn (tên file, số trang).
+- Tài liệu tiếng Anh hoặc tiếng Việt. Chọn **ngôn ngữ đề** (English / Tiếng Việt, mặc định English) khi tạo đề. Phần **giải thích luôn có cả tiếng Anh và tiếng Việt**. Giao diện ứng dụng bằng tiếng Việt.
 
 ## Công nghệ
 
@@ -28,7 +29,7 @@ npm test           # chạy test
 npm run build      # build ra thư mục dist/
 ```
 
-Có sẵn tài liệu mẫu trong `samples/` (`quang-hop.pdf`, `ho-hap.png`) để thử.
+Có sẵn tài liệu mẫu trong `samples/` để thử: tiếng Anh (`photosynthesis.pdf`, `respiration.png`) và tiếng Việt (`quang-hop.pdf`, `ho-hap.png`).
 
 ## Lấy và nhập Gemini API key
 
@@ -70,11 +71,12 @@ Các prompt gửi cho Gemini nằm riêng trong `src/prompts/` để dễ chỉn
 2. **Chọn lọc kiến thức** (`src/services/knowledge.ts`): tạo danh sách điểm kiến thức gồm nội dung, mức quan trọng, mức độ nhận thức, nguồn và trích dẫn. Bạn bỏ chọn hoặc thêm điểm trước khi tạo đề.
 3. **Sinh câu hỏi** (`src/services/generate.ts`):
    - Mỗi câu gắn với một điểm kiến thức. Ưu tiên điểm quan trọng cao và rải đều giữa các chương, không hỏi trùng ý. Số câu tối đa bằng số điểm kiến thức đã chọn.
+   - Câu hỏi, phương án và đáp án viết bằng ngôn ngữ đề đã chọn; trích dẫn giữ nguyên ngôn ngữ của tài liệu; giải thích song ngữ.
    - Gemini trả JSON theo schema cố định, được validate bằng Zod; sai thì sinh lại.
    - Mỗi câu kèm phần tự kiểm tra (có căn cứ? có mơ hồ?). Ứng dụng còn đối chiếu trích dẫn với nội dung đã trích xuất. Câu không đạt bị loại và sinh lại; nếu vẫn thiếu, ứng dụng báo rõ số câu tạo được.
 4. **Chấm điểm** (`src/lib/grading.ts`, `src/services/grade.ts`):
-   - Trắc nghiệm và điền khuyết chấm ngay trên trình duyệt. Điền khuyết so khớp sau khi chuẩn hóa: không phân biệt hoa/thường, có/không dấu, bỏ dấu câu và khoảng trắng thừa.
-   - Trả lời ngắn do Gemini chấm từng ý chính (0 / 0,5 / 1). Mỗi câu tối đa 1 điểm, chia đều cho các ý.
+   - Trắc nghiệm và điền khuyết chấm ngay trên trình duyệt. Điền khuyết so khớp sau khi chuẩn hóa: không phân biệt hoa/thường, có/không dấu, bỏ dấu câu, khoảng trắng thừa và mạo từ tiếng Anh ở đầu ("the mitochondria" = "mitochondria"). Các biến thể như British/American, số ít/số nhiều được Gemini liệt kê sẵn trong danh sách đáp án chấp nhận.
+   - Trả lời ngắn do Gemini chấm từng ý chính (0 / 0,5 / 1). Bài làm bằng tiếng Anh hay tiếng Việt đều được chấp nhận. Nhận xét từng ý theo ngôn ngữ đề; nhận xét chung song ngữ. Mỗi câu tối đa 1 điểm, chia đều cho các ý.
    - Tổng điểm quy về thang 10.
 
 ## Cấu trúc thư mục

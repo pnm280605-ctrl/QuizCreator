@@ -82,6 +82,15 @@ export interface KnowledgePointRecord {
 
 export type QuestionType = 'mcq' | 'fill' | 'short';
 
+/** Ngôn ngữ của đề (câu hỏi, phương án, đáp án). */
+export type QuizLanguage = 'en' | 'vi';
+
+/** Nội dung song ngữ: giải thích, nhận xét luôn có cả tiếng Anh và tiếng Việt. */
+export interface Bilingual {
+  en: string;
+  vi: string;
+}
+
 interface QuestionBase {
   id: string;
   quizId: string;
@@ -90,7 +99,9 @@ interface QuestionBase {
   knowledgePointId: string;
   cognitive: Cognitive;
   source: SourceRef;
-  explanation: string;
+  /** Giải thích đáp án, song ngữ. */
+  explanation: Bilingual;
+  /** Trích nguyên văn từ tài liệu (giữ ngôn ngữ gốc). */
   sourceQuote: string;
 }
 
@@ -128,6 +139,7 @@ export interface CognitiveDistribution {
 
 export interface QuizSettings {
   mode: QuizMode;
+  language: QuizLanguage;
   questionCount: number;
   /** Tỉ lệ % câu trắc nghiệm khi mode = ketHop. */
   mcqPercent: number;
@@ -167,7 +179,8 @@ export interface QuestionResult {
   score: number;
   correct: boolean;
   keyPointScores?: KeyPointScore[];
-  feedback?: string;
+  /** Nhận xét chung cho câu trả lời ngắn, song ngữ. */
+  feedback?: Bilingual;
   /** Lỗi khi chấm (ví dụ không gọi được API để chấm câu tự luận). */
   gradingError?: string;
 }

@@ -18,7 +18,8 @@ const okMcq = {
   acceptedAnswers: [],
   modelAnswer: '',
   keyPoints: [],
-  explanation: 'Theo tài liệu, lục lạp là nơi diễn ra quang hợp.',
+  explanationEn: 'According to the document, chloroplasts carry out photosynthesis.',
+  explanationVi: 'Theo tài liệu, lục lạp là nơi diễn ra quang hợp.',
   sourceQuote: 'Lục lạp là bào quan thực hiện chức năng quang hợp.',
   page: 3,
   check: { grounded: true, unambiguous: true, note: '' },
@@ -42,9 +43,9 @@ describe('parseAndValidate', () => {
     expect(r).toMatchObject({ ok: false });
   });
   it('báo lỗi thiếu trường', () => {
-    const r = parseAndValidate(JSON.stringify({ questions: [{ ...okMcq, explanation: undefined }] }), GenerationOutputSchema);
+    const r = parseAndValidate(JSON.stringify({ questions: [{ ...okMcq, explanationVi: undefined }] }), GenerationOutputSchema);
     expect(r.ok).toBe(false);
-    if (!r.ok) expect(r.error).toContain('explanation');
+    if (!r.ok) expect(r.error).toContain('explanationVi');
   });
   it('báo lỗi sai kiểu enum', () => {
     const r = parseAndValidate(
@@ -65,6 +66,13 @@ describe('ràng buộc riêng từng dạng câu hỏi', () => {
     expect(check({ ...okMcq, options: ['a', 'b', 'c', 'Cả A, B và C'] })).toBe(false);
     expect(check({ ...okMcq, options: ['a', 'b', 'c', 'Không có đáp án nào đúng'] })).toBe(false);
   });
+  it('cấm phương án gộp kiểu tiếng Anh', () => {
+    for (const bad of ['All of the above', 'None of the above', 'all of these', 'Both A and B', 'A and C', 'A, B and C are correct', 'Neither A nor B'])
+      expect(check({ ...okMcq, options: ['Mitochondria', 'Ribosome', 'Nucleus', bad] }), bad).toBe(false);
+  });
+  it('không chặn nhầm phương án hợp lệ có chữ A/B', () => {
+    expect(check({ ...okMcq, options: ['Vitamin A and B12', 'Type A blood', 'Plan B', 'Chlorophyll a'] })).toBe(true);
+  });
   it('điền khuyết phải có đúng một chỗ trống', () => {
     const fill = { ...okMcq, type: 'fill', options: [], correctIndex: -1, acceptedAnswers: ['lục lạp'] };
     expect(check({ ...fill, question: 'Quang hợp diễn ra ở ____.' })).toBe(true);
@@ -82,7 +90,7 @@ describe('ràng buộc riêng từng dạng câu hỏi', () => {
 
 describe('schema chấm điểm và trích xuất', () => {
   it('điểm ý chính chỉ nhận 0, 0.5, 1', () => {
-    const mk = (score: number) => ({ keyPoints: [{ keyPoint: 'a', score, comment: '' }], feedback: '' });
+    const mk = (score: number) => ({ keyPoints: [{ keyPoint: 'a', score, comment: '' }], feedbackEn: '', feedbackVi: '' });
     expect(GradingOutputSchema.safeParse(mk(0.5)).success).toBe(true);
     expect(GradingOutputSchema.safeParse(mk(0.7)).success).toBe(false);
   });

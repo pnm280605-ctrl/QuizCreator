@@ -1,13 +1,13 @@
 import type { SegmentRecord, SegmentType } from '../schemas/domain';
 
 const TYPE_TAG: Partial<Record<SegmentType, string>> = {
-  heading: 'TIÊU ĐỀ',
-  emphasis: 'NHẤN MẠNH',
-  box: 'KHUNG/GHI NHỚ',
-  note: 'LƯU Ý',
-  table: 'BẢNG',
-  formula: 'CÔNG THỨC',
-  example: 'VÍ DỤ',
+  heading: 'HEADING',
+  emphasis: 'EMPHASIS',
+  box: 'BOX',
+  note: 'NOTE',
+  table: 'TABLE',
+  formula: 'FORMULA',
+  example: 'EXAMPLE',
 };
 
 /** Định dạng các đoạn thành văn bản có nhãn trang / mục / loại để gửi cho model. */
@@ -18,14 +18,14 @@ export function segmentsToText(segments: SegmentRecord[], fileName?: string): st
   let lastSection = '';
   for (const s of segments) {
     if (s.page !== lastPage) {
-      lines.push(`\n[Trang ${s.page}]`);
+      lines.push(`\n[Page ${s.page}]`);
       lastPage = s.page;
     }
     if (s.section && s.section !== lastSection) {
-      lines.push(`[Mục: ${s.section}]`);
+      lines.push(`[Section: ${s.section}]`);
       lastSection = s.section;
     }
-    const tags = [TYPE_TAG[s.type], s.isSupplementary ? 'ĐỌC THÊM' : undefined].filter(Boolean);
+    const tags = [TYPE_TAG[s.type], s.isSupplementary ? 'SUPPLEMENTARY' : undefined].filter(Boolean);
     lines.push(tags.length ? `[${tags.join(', ')}] ${s.content}` : s.content);
   }
   return lines.join('\n');

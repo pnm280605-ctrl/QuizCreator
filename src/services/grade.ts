@@ -1,24 +1,32 @@
 import { db, newId } from '../db/db';
 import { errorMessage } from '../lib/errors';
 import { gradeAuto, isBlank, shortScoreFromKeyPoints, totalOnTen } from '../lib/grading';
-import { gradeUserPrompt, GRADE_SYSTEM } from '../prompts/grade';
+import { gradeSystem, gradeUserPrompt } from '../prompts/grade';
 import { GradingOutputSchema } from '../schemas/ai';
-import type { AnswerValue, AttemptRecord, Question, QuestionResult, ShortQuestion } from '../schemas/domain';
+import type { AnswerValue, AttemptRecord, Question, QuestionResult, QuizLanguage, ShortQuestion } from '../schemas/domain';
 import { generateJson } from './gemini';
 
 /** Chấm câu tự luận ngắn bằng Gemini. Câu bỏ trống được 0 điểm, không gọi API. */
-export async function gradeShort(q: ShortQuestion, answer: AnswerValue | undefined): Promise<QuestionResult> {
+export async function gradeShort(
+  q: ShortQuestion,
+  answer: AnswerValue | undefined,
+  language: QuizLanguage,
+): Promise<QuestionResult> {
   if (isBlank(answer) || answer?.type !== 'short') {
     return {
       questionId: q.id,
       score: 0,
       correct: false,
-      keyPointScores: q.keyPoints.map((k) => ({ keyPoint: k, score: 0, comment: 'Chưa trả lời.' })),
-      feedback: 'Bạn chưa trả lời câu này.',
+      keyPointScores: q.keyPoints.map((k) => ({
+        keyPoint: k,
+        score: 0,
+        comment: language === 'en' ? 'Not answered.' : 'Chưa trả lời.',
+      })),
+      feedback: { en: 'You did not answer this question.', vi: 'Bạn chưa trả lời câu này.' },
     };
   }
   const out = await generateJson({
-    system: GRADE_SYSTEM,
+    system: gradeSystem(language),
     parts: [{ text: gradeUserPrompt(q.question, q.modelAnswer, q.keyPoints, answer.text) }],
     schema: GradingOutputSchema,
     extraCheck: (d) => (d.keyPoints.length === q.keyPoints.length ? null : `Phải chấm đủ ${q.keyPoints.length} ý chính.`),
@@ -29,13 +37,14 @@ export async function gradeShort(q: ShortQuestion, answer: AnswerValue | undefin
     comment: out.keyPoints[i]?.comment ?? '',
   }));
   const score = shortScoreFromKeyPoints(keyPointScores, q.keyPoints.length);
-  return { questionId: q.id, score, correct: score >= 1, keyPointScores, feedback: out.feedback };
+  return { questionId: q.id, score, correct: score >= 1, keyPointScores, feedback: { en: out.feedbackEn, vi: out.feedbackVi } };
 }
 
 /** Chấm cả bài: tự động trên trình duyệt, câu tự luận ngắn gọi Gemini. */
 export async function gradeAttempt(
   questions: Question[],
   answers: Record<string, AnswerValue>,
+  language: QuizLanguage,
   onProgress: (msg: string) => void,
 ): Promise<Record<string, QuestionResult>> {
   const results: Record<string, QuestionResult> = {};
@@ -47,7 +56,7 @@ export async function gradeAttempt(
   for (const [i, q] of shorts.entries()) {
     onProgress(`Đang chấm câu tự luận ${i + 1}/${shorts.length}…`);
     try {
-      results[q.id] = await gradeShort(q, answers[q.id]);
+      results[q.id] = await gradeShort(q, answers[q.id], language);
     } catch (e) {
       results[q.id] = { questionId: q.id, score: 0, correct: false, gradingError: errorMessage(e) };
     }
@@ -78,12 +87,16 @@ export async function saveAttempt(
 }
 
 /** Chấm lại các câu tự luận bị lỗi khi chấm (ví dụ do mất mạng). */
-export async function regradeFailed(attempt: AttemptRecord, questions: Question[]): Promise<AttemptRecord> {
+export async function regradeFailed(
+  attempt: AttemptRecord,
+  questions: Question[],
+  language: QuizLanguage,
+): Promise<AttemptRecord> {
   const results = { ...attempt.results };
   for (const q of questions) {
     if (q.type === 'short' && results[q.id]?.gradingError) {
       try {
-        results[q.id] = await gradeShort(q, attempt.answers[q.id]);
+        results[q.id] = await gradeShort(q, attempt.answers[q.id], language);
       } catch (e) {
         results[q.id] = { questionId: q.id, score: 0, correct: false, gradingError: errorMessage(e) };
       }

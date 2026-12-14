@@ -1,17 +1,17 @@
 import { useLiveQuery } from 'dexie-react-hooks';
 import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ErrorBox, sourceLabel } from '../components/common';
+import { BilingualText, ErrorBox, sourceLabel } from '../components/common';
 import { LETTERS, renderBlank, TYPE_LABEL } from '../components/QuestionView';
 import { db } from '../db/db';
 import { errorMessage } from '../lib/errors';
-import type { AnswerValue, Question, QuestionResult } from '../schemas/domain';
+import type { AnswerValue, Question, QuestionResult, QuizLanguage } from '../schemas/domain';
 import { regradeFailed } from '../services/grade';
 
 export function ResultPage() {
   const { id = '' } = useParams();
-  const attempt = useLiveQuery(() => db.attempts.get(id), [id]);
-  const quiz = useLiveQuery(() => (attempt ? db.quizzes.get(attempt.quizId) : undefined), [attempt?.quizId]);
+  const attempt = useLiveQuery(async () => (await db.attempts.get(id)) ?? null, [id]);
+  const quiz = useLiveQuery(async () => (attempt ? ((await db.quizzes.get(attempt.quizId)) ?? null) : undefined), [attempt?.quizId]);
   const questions = useLiveQuery(
     () => (attempt ? db.questions.where('quizId').equals(attempt.quizId).sortBy('order') : []),
     [attempt?.quizId],
@@ -19,15 +19,16 @@ export function ResultPage() {
   const [busy, setBusy] = useState(false);
   const [error, setError] = useState<string | null>(null);
 
-  if (attempt === undefined || !questions) return <p>Đang tải…</p>;
-  if (!attempt) return <p>Không tìm thấy bài làm.</p>;
+  if (attempt === null || (attempt && quiz === null)) return <p>Không tìm thấy bài làm.</p>;
+  if (!attempt || !quiz || !questions) return <p>Đang tải…</p>;
+  const language = quiz.settings.language;
 
   const failed = questions.filter((q) => attempt.results[q.id]?.gradingError);
   const correct = questions.filter((q) => (attempt.results[q.id]?.score ?? 0) >= 1).length;
 
   return (
     <>
-      <h1>Kết quả: {quiz?.title}</h1>
+      <h1>Kết quả: {quiz.title}</h1>
       <div className="card row">
         <div>
           <div className="score-big" data-testid="score">{attempt.total.toLocaleString('vi-VN')}/10</div>
@@ -49,7 +50,7 @@ export function ResultPage() {
               setBusy(true);
               setError(null);
               try {
-                await regradeFailed(attempt, questions);
+                await regradeFailed(attempt, questions, language);
               } catch (e) {
                 setError(errorMessage(e));
               } finally {
@@ -63,17 +64,36 @@ export function ResultPage() {
       )}
       <ErrorBox error={error} />
       {questions.map((q, i) => (
-        <ReviewItem key={q.id} q={q} index={i} answer={attempt.answers[q.id]} result={attempt.results[q.id]} />
+        <ReviewItem
+          key={q.id}
+          q={q}
+          index={i}
+          answer={attempt.answers[q.id]}
+          result={attempt.results[q.id]}
+          language={language}
+        />
       ))}
     </>
   );
 }
 
-function ReviewItem({ q, index, answer, result }: { q: Question; index: number; answer?: AnswerValue; result?: QuestionResult }) {
+function ReviewItem({
+  q,
+  index,
+  answer,
+  result,
+  language,
+}: {
+  q: Question;
+  index: number;
+  answer?: AnswerValue;
+  result?: QuestionResult;
+  language: QuizLanguage;
+}) {
   const score = result?.score ?? 0;
   const status = score >= 1 ? 'ok' : score > 0 ? '' : 'bad';
   return (
-    <div className="card" data-testid="review-item">
+    <div className="card" data-testid="review-item" lang={language}>
       <div className="row small">
         <span className="muted">Câu {index + 1} · {TYPE_LABEL[q.type]} · {q.cognitive}</span>
         <span className="spacer" />
@@ -130,11 +150,11 @@ function ReviewItem({ q, index, answer, result }: { q: Question; index: number; 
               })}
             </tbody>
           </table>
-          {result?.feedback && <p className="small"><strong>Nhận xét:</strong> {result.feedback}</p>}
+          {result?.feedback && <BilingualText label="Nhận xét" value={result.feedback} first={language} />}
         </>
       )}
 
-      <p className="small" style={{ marginBottom: '0.3rem' }}><strong>Giải thích:</strong> {q.explanation}</p>
+      <BilingualText label="Giải thích" value={q.explanation} first={language} />
       <div className="quote small">“{q.sourceQuote}”</div>
       <div className="small muted" style={{ marginTop: '0.3rem' }}>Nguồn: {sourceLabel(q.source)}</div>
     </div>

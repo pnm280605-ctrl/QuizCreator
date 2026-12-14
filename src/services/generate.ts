@@ -4,7 +4,7 @@ import { planSlots, type Slot } from '../lib/allocation';
 import { segmentsToText, topSection } from '../lib/docText';
 import { AppError } from '../lib/errors';
 import { normalizeLoose } from '../lib/normalize';
-import { generateUserPrompt, GENERATE_SYSTEM, type SlotSpec } from '../prompts/generate';
+import { generateSystem, generateUserPrompt, type SlotSpec } from '../prompts/generate';
 import { GenerationOutputSchema, type GeneratedQuestion } from '../schemas/ai';
 import type {
   DocumentRecord,
@@ -115,7 +115,7 @@ export async function generateQuiz(
         page: s.point.page,
       }));
       const out = await generateJson({
-        system: GENERATE_SYSTEM,
+        system: generateSystem(settings.language),
         parts: [{ text: generateUserPrompt(docText, specs, accepted.map((a) => questionStem(a.q))) }],
         schema: GenerationOutputSchema,
         onProgress: (m) => onProgress(m, fraction),
@@ -215,7 +215,7 @@ function toQuestion(
       page: Math.min(pageCount, Math.max(1, q.page)),
       kind: doc?.kind ?? 'pdf',
     },
-    explanation: q.explanation.trim(),
+    explanation: { en: q.explanationEn.trim(), vi: q.explanationVi.trim() },
     sourceQuote: q.sourceQuote.trim(),
   };
   if (q.type === 'mcq') {

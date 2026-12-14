@@ -1,5 +1,5 @@
 import { BLANK_MARKER } from '../schemas/ai';
-import type { AnswerValue, Question } from '../schemas/domain';
+import type { AnswerValue, Question, QuizLanguage } from '../schemas/domain';
 
 export const LETTERS = ['A', 'B', 'C', 'D'];
 
@@ -15,14 +15,16 @@ export function QuestionInput({
   index,
   value,
   onChange,
+  language,
 }: {
   q: Question;
   index: number;
   value: AnswerValue | undefined;
   onChange: (v: AnswerValue) => void;
+  language: QuizLanguage;
 }) {
   return (
-    <div className="card" data-testid="question">
+    <div className="card" data-testid="question" lang={language}>
       <div className="small muted">
         Câu {index + 1} · {TYPE_LABEL[q.type]} · {q.cognitive}
       </div>

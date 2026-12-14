@@ -43,3 +43,20 @@ describe('bỏ ký hiệu Markdown', () => {
   });
   it('đáp án điền khuyết có ký hiệu Markdown vẫn khớp', () => expect(matchesAnswer('**ti thể**', ['ti thể'])).toBe(true));
 });
+
+describe('đáp án tiếng Anh', () => {
+  const accepted = ['mitochondria', 'mitochondrion'];
+  it('không phân biệt hoa/thường', () => expect(matchesAnswer('MITOCHONDRIA', accepted)).toBe(true));
+  it('bỏ mạo từ ở đầu', () => {
+    expect(matchesAnswer('the mitochondria', accepted)).toBe(true);
+    expect(matchesAnswer('A mitochondrion', accepted)).toBe(true);
+    expect(matchesAnswer('the cell membrane', ['cell membrane'])).toBe(true);
+  });
+  it('giữ chữ "a" khi nó là đáp án duy nhất', () => {
+    expect(matchesAnswer('a', ['a'])).toBe(true);
+    expect(matchesAnswer('Chlorophyll a', ['chlorophyll a'])).toBe(true);
+  });
+  it('gạch nối và khoảng trắng tương đương', () => expect(matchesAnswer('light-dependent', ['light dependent'])).toBe(true));
+  it('dấu nháy cong và thẳng tương đương', () => expect(matchesAnswer('Newton’s first law', ["Newton's first law"])).toBe(true));
+  it('từ khác thì sai', () => expect(matchesAnswer('ribosome', accepted)).toBe(false));
+});

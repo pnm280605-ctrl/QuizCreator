@@ -1,7 +1,7 @@
 import { Fragment, type ReactNode } from 'react';
 import { Link } from 'react-router-dom';
 import { getApiKey } from '../lib/apiKey';
-import type { Cognitive, Importance, SourceRef } from '../schemas/domain';
+import type { Bilingual, Cognitive, Importance, QuizLanguage, SourceRef } from '../schemas/domain';
 
 export function ErrorBox({ error }: { error: string | null | undefined }) {
   if (!error) return null;
@@ -45,6 +45,24 @@ export function ApiKeyNotice(): ReactNode {
   return (
     <div className="alert warn">
       Chưa có Gemini API key. <Link to="/cai-dat">Vào Cài đặt để nhập key</Link> trước khi xử lý tài liệu.
+    </div>
+  );
+}
+
+/** Hiển thị nội dung song ngữ: ngôn ngữ của đề trước, ngôn ngữ còn lại sau. */
+export function BilingualText({ label, value, first }: { label: string; value: Bilingual; first: QuizLanguage }) {
+  const order: QuizLanguage[] = first === 'en' ? ['en', 'vi'] : ['vi', 'en'];
+  const lines = order.filter((l) => value[l]?.trim());
+  if (lines.length === 0) return null;
+  return (
+    <div className="small" style={{ marginBottom: '0.3rem' }}>
+      <strong>{label}:</strong>
+      {lines.map((l) => (
+        <div key={l} lang={l} className="row" style={{ alignItems: 'baseline', flexWrap: 'nowrap' }}>
+          <span className="badge">{l === 'en' ? 'EN' : 'VI'}</span>
+          <span>{value[l]}</span>
+        </div>
+      ))}
     </div>
   );
 }

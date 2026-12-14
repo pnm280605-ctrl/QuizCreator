@@ -12,7 +12,7 @@ import { gradeAttempt, saveAttempt } from '../services/grade';
 export function TakeQuizPage() {
   const { id = '' } = useParams();
   const navigate = useNavigate();
-  const quiz = useLiveQuery(() => db.quizzes.get(id), [id]);
+  const quiz = useLiveQuery(async () => (await db.quizzes.get(id)) ?? null, [id]);
   const questions = useLiveQuery(() => db.questions.where('quizId').equals(id).sortBy('order'), [id]);
   const [view, setView] = useState<'all' | 'one'>('all');
   const [current, setCurrent] = useState(0);
@@ -28,12 +28,12 @@ export function TakeQuizPage() {
   const remaining = deadline ? Math.max(0, Math.round((deadline - now) / 1000)) : null;
 
   const submit = useCallback(async () => {
-    if (!questions || submittedRef.current) return;
+    if (!questions || !quiz || submittedRef.current) return;
     submittedRef.current = true;
     setSubmitting(true);
     setError(null);
     try {
-      const results = await gradeAttempt(questions, answers, setProgress);
+      const results = await gradeAttempt(questions, answers, quiz!.settings.language, setProgress);
       const attempt = await saveAttempt(id, questions, answers, results, startedAt);
       navigate(`/ket-qua/${attempt.id}`);
     } catch (e) {
@@ -41,7 +41,7 @@ export function TakeQuizPage() {
       setError(errorMessage(e));
       setSubmitting(false);
     }
-  }, [questions, answers, id, startedAt, navigate]);
+  }, [questions, answers, quiz, id, startedAt, navigate]);
 
   useEffect(() => {
     if (!deadline) return;
@@ -94,7 +94,14 @@ export function TakeQuizPage() {
 
       {view === 'all' &&
         questions.map((qq, i) => (
-          <QuestionInput key={qq.id} q={qq} index={i} value={answers[qq.id]} onChange={(v) => setAnswer(qq.id, v)} />
+          <QuestionInput
+            key={qq.id}
+            q={qq}
+            index={i}
+            value={answers[qq.id]}
+            onChange={(v) => setAnswer(qq.id, v)}
+            language={quiz.settings.language}
+          />
         ))}
 
       {view === 'one' && q && (
@@ -110,7 +117,13 @@ export function TakeQuizPage() {
               </button>
             ))}
           </div>
-          <QuestionInput q={q} index={current} value={answers[q.id]} onChange={(v) => setAnswer(q.id, v)} />
+          <QuestionInput
+            q={q}
+            index={current}
+            value={answers[q.id]}
+            onChange={(v) => setAnswer(q.id, v)}
+            language={quiz.settings.language}
+          />
           <div className="row">
             <button disabled={current === 0} onClick={() => setCurrent((c) => c - 1)}>← Câu trước</button>
             <span className="spacer" />

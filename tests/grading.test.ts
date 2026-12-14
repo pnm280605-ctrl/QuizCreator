@@ -8,7 +8,7 @@ const base = {
   knowledgePointId: 'k',
   cognitive: 'nhớ' as const,
   source: { documentId: 'd', fileName: 'a.pdf', page: 1, kind: 'pdf' as const },
-  explanation: '',
+  explanation: { en: '', vi: '' },
   sourceQuote: '',
 };
 const mcq: McqQuestion = { ...base, id: 'm1', type: 'mcq', question: '?', options: ['a', 'b', 'c', 'd'], correctIndex: 2 };
