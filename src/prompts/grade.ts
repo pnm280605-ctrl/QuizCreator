@@ -1,8 +1,12 @@
 /**
- * Prompt bước 5: chấm câu trả lời ngắn.
+ * Prompt chấm câu trả lời ngắn.
  */
 import type { QuizLanguage } from '../schemas/domain';
-import { LANGUAGE_NAME } from './generate';
+
+const LANGUAGE_NAME: Record<QuizLanguage, string> = {
+  en: 'English',
+  vi: 'Vietnamese (tiếng Việt)',
+};
 
 export function gradeSystem(language: QuizLanguage): string {
   return `You are a fair teacher grading a student's short answer by comparing it with the model answer and the list of key points.

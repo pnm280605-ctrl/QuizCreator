@@ -29,6 +29,9 @@ export function SettingsPage() {
         <div className="alert warn">
           ⚠️ Key được lưu trên trình duyệt này (localStorage). Không dùng trên máy công cộng; dùng xong hãy bấm "Xóa key".
         </div>
+        <p className="small">
+          Key chỉ dùng để Gemini chấm câu trả lời ngắn. Không có key vẫn làm bài bình thường và tự chấm câu trả lời ngắn theo ý chính.
+        </p>
         <p className="small muted">
           Lấy key miễn phí tại <a href="https://aistudio.google.com/apikey" target="_blank" rel="noreferrer">Google AI Studio</a>.
           Key chỉ được gửi thẳng từ trình duyệt tới máy chủ Gemini của Google, không đi qua máy chủ nào khác.
@@ -52,7 +55,7 @@ export function SettingsPage() {
         {msg && <div className="alert ok">{msg}</div>}
       </div>
       <div className="card small muted">
-        Model đang dùng: <code>{CONFIG.model}</code> (đổi trong <code>src/config.ts</code>). Mọi tài liệu, đề thi và
+        Model đang dùng: <code>{CONFIG.model}</code> (đổi trong <code>src/config.ts</code>). Mọi đề thi và
         bài làm được lưu cục bộ trong IndexedDB của trình duyệt này.
       </div>
     </>

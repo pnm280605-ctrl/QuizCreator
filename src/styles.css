@@ -123,6 +123,9 @@ ul.plain { list-style: none; padding: 0; margin: 0; }
 .qnav { display: flex; gap: 0.3rem; flex-wrap: wrap; }
 .qnav button { min-width: 2.2rem; padding: 0.25rem; }
 .qnav button.answered { background: var(--primary-weak); }
+.qnav button.right { background: var(--ok-weak); border-color: var(--ok); }
+.qnav button.wrong { background: var(--bad-weak); border-color: var(--bad); }
+.qnav button.partial { background: var(--warn-weak, #fff4d6); }
 .qnav button.current { border-color: var(--primary); font-weight: 700; }
 .timer { font-variant-numeric: tabular-nums; font-weight: 700; }
 .timer.low { color: var(--bad); }

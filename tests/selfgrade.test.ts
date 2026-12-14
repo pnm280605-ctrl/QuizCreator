@@ -12,7 +12,7 @@ vi.mock('../src/services/gemini', () => ({
     return impl();
   },
 }));
-const { applySelfGrade, gradeAttempt } = await import('../src/services/grade');
+const { applySelfGrade, gradeAttempt, selfGradeResult } = await import('../src/services/grade');
 
 const base = {
   quizId: 'z', knowledgePointId: '', cognitive: 'hiểu' as const, explanation: { en: 'e', vi: 'v' }, sourceQuote: '',
@@ -65,5 +65,17 @@ describe('chấm bài khi Gemini lỗi', () => {
     const res = await gradeAttempt(qs, answers, 'en', () => {});
     expect(res.s1!.gradingError).toBe('Mất mạng');
     expect(res.s2!.score).toBe(1);
+  });
+
+  it('câu đã tự chấm lúc làm bài thì không gọi Gemini', async () => {
+    impl = async () => {
+      throw new AppError('RATE_LIMIT', 'Hết hạn mức', { retryable: true });
+    };
+    const s1 = short('s1', 1);
+    const answers = { m: { type: 'mcq' as const, selectedIndex: 0 }, s1: { type: 'short' as const, text: 'x' } };
+    const res = await gradeAttempt([mcq, s1], answers, 'en', () => {}, { s1: selfGradeResult(s1, [1, 1]) });
+    expect(calls).toBe(0);
+    expect(res.m!.score).toBe(1);
+    expect(res.s1).toMatchObject({ score: 1, selfGraded: true });
   });
 });

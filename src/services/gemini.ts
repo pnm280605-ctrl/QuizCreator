@@ -3,7 +3,6 @@ import type { z } from 'zod';
 import { CONFIG } from '../config';
 import { getApiKey } from '../lib/apiKey';
 import { AppError } from '../lib/errors';
-import { uint8ToBase64 } from '../lib/base64';
 import { parseAndValidate } from '../lib/json';
 import { toResponseSchema } from '../schemas/ai';
 
@@ -172,9 +171,4 @@ function sleep(ms: number, signal?: AbortSignal): Promise<void> {
       reject(new AppError('CANCELLED', 'Đã hủy.'));
     });
   });
-}
-
-/** Chuyển Blob sang base64 (không có tiền tố data:). */
-export async function blobToBase64(blob: Blob): Promise<string> {
-  return uint8ToBase64(new Uint8Array(await blob.arrayBuffer()));
 }

@@ -50,15 +50,22 @@ export async function gradeShort(
 
 const FATAL_CODES = new Set(['NO_API_KEY', 'INVALID_API_KEY', 'PERMISSION', 'RATE_LIMIT']);
 
-/** Chấm cả bài: tự động trên trình duyệt, câu tự luận ngắn gọi Gemini. */
+/**
+ * Chấm cả bài: trắc nghiệm, điền khuyết chấm trên trình duyệt; câu trả lời ngắn
+ * dùng điểm tự chấm trong lúc làm bài (`selfGraded`) nếu có, còn lại gọi Gemini.
+ */
 export async function gradeAttempt(
   questions: Question[],
   answers: Record<string, AnswerValue>,
   language: QuizLanguage,
   onProgress: (msg: string) => void,
+  selfGraded: Record<string, QuestionResult> = {},
 ): Promise<Record<string, QuestionResult>> {
   const results: Record<string, QuestionResult> = {};
-  const shorts = questions.filter((q): q is ShortQuestion => q.type === 'short');
+  const shorts = questions.filter((q): q is ShortQuestion => q.type === 'short' && !selfGraded[q.id]);
+  for (const q of questions) {
+    if (q.type === 'short' && selfGraded[q.id]) results[q.id] = selfGraded[q.id]!;
+  }
   for (const q of questions) {
     const r = gradeAuto(q, answers[q.id]);
     if (r) results[q.id] = r;
@@ -90,6 +97,7 @@ export async function saveAttempt(
   startedAt: number,
 ): Promise<AttemptRecord> {
   const submittedAt = Date.now();
+  // Không tính thời gian làm bài.
   const attempt: AttemptRecord = {
     id: newId(),
     quizId,
@@ -98,7 +106,7 @@ export async function saveAttempt(
     total: totalOnTen(Object.values(results), questions.length),
     startedAt,
     submittedAt,
-    durationSeconds: Math.round((submittedAt - startedAt) / 1000),
+    durationSeconds: null,
   };
   await db.attempts.add(attempt);
   return attempt;
@@ -135,17 +143,19 @@ export function applySelfGrade(
   question: ShortQuestion,
   scores: number[],
 ): AttemptRecord {
+  const results = { ...attempt.results, [question.id]: selfGradeResult(question, scores) };
+  return { ...attempt, results, total: totalOnTen(Object.values(results), questions.length) };
+}
+
+/** Kết quả một câu trả lời ngắn do người làm bài tự chấm; điểm mỗi ý ngoài {0, 0.5, 1} tính là 0. */
+export function selfGradeResult(question: ShortQuestion, scores: readonly number[]): QuestionResult {
   const keyPointScores: KeyPointScore[] = question.keyPoints.map((k, i) => ({
     keyPoint: k,
     score: [0, 0.5, 1].includes(scores[i] ?? -1) ? scores[i]! : 0,
     comment: 'Tự chấm',
   }));
   const score = shortScoreFromKeyPoints(keyPointScores, question.keyPoints.length);
-  const results = {
-    ...attempt.results,
-    [question.id]: { questionId: question.id, score, correct: score >= 1, keyPointScores, selfGraded: true },
-  };
-  return { ...attempt, results, total: totalOnTen(Object.values(results), questions.length) };
+  return { questionId: question.id, score, correct: score >= 1, keyPointScores, selfGraded: true };
 }
 
 export async function saveSelfGrade(

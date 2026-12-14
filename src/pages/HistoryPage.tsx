@@ -61,9 +61,9 @@ export function HistoryPage() {
   if (!quizzes || !attempts) return <p>Đang tải…</p>;
   return (
     <>
-      <h1>Lịch sử</h1>
+      <h1>Đề thi</h1>
       <ImportQuiz />
-      {quizzes.length === 0 && <p className="muted">Chưa có đề nào. <Link to="/tao-de">Tạo đề</Link></p>}
+      {quizzes.length === 0 && <p className="muted">Chưa có đề nào. Bấm "Chọn file đề…" để nhập file đề .json.</p>}
       {quizzes.map((quiz) => {
         const list = attempts.filter((a) => a.quizId === quiz.id).sort((a, b) => (b.submittedAt ?? 0) - (a.submittedAt ?? 0));
         return (
