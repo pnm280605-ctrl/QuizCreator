@@ -75,7 +75,7 @@ input[type='text'], input[type='password'], input[type='number'], textarea, sele
 }
 textarea { width: 100%; min-height: 5rem; }
 label.field { display: flex; flex-direction: column; gap: 0.25rem; margin-bottom: 0.75rem; }
-.alert { border-radius: 8px; padding: 0.6rem 0.8rem; margin: 0.5rem 0; }
+.alert { border-radius: 8px; padding: 0.6rem 0.8rem; margin: 0.5rem 0; white-space: pre-line; }
 .alert.error { background: var(--bad-weak); color: var(--bad); }
 .alert.warn { background: var(--warn-weak); color: var(--warn); }
 .alert.ok { background: var(--ok-weak); color: var(--ok); }

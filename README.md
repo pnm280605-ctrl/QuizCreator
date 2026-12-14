@@ -80,6 +80,34 @@ Các prompt gửi cho Gemini nằm riêng trong `src/prompts/` để dễ chỉn
    - Trả lời ngắn do Gemini chấm từng ý chính (0 / 0,5 / 1). Bài làm bằng tiếng Anh hay tiếng Việt đều được chấp nhận. Nhận xét từng ý theo ngôn ngữ đề; nhận xét chung song ngữ. Mỗi câu tối đa 1 điểm, chia đều cho các ý.
    - Tổng điểm quy về thang 10.
 
+## Nhập đề soạn sẵn (không cần API key)
+
+Ở trang **Lịch sử**, bấm **Chọn file đề…** để nạp một đề soạn sẵn ở dạng JSON. Bước này không gọi Gemini, nên dùng được cả khi hết hạn mức. Trắc nghiệm và điền khuyết vẫn chấm ngay trên trình duyệt; riêng câu trả lời ngắn vẫn cần key để chấm. File được kiểm tra bằng Zod (`src/services/importQuiz.ts`); nếu sai định dạng, ứng dụng báo câu nào sai và sai ở đâu.
+
+```json
+{
+  "format": "quizcreator-quiz",
+  "version": 1,
+  "title": "Tên đề",
+  "language": "en",
+  "timerMinutes": 60,
+  "questions": [
+    {
+      "type": "mcq",
+      "question": "…?",
+      "options": ["A", "B", "C", "D"],
+      "correctIndex": 0,
+      "explanation": { "en": "…", "vi": "…" },
+      "source": { "fileName": "Ch11.pdf", "page": 4 },
+      "sourceQuote": "trích nguyên văn",
+      "cognitive": "nhớ"
+    },
+    { "type": "fill", "text": "Câu có một chỗ trống ____.", "acceptedAnswers": ["đáp án"], "explanation": { "en": "…", "vi": "…" }, "source": { "fileName": "Ch11.pdf", "page": 5 } },
+    { "type": "short", "question": "…?", "modelAnswer": "…", "keyPoints": ["ý 1", "ý 2"], "explanation": { "en": "…", "vi": "…" }, "source": { "fileName": "Ch11.pdf", "page": 6 } }
+  ]
+}
+```
+
 ## Cấu trúc thư mục
 
 ```
