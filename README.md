@@ -1,0 +1,93 @@
+# QuizCreator – Tạo đề thi từ tài liệu bài học
+
+Web app tĩnh: tải lên PDF hoặc ảnh (sách, slide, vở ghi) → Gemini đọc nội dung → chọn lọc **điểm kiến thức trọng tâm** → sinh đề **trắc nghiệm / tự luận / kết hợp** bám sát tài liệu → làm bài và chấm điểm ngay trên web.
+
+- Không có máy chủ riêng: trình duyệt gọi thẳng Gemini API bằng key của bạn.
+- Tài liệu, đề thi và bài làm lưu trong **IndexedDB** của trình duyệt.
+- Mỗi câu hỏi có đáp án, giải thích, trích dẫn nguyên văn và nguồn (tên file, số trang).
+
+## Công nghệ
+
+| Thành phần | Lựa chọn |
+|---|---|
+| Build | Vite + TypeScript + React (site tĩnh) |
+| AI | Gemini API qua SDK chính thức `@google/genai` |
+| Validate JSON | Zod (dùng chung làm schema gửi cho Gemini) |
+| Lưu trữ | Dexie (IndexedDB) |
+| Chia nhỏ PDF | pdf-lib |
+| Test | Vitest |
+
+## Chạy cục bộ
+
+Cần Node.js 20 trở lên.
+
+```bash
+npm install
+npm run dev        # mở http://localhost:5173
+npm test           # chạy test
+npm run build      # build ra thư mục dist/
+```
+
+Có sẵn tài liệu mẫu trong `samples/` (`quang-hop.pdf`, `ho-hap.png`) để thử.
+
+## Lấy và nhập Gemini API key
+
+1. Vào [Google AI Studio](https://aistudio.google.com/apikey), đăng nhập tài khoản Google.
+2. Bấm **Create API key** và sao chép key.
+3. Mở ứng dụng → **Cài đặt** → dán key → **Lưu key**.
+
+Lưu ý:
+- Key được lưu trong `localStorage` của **trình duyệt này**. Không dùng trên máy công cộng; dùng xong bấm **Xóa key**.
+- Key không bao giờ nằm trong mã nguồn hay bản build.
+- Gói miễn phí của Gemini có giới hạn số request mỗi phút và mỗi ngày (Google thay đổi hạn mức theo thời gian). Tạo một đề cần khoảng 3–6 request. Khi chạm giới hạn, ứng dụng tự thử lại; nếu vẫn lỗi, đợi rồi thử lại sau.
+- Theo điều khoản của Google, dữ liệu gửi qua gói miễn phí có thể được dùng để cải thiện sản phẩm. Không tải lên tài liệu nhạy cảm.
+
+## Deploy lên GitHub Pages
+
+Workflow `.github/workflows/deploy.yml` tự chạy test, build và deploy mỗi khi push lên nhánh `main`.
+
+1. Vào repo trên GitHub → **Settings** → **Pages**.
+2. Ở **Build and deployment** → **Source**, chọn **GitHub Actions**.
+3. Push code lên nhánh `main` (hoặc vào tab **Actions** → **Deploy lên GitHub Pages** → **Run workflow**).
+4. Khi workflow xong, site có tại `https://<tên-người-dùng>.github.io/<tên-repo>/`.
+
+Đường dẫn gốc (base path) được đặt tự động theo tên repo qua biến `BASE_PATH`. Ứng dụng dùng định tuyến dạng `#/...` nên tải lại trang không bị lỗi 404.
+
+## Cấu hình
+
+Mọi thiết lập nằm trong `src/config.ts`:
+
+- `model`: tên model Gemini (mặc định `gemini-3.8-flash`). Nếu báo lỗi không tìm thấy model hoặc hết hạn mức, đổi sang model khác có trong gói của bạn.
+- `pdfPagesPerChunk`, `maxInlineBytes`: PDF dài hoặc nặng được chia thành nhiều phần, mỗi phần một request, có thanh tiến trình.
+- `maxFileBytes`, `maxPdfPages`: giới hạn file tải lên.
+- `questionsPerBatch`, `maxJsonRetries`, `maxNetworkRetries`: số câu mỗi lần sinh, số lần sinh lại khi JSON sai, số lần thử lại khi lỗi mạng hoặc giới hạn tốc độ.
+
+Các prompt gửi cho Gemini nằm riêng trong `src/prompts/` để dễ chỉnh sửa.
+
+## Cách hoạt động
+
+1. **Trích xuất** (`src/services/extract.ts`): gửi PDF (theo từng phần trang) hoặc ảnh cho Gemini. Kết quả là các đoạn có số trang, chương/mục và loại (tiêu đề, in đậm, khung ghi nhớ, lưu ý, bảng, công thức, ví dụ, đọc thêm). Ảnh mờ hoặc không có chữ sẽ được báo lỗi.
+2. **Chọn lọc kiến thức** (`src/services/knowledge.ts`): tạo danh sách điểm kiến thức gồm nội dung, mức quan trọng, mức độ nhận thức, nguồn và trích dẫn. Bạn bỏ chọn hoặc thêm điểm trước khi tạo đề.
+3. **Sinh câu hỏi** (`src/services/generate.ts`):
+   - Mỗi câu gắn với một điểm kiến thức. Ưu tiên điểm quan trọng cao và rải đều giữa các chương, không hỏi trùng ý. Số câu tối đa bằng số điểm kiến thức đã chọn.
+   - Gemini trả JSON theo schema cố định, được validate bằng Zod; sai thì sinh lại.
+   - Mỗi câu kèm phần tự kiểm tra (có căn cứ? có mơ hồ?). Ứng dụng còn đối chiếu trích dẫn với nội dung đã trích xuất. Câu không đạt bị loại và sinh lại; nếu vẫn thiếu, ứng dụng báo rõ số câu tạo được.
+4. **Chấm điểm** (`src/lib/grading.ts`, `src/services/grade.ts`):
+   - Trắc nghiệm và điền khuyết chấm ngay trên trình duyệt. Điền khuyết so khớp sau khi chuẩn hóa: không phân biệt hoa/thường, có/không dấu, bỏ dấu câu và khoảng trắng thừa.
+   - Trả lời ngắn do Gemini chấm từng ý chính (0 / 0,5 / 1). Mỗi câu tối đa 1 điểm, chia đều cho các ý.
+   - Tổng điểm quy về thang 10.
+
+## Cấu trúc thư mục
+
+```
+src/
+  config.ts            cấu hình model, giới hạn
+  prompts/             prompt cho từng bước
+  schemas/             kiểu dữ liệu + schema Zod
+  services/            gọi Gemini, xử lý file, trích xuất, chọn lọc, sinh đề, chấm
+  lib/                 chuẩn hóa chuỗi, chấm điểm, phân bổ câu hỏi, JSON
+  db/                  IndexedDB (Dexie)
+  pages/, components/  giao diện
+tests/                 test Vitest
+samples/               tài liệu mẫu
+```
