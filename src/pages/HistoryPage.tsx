@@ -12,34 +12,40 @@ function ImportQuiz() {
   const [error, setError] = useState<string | null>(null);
   const [done, setDone] = useState<string | null>(null);
 
-  async function onFile(file: File | undefined) {
-    if (!file) return;
+  async function onFiles(files: File[]) {
+    if (files.length === 0) return;
     setError(null);
     setDone(null);
-    try {
-      const quiz = await importQuizFile(await file.text());
-      setDone(`Đã nhập đề "${quiz.title}" (${quiz.questionCount} câu).`);
-    } catch (e) {
-      setError(errorMessage(e));
-    } finally {
-      if (input.current) input.current.value = '';
+    const ok: string[] = [];
+    const failed: string[] = [];
+    for (const file of files) {
+      try {
+        const quiz = await importQuizFile(await file.text());
+        ok.push(`"${quiz.title}" (${quiz.questionCount} câu)`);
+      } catch (e) {
+        failed.push(`${file.name}: ${errorMessage(e)}`);
+      }
     }
+    if (input.current) input.current.value = '';
+    if (ok.length) setDone(`Đã nhập ${ok.length} đề:\n${ok.join('\n')}`);
+    if (failed.length) setError(`Không nhập được ${failed.length} file:\n${failed.join('\n')}`);
   }
 
   return (
     <div className="card">
       <div className="row">
         <strong>Nhập đề từ file</strong>
-        <span className="small muted">File .json soạn sẵn theo định dạng của app. Không cần API key.</span>
+        <span className="small muted">File .json soạn sẵn theo định dạng của app, chọn được nhiều file cùng lúc. Không cần API key.</span>
         <span className="spacer" />
         <button onClick={() => input.current?.click()}>Chọn file đề…</button>
         <input
           ref={input}
           type="file"
           accept="application/json,.json"
+          multiple
           hidden
           aria-label="File đề JSON"
-          onChange={(e) => void onFile(e.target.files?.[0])}
+          onChange={(e) => void onFiles(Array.from(e.target.files ?? []))}
         />
       </div>
       {done && <div className="alert ok" role="status">{done}</div>}

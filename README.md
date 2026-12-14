@@ -82,7 +82,7 @@ Các prompt gửi cho Gemini nằm riêng trong `src/prompts/` để dễ chỉn
 
 ## Nhập đề soạn sẵn (không cần API key)
 
-Ở trang **Lịch sử**, bấm **Chọn file đề…** để nạp một đề soạn sẵn ở dạng JSON. Bước này không gọi Gemini, nên dùng được cả khi hết hạn mức. Trắc nghiệm và điền khuyết vẫn chấm ngay trên trình duyệt; riêng câu trả lời ngắn vẫn cần key để chấm. File được kiểm tra bằng Zod (`src/services/importQuiz.ts`); nếu sai định dạng, ứng dụng báo câu nào sai và sai ở đâu.
+Ở trang **Lịch sử**, bấm **Chọn file đề…** để nạp đề soạn sẵn ở dạng JSON (chọn được nhiều file cùng lúc). Bước này không gọi Gemini, nên dùng được cả khi hết hạn mức. Trắc nghiệm và điền khuyết vẫn chấm ngay trên trình duyệt; riêng câu trả lời ngắn vẫn cần key để chấm. File được kiểm tra bằng Zod (`src/services/importQuiz.ts`); nếu sai định dạng, ứng dụng báo câu nào sai và sai ở đâu.
 
 ```json
 {
